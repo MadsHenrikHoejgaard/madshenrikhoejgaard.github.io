@@ -13,7 +13,7 @@
 # Topic names to reuse, spelled the same way every time:
 #   Art, Double Economy, Environment and commons, Feminism,
 #   History, Housing, Inequality, International relations, Justice,
-#   Literature, Media freedom, Migration, Poetry, Political economy,
+#   Literature, Media, Migration, Poetry, Political economy,
 #   Politics, Resistance, Social movements, Society, Sociology,
 #   Solidarity
 #
@@ -144,7 +144,7 @@
   path: "https://www.linkedin.com/pulse/independent-media-platforms-outlets-greece-working-list-h%C3%B8jgaard-rsm5e/"
   date: 2026-07-22
   description: "A personal selection of Greek news outlets funded by readers, cooperatives and grants rather than large media groups, with each one's focus and political leaning."
-  categories: [Media freedom]
+  categories: [Media]
   series: [accountability]
 
 - title: "A Recovery of Banks, Not by Banks"
