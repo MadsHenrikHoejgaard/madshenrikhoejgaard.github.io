@@ -33,6 +33,12 @@
 #                              one place: place: [kos, leros]
 # Leave either line out if it does not apply.
 # ------------------------------------------------------------------
+- title: "Forever Imminent: The Greek News Stories That Never Die"
+  outlet: "LinkedIn"
+  path: "https://www.linkedin.com/pulse/forever-imminent-greek-news-stories-never-die-mads-henrik-h%C3%B8jgaard-ngh3f/"
+  date: 2026-12-06
+  description: "A story about Seaplanes, Periptera and Marbles in the Greek Media"
+  categories: [History, Society, Media]
 - title: "The Double Economy of Greece in one day - Luxembourg and Patision"
   outlet: "LinkedIn"
   path: "https://www.linkedin.com/pulse/double-economy-greece-one-day-luxembourg-patision-h%C3%B8jgaard-zn5of/"
