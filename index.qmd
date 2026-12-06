@@ -84,7 +84,7 @@ print(sitedata.tally_html([
   <li>Institutional accountability</li>
   <li>Structural inequality</li>
   <li>Housing</li>
-  <li>Media freedom</li>
+  <li>Media</li>
   <li>Political economy</li>
   <li>Other areas</li>
 </ul>
