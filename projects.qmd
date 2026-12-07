@@ -9,6 +9,7 @@ description: "The long-running threads in my writing, and where it is set."
   _data/series.yml, and a piece joins a series through the series:
   line of its entry in external.yml. The map at the end works the same
   way, from _data/places.yml and the place: lines.
+  The interactive explorers are listed by hand further down.
 -->
 
 Most of my writing belongs to a few long-running threads. Each series collects the pieces that belong together, newest first, and the map at the end shows where the writing is set when it is tied to a place.
@@ -21,6 +22,22 @@ import sitedata
 
 print(sitedata.series_overview_html())
 ```
+
+## Interactive explorers {#explorers}
+
+<!--
+  Interactive pages. Each one is a single HTML file in the explorers
+  folder. To add another, put its file in that folder, copy the block
+  from <section to </section> below, and change the link, title,
+  date and text.
+-->
+
+<section class="series-block">
+<h3 class="series-title"><a href="explorers/mitsotakis-accountability.html">Mitsotakis-Era Scandals &amp; Institutional Accountability Explorer</a></h3>
+<p class="series-meta">7 December 2026</p>
+<p class="series-summary">Twenty-one cases, seven years, and one recurring question: who decides whether anyone answers for them, Parliament or prosecutors?</p>
+<p class="series-more"><a href="explorers/mitsotakis-accountability.html">Open the explorer</a></p>
+</section>
 
 ## Where the writing is set {#map}
 
