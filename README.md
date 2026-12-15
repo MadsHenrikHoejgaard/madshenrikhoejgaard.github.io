@@ -82,7 +82,7 @@ Put a data file such as `data.csv` in the post's folder and copy the chart code 
 
 ## Series and the Projects page
 
-The Projects page groups the writing into series and builds itself. A piece joins a series through the `series:` line of its entry in `external.yml` (or in the header of a post). The series ids are `double-economy`, `cafe-neon`, `accountability`, `memory`, `islands` and `portraits`. A piece can belong to more than one: `series: [memory, islands]`.
+The Projects page groups the writing into series and builds itself. A piece joins a series through the `series:` line of its entry in `external.yml` (or in the header of a post). The series ids are `double-economy`, `cafe-neon`, `accountability`, `memory`, `islands`, `commons` and `portraits`. A piece can belong to more than one: `series: [memory, islands]`.
 
 To start a new series:
 
