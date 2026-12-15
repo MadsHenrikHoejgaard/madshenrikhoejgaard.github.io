@@ -72,3 +72,9 @@
   lat: 35.734
   lon: 27.170
   label: below
+  
+- id: mesochori
+  name: "Mesochori, Drama"
+  lat: 41.267
+  lon: 24.500
+  label: right
