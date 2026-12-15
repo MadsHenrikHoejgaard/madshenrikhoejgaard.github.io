@@ -38,7 +38,12 @@
   page: projects/islands.qmd
   summary: "Island societies observed up close, through their history, their economies and the commons they depend on."
 
-- id: portraits
+- id: commons
+  title: "Environment and commons"
+  page: projects/commons.qmd
+  summary: "Seed, water and ways of living well with little: how communities in Greece share and look after the resources they depend on."
+  
+  - id: portraits
   title: "Portraits"
   page: projects/portraits.qmd
   summary: "Biographical and literary essays on artists, writers and activists."
