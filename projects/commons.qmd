@@ -1,0 +1,30 @@
+---
+title: "Environment and commons"
+description: "Seed, water and the shared resources communities depend on."
+listing:
+  id: series
+  contents:
+    - ../external.yml
+    - ../posts
+  include:
+    series: "commons"
+  template: ../_listing/ledger.ejs
+  sort: "date desc"
+  date-format: "D MMM YYYY"
+  fields: [date, title, description, outlet]
+  sort-ui: false
+  filter-ui: false
+---
+
+<!--
+  A SERIES PAGE. DRAFT TEXT for you to rewrite in your own words.
+  The list builds itself: it shows every piece whose entry in
+  external.yml (or post header) has the line   series: [commons]
+-->
+
+Pieces on the commons: resources that a community holds, uses and looks after together, neither simply private nor run by the state. They follow a volunteer network in the mountains of Drama that has given away traditional seed for three decades, a way of living well with little on Ikaria, and the water that runs short on Symi in July.
+
+::: {#series}
+:::
+
+[All projects](../projects.qmd)
