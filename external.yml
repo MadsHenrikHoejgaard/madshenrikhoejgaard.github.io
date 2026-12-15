@@ -40,6 +40,7 @@
   description: "How a volunteer network in the mountains of Drama has given away traditional seed for three decades, and some perspectives on the commons."
   categories: [Environment and commons, Society]
   place: mesochori
+    series: [commons]
 - title: "Real Lives, not Forecasts. Pessimism Is Not the Word"
   outlet: "LinkedIn"
   path: "https://www.linkedin.com/pulse/real-lives-forecasts-pessimism-word-mads-henrik-h%C3%B8jgaard-nebhf/"
@@ -99,7 +100,7 @@
   date: 2026-11-11
   description: "Real-existing Degrowth on a Greek Island"
   categories: [Political economy, Environment and commons]
-  series: [islands]
+  series: series: [islands, commons]
   place: ikaria
 
 - title: "Greece Before the Vote II: A Different Settlement"
@@ -182,7 +183,7 @@
   date: 2026-07-19
   description: "Water, rooms and arrivals: the month the Double Economy can be photographed"
   categories: [Double Economy, Environment and commons]
-  series: [double-economy, islands]
+  series: [double-economy, islands, commons]
   place: symi
 
 - title: "The Receipt"
