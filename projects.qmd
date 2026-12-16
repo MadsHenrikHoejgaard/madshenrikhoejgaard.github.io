@@ -40,6 +40,21 @@ print(sitedata.series_overview_html())
 <p class="series-more"><a href="https://www.linkedin.com/pulse/from-memoranda-years-scandal-affairs-have-shaped-era-h%C3%B8jgaard-jvynf/">Read the article: From the Memoranda Years to the Scandal Years</a></p>
 </section>
 
+## Presentations {#talks}
+
+<!--
+  Presentations. Each one has its own address. To add another, copy
+  the block from <section to </section> below, and change the link
+  (it appears twice), title, date and text.
+-->
+
+<section class="series-block">
+<h3 class="series-title"><a href="https://madshenrikhoejgaard.github.io/gap-talk/">The Double Economy of Greece</a></h3>
+<p class="series-meta">16 December 2026</p>
+<p class="series-summary">Seven slides on the discrepancy between Greece's macroeconomic success and the lived experience of its population. Use the arrow keys to move through them, or scroll on a phone.</p>
+<p class="series-more"><a href="https://madshenrikhoejgaard.github.io/gap-talk/">Open the presentation</a></p>
+</section>
+
 ## Where the writing is set {#map}
 
 The pieces that are tied to a particular place. Choose a place on the map, or read the list below it.
