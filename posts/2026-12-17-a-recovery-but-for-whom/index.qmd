@@ -2,7 +2,7 @@
 title: "A Recovery, But for Whom? Wages, wealth and tax in Greece, 2014–2024"
 description: "Greece's recovery made pay more equal and income from property and business far less equal, at the same time and in the same official survey. A new report from the ENA Institute shows how, and why the headline measure of inequality, the Gini, missed it."
 date: 2026-12-17
-categories: [Double Economy, Society, Inequality]
+categories: [Double Economy, Society, Political economy, Inequality]
 series: [double-economy]
 image: syntagma-night.jpg
 image-alt: "People crossing Syntagma Square at night towards the Greek Parliament, lit in blue."
@@ -11,7 +11,7 @@ linkedin: "https://www.linkedin.com/pulse/recovery-whom-wages-wealth-tax-greece-
 
 <!-- The full text of the article, as published on LinkedIn. -->
 
-![Syntagma Square, Athens, October 2025.](syntagma-night.jpg){fig-alt="People crossing Syntagma Square at night towards the Greek Parliament, lit in blue."}
+![Syntagma Square, Athens, October 2025. Photo: Mads Henrik Højgaard.](syntagma-night.jpg){fig-alt="People crossing Syntagma Square at night towards the Greek Parliament, lit in blue."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/recovery-whom-wages-wealth-tax-greece-20142024-mads-henrik-h%C3%B8jgaard-2e8if/) on 17 December 2026. The same argument is told as a drawing in twelve steps in the presentation [Step Back](/talks/step-back/index.html).
@@ -21,7 +21,7 @@ First published [on LinkedIn](https://www.linkedin.com/pulse/recovery-whom-wages
 
 [![Pay spread down the income ladder while income from owning things moved to the top. Source: ENA Institute, from EU-SILC microdata.](recovery-for-whom.png){fig-alt="Ten figures stand for the population. An arrow marked pay runs from the top tenth down to the poorer half, whose share of all wages rose from 21.2 to 25.5 per cent. An arrow marked income from owning things runs up to the top tenth, whose share of capital income rose from 39.5 to 51.2 per cent."}](recovery-for-whom.png)
 
-A December 2026 report by Maria Karamessini for the ENA Institute, built on official EU-SILC survey data, shows that Greece's recovery between 2014 and 2024 split according to where income comes from. Wages spread down the income ladder. The poorer half's share of all wage income rose from 21.2 to 25.5 per cent, helped by falling unemployment and a rising minimum wage, while pay further up stood still. Income from owning things went the other way. The richest tenth's share of capital income rose from 39.5 to 51.2 per cent, and its share of self-employment income from 38.9 to 53.7 per cent. Meanwhile the share of GDP going to wages fell to 56.7 per cent, among the lowest in the EU, and labour is taxed at the EU's highest implicit rate. The official Gini coefficient still fell, because it mostly tracks wages and pensions.
+A December 2026 report by Maria Karamessini for the ENA Institute, built on official EU-SILC survey data, shows that Greece's recovery between 2014 and 2024 split according to where income comes from. Wages spread down the income ladder. The poorer half's share of all wage income rose from 21.2 to 25.5 per cent, helped by falling unemployment and a rising minimum wage, while pay further up stood still. Income from owning things went the other way. The richest tenth's share of capital income rose from 39.5 to 51.2 per cent, and its share of self-employment income from 38.9 to 53.7 per cent. Meanwhile the share of GDP going to wages fell to 56.7 per cent in 2025, among the lowest in the EU, and labour is taxed at the EU's highest implicit rate. The official Gini coefficient still fell, because it mostly tracks wages and pensions.
 
 This article sets those findings, with added evidence from the OECD and Eurostat, against the policy record. The shift was not fate. It followed choices on wage-setting, tax and a growth model built on tourism and property, made by every government since 2012. Seen through the Double Economy, the recovery rewarded ownership and managed work. The rated economy gained through lower taxes on capital and rising asset values, while the wage economy got more jobs and a higher floor but little real gain per worker. The question is not whether Greece recovered, but who the recovery was for.
 
