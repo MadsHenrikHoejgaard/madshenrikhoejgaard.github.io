@@ -6,7 +6,7 @@ listing:
   id: series
   contents:
     - ../external.yml
-    - ../posts
+    - "../posts/*/index.qmd"
   include:
     series: "double-economy"
   template: ../_listing/ledger.ejs

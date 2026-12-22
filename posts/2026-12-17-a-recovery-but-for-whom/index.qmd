@@ -1,0 +1,244 @@
+---
+title: "A Recovery, But for Whom? Wages, wealth and tax in Greece, 2014–2024"
+description: "Greece's recovery made pay more equal and income from property and business far less equal, at the same time and in the same official survey. A new report from the ENA Institute shows how, and why the headline measure of inequality, the Gini, missed it."
+date: 2026-12-17
+categories: [Double Economy, Society, Inequality]
+series: [double-economy]
+image: syntagma-night.jpg
+image-alt: "People crossing Syntagma Square at night towards the Greek Parliament, lit in blue."
+linkedin: "https://www.linkedin.com/pulse/recovery-whom-wages-wealth-tax-greece-20142024-mads-henrik-h%C3%B8jgaard-2e8if/"
+---
+
+<!-- The full text of the article, as published on LinkedIn. -->
+
+![Syntagma Square, Athens, October 2025.](syntagma-night.jpg){fig-alt="People crossing Syntagma Square at night towards the Greek Parliament, lit in blue."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/recovery-whom-wages-wealth-tax-greece-20142024-mads-henrik-h%C3%B8jgaard-2e8if/) on 17 December 2026. The same argument is told as a drawing in twelve steps in the presentation [Step Back](/talks/step-back/index.html).
+:::
+
+## Summary
+
+[![Pay spread down the income ladder while income from owning things moved to the top. Source: ENA Institute, from EU-SILC microdata.](recovery-for-whom.png){fig-alt="Ten figures stand for the population. An arrow marked pay runs from the top tenth down to the poorer half, whose share of all wages rose from 21.2 to 25.5 per cent. An arrow marked income from owning things runs up to the top tenth, whose share of capital income rose from 39.5 to 51.2 per cent."}](recovery-for-whom.png)
+
+A December 2026 report by Maria Karamessini for the ENA Institute, built on official EU-SILC survey data, shows that Greece's recovery between 2014 and 2024 split according to where income comes from. Wages spread down the income ladder. The poorer half's share of all wage income rose from 21.2 to 25.5 per cent, helped by falling unemployment and a rising minimum wage, while pay further up stood still. Income from owning things went the other way. The richest tenth's share of capital income rose from 39.5 to 51.2 per cent, and its share of self-employment income from 38.9 to 53.7 per cent. Meanwhile the share of GDP going to wages fell to 56.7 per cent, among the lowest in the EU, and labour is taxed at the EU's highest implicit rate. The official Gini coefficient still fell, because it mostly tracks wages and pensions.
+
+This article sets those findings, with added evidence from the OECD and Eurostat, against the policy record. The shift was not fate. It followed choices on wage-setting, tax and a growth model built on tourism and property, made by every government since 2012. Seen through the Double Economy, the recovery rewarded ownership and managed work. The rated economy gained through lower taxes on capital and rising asset values, while the wage economy got more jobs and a higher floor but little real gain per worker. The question is not whether Greece recovered, but who the recovery was for.
+
+## A recovery that split in two
+
+Between 2014, near the depth of the crisis, and 2024, Greece came back. Unemployment fell from 26.5 to 10.1 per cent, the minimum wage rose in several steps and the economy grew year after year. The official measure of inequality, ELSTAT's Gini coefficient, fell from 34.2 to 31.6. On those numbers the recovery was shared broadly.
+
+A December 2026 report by Maria Karamessini for the ENA Institute for Alternative Policies tells a more divided story. Working from the same official survey that produces the Gini, it splits household income by where it comes from. Wages, the report finds, spread down the income ladder over the decade. Income from capital and from self-employment did the opposite and gathered sharply at the top. By 2024 the richest tenth of the population received just over half of all capital income in Greece, up from two fifths a decade earlier.
+
+Both results are real. That is the paradox this article sets out to explain, a recovery that made pay more equal and income from ownership far less equal, at the same time and in the same data. It matters because it says who the recovery was for, and because the tool most often used to judge that question is built to miss the answer.
+
+## The report and its sources
+
+The report, «Μερίδιο των μισθών, φορολογία και εισοδηματικές ανισότητες στην Ελλάδα» (Wage share, taxation and income inequalities in Greece), runs to 19 pages. It draws on three layers of official data: the European Commission's AMECO series for the share of national income that goes to wages, the Commission's implicit tax rates on labour and capital for 2000–2024, and the author's own analysis, with Stefanos Giakoumatos, of EU-SILC survey microdata for the income years 2014 and 2024.
+
+One lineage should be stated openly. Karamessini, professor of labour economics and social policy at Panteion University, headed OAED, the public employment service, from March 2015 and was still in post in early 2019, under the SYRIZA-led government. ENA was founded in 2017 on the initiative of Giannis Dragasakis, then deputy prime minister in the SYRIZA government. The numbers that carry the argument, however, are official series that anyone can rework, and they are what this article relies on.
+
+The ENA report is the main source here. Where other evidence is added, it is named. The most important addition is the OECD's Economic Survey of Greece 2026, used as a second, non-partisan source, and its figures are marked as the OECD's. A few figures are my own calculations from the report's numbers, and those are marked too.
+
+## Why the split between wages and profits matters
+
+Economists look at income in two ways. The functional distribution asks how national income is divided between wages and profits. The personal distribution asks how income is spread across people and households. The report starts from Tony Atkinson, the British economist who founded modern inequality studies, who argued that the first is a valuable starting point but no longer enough on its own.
+
+In the world of the classical economists, each class lived mainly off one kind of income. Landowners drew rent, capitalists drew profits and workers drew wages, so a shift between the shares was a shift between classes. Modern economies are messier. Many people have several sources of income, such as a wage and rent from a flat. Neither wages nor capital income is one thing, and inequality inside each category is large. A cleaner and a chief executive are both wage earners.
+
+A rising profit share therefore does not by itself show who gained. The report follows the economist Branko Milanovic, for whom a shift towards profits widens inequality between people when capital income is concentrated in the hands of those who already have the highest incomes. That is what the report measures, by splitting each kind of income between the poorer half of the population, the middle 40 per cent and the richest tenth.
+
+## A shrinking slice for wages
+
+On the measure the report uses, the AMECO adjusted wage share, wages took 56.7 per cent of Greek GDP in 2025. That was the sixth lowest share in the EU, against 63.3 per cent for the EU-27, and only slightly above its level in 1973. The share peaked at 63.4 per cent in 2012, when the crisis hit profits harder than wages, and has fallen since. Profits took 30.5 per cent of GDP in 2025.
+
+The adjusted measure credits every self-employed person with the average wage, which matters in a country where so many work for themselves, so its exact level should not be pushed too far. The direction is confirmed per worker. My own calculation from the report's figures puts the rise in mean real wage income at only 1–3 per cent over 2014–2024, once consumer prices are taken into account, against 44–46 per cent for mean real self-employment income. The OECD, measuring differently, finds that the real average wage fell 6 per cent in the decade to 2025, while real labour productivity fell 3 per cent and the real minimum wage rose 23 per cent. Its charts show real pay per employee roughly flat since 2018. Households gained because more people were in work, not because work paid more.
+
+That is the recovery in one line. It was rich in jobs and poor in wages.
+
+## Who gained, 2014–2024
+
+The heart of the report is its Table 1, which splits net income from each source across the population (Figure 1).
+
+::: {.wide-screen}
+[![Figure 1. Who gained, 2014–2024. Shares of capital, self-employment and wage income by income group. Source: ENA Institute, from EU-SILC microdata.](who-gained.png){fig-alt="Dot chart of each group's share of capital, self-employment and wage income in 2014 and 2024. The same numbers are given as a table on small screens."}](who-gained.png)
+:::
+
+::: {.small-screen}
+```{=html}
+<figure class="data-table"><table><thead><tr><th scope="col">Share, per cent</th><th scope="col">2014</th><th scope="col">2024</th></tr></thead><tbody><tr class="group"><th colspan="3" scope="rowgroup">Capital income (rents, interest, dividends)</th></tr><tr><th scope="row">Poorer 50%</th><td>17.1</td><td><b>14.3</b></td></tr><tr><th scope="row">Middle 40%</th><td>43.4</td><td><b>34.5</b></td></tr><tr><th scope="row">Richest 10%</th><td>39.5</td><td><b>51.2</b></td></tr><tr><th scope="row">Richest 1%</th><td>9.3</td><td><b>16.1</b></td></tr></tbody><tbody><tr class="group"><th colspan="3" scope="rowgroup">Self-employment income</th></tr><tr><th scope="row">Poorer 50%</th><td>26.4</td><td><b>17.4</b></td></tr><tr><th scope="row">Middle 40%</th><td>34.7</td><td><b>28.9</b></td></tr><tr><th scope="row">Richest 10%</th><td>38.9</td><td><b>53.7</b></td></tr><tr><th scope="row">Richest 1%</th><td>18.3</td><td><b>24.6</b></td></tr></tbody><tbody><tr class="group"><th colspan="3" scope="rowgroup">Wages</th></tr><tr><th scope="row">Poorer 50%</th><td>21.2</td><td><b>25.5</b></td></tr><tr><th scope="row">Middle 40%</th><td>52.4</td><td><b>54.4</b></td></tr><tr><th scope="row">Richest 10%</th><td>26.4</td><td><b>20.1</b></td></tr><tr><th scope="row">Richest 1%</th><td>3.2</td><td><b>1.9</b></td></tr></tbody></table>
+<figcaption>Figure 1. Who gained, 2014–2024. Shares of capital, self-employment and wage income by income group. The richest 1 per cent is part of the richest 10 per cent. Source: ENA Institute, from EU-SILC microdata.</figcaption></figure>
+```
+:::
+
+Capital income, meaning rents, interest and dividends, grew faster than labour income over the decade, by 67 against 57 per cent, and it moved to the top. The richest tenth's share rose from 39.5 to 51.2 per cent, and the richest 1 per cent's from 9.3 to 16.1 per cent. The top 1 per cent took 6.8 of the 11.7 points gained by the top tenth, or 58 per cent. The middle 40 per cent lost most, its share falling from 43.4 to 34.5 per cent, which points to middle-class savers and small landlords losing ground to larger holders.
+
+Self-employment income followed the same path. In nominal terms its mean grew by 69 per cent against 19 per cent for wages. The richest tenth's share rose from 38.9 to 53.7 per cent, while the poorer half's fell from 26.4 to 17.4 per cent.
+
+Wages went the other way. The poorer half's share of all wage income rose from 21.2 to 25.5 per cent, and the richest tenth's fell from 26.4 to 20.1 per cent. The richest 1 per cent received just 1.9 per cent of all wages in 2024, down from 3.2 per cent. Greece's highest incomes, in other words, do not come from salaries. In this data the people at the top are mainly owners of businesses, property and financial assets, not the highly paid salaried managers who make up much of the top in American studies.
+
+The report's verdict is that the shift towards profits "greatly increased" inequality between persons. Its own figures bear that out for capital and business income. They also show the opposite for wages, which the report records but does not explain.
+
+## Why pay at the top stood still
+
+The report does not explain why wages became more equal. The OECD supplies the mechanism. Wage-setting in Greece now runs mainly through the statutory minimum. In 2024, 29 per cent of workers were paid the minimum wage, and collective agreements covered only 13 per cent, among the lowest coverage in the OECD. Citing the Bank of Greece, the survey finds that repeated minimum wage rises, combined with largely stagnant nominal pay for higher earners, compressed the private-sector wage scale in 2016–2023.
+
+Two further forces lifted the bottom half's share. Far more low-income households had someone in work as unemployment fell, and the minimum wage itself rose from €586 in 2014 to €830 in April 2024 and €920 in April 2026. Pay became more equal because the floor rose while the middle and the top stood still, not because pay in general rose.
+
+## Who the self-employed are
+
+The report does not break self-employment down, so here the EU Labour Force Survey helps. It is published by Eurostat, counts people rather than incomes, and has a break in its series in 2021. Greece had about 1.10 million self-employed in 2014 and 1.16 million in 2024. Their share of everyone in work fell from 31 to 27 per cent, because wage jobs grew much faster (my calculation). The total barely moved, but its make-up changed.
+
+- Self-employed people with employees rose by about 40 per cent, from 223,000 to 313,000, while those working alone fell from about 880,000 to 840,000.
+- The biggest loss was among sole traders in wholesale and retail, down from 167,000 to 116,000.
+- Employers grew in trade (63,000 to 83,000), in accommodation and food (35,000 to 50,000) and in manufacturing (27,000 to 39,000), and the self-employed in health and social care rose from 42,000 to 62,000.
+- Farming remained the largest group, at about 350,000–360,000 people, almost a third of all the self-employed.
+
+Two things happened at once. Many of the smallest shops closed, which by itself lifts average self-employment income. And more self-employed people became employers, above all in tourism and trade, and an employer's profit is the kind of income that lands in the top tenth. The labour force survey cannot say who sits in which income group, so this fits the report's finding without proving it.
+
+## Why the Gini fell anyway
+
+If capital and business income concentrated so sharply, why did the official measure of inequality fall? ELSTAT's Gini went from 34.2 for income year 2014 to 31.6 for 2024, and the ratio of the richest fifth's income to the poorest fifth's from 6.51 to 5.18.
+
+The answer lies in what the Gini measures. It summarises the spread of one year's disposable household income, which in Greece is dominated by wages and pensions. Wages became more equal, and many more households had an earner. Capital income is a small slice of household income as the survey records it, and by the survey's own quality report parts of it go under-recorded. ELSTAT itself describes the Gini as relatively insensitive to extreme values. A large shift in a small, under-recorded slice barely moves the overall number.
+
+So "inequality fell" and "the top took the capital income" are both true. The Gini answers how evenly one year's cash income is spread. It does not answer who owns the assets that generate income, or whose income grows when the economy does. And because the survey under-records some capital and business income, the real concentration is probably higher than these figures show.
+
+My June 2026 article [The Anatomy of a Selective Success Story](https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f/) approached the same problem from outside the income statistics, through tourism and housing. The ENA figures make the point from inside them, with the official survey and the official measure side by side.
+
+## Who carries the surplus
+
+Greece's fiscal recovery rests on large primary surpluses. Read together with the European Commission's figures, the report shows who pays for them.
+
+Labour carries a heavy load. In 2024 Greece's implicit tax rate on labour, which includes social contributions, was 44.8 per cent, the highest of the 27 member states according to the Commission's Annual Report on Taxation 2026, against an EU average of 37.1 per cent. The rate on capital was 23 per cent. The gap of 21.8 points was the third widest in the EU, against 4.6 points for the EU-27. Over 2014–2024 VAT's share of total tax revenue also rose by 3.1 points, the largest increase in the EU, as To Vima reported from the same Commission report. Wage earners and consumers carry the surplus out of a shrinking slice of national income.
+
+The report goes further and calls the class character of the tax system "scandalous" (σκανδαλώδης). That is its judgement, not a finding. What the figures support is narrower. Labour's rate includes contributions that return to households as pensions, and the measured rate on capital is held down partly by evasion. The robust fact is that Greece taxes labour at the EU's highest rate and far more heavily than capital. The gap itself is not new. On the report's own chart it stood at about the same level in 2001–2004.
+
+Enforcement runs unevenly as well. Wages are taxed at source, while business and property income is declared. When a presumptive minimum income for the self-employed took effect from tax year 2023, declared business income roughly doubled in one year, from €5.13 billion to €10.42 billion. That shows how far declared income had depended on the rules rather than on activity.
+
+The OECD adds the capital side of the ledger. Tax expenditures, meaning revenue given up through exemptions and reduced rates, rose from 4.2 to 9.2 per cent of GDP in 2019–2025, and capital gains account for 40 per cent of the revenue forgone. Reduced VAT for hotels and restaurants costs about 1 per cent of GDP and, the OECD notes, mainly benefits owners, tourists and affluent households. Inheritance and gift taxes raise little, with exemptions of €150,000 on inheritances and €800,000 per parent on gifts.
+
+Stability defended as a technical necessity still distributes burdens. Under the EU's net expenditure rules every tax cut competes with spending, so whose taxes are cut, and when, is a political choice.
+
+## Choices, not fate
+
+The report's central premise holds up against the record: policy sets the balance between wages and profits. The shift it measures follows choices on three levers, namely wage-setting, the tax mix and a growth model built on tourism and property, made by four governments (Figure 2).
+
+```{=html}
+<figure class="data-table stacked"><table><thead><tr><th scope="col">Year</th><th scope="col">Government</th><th scope="col">Choice</th><th scope="col">Direction</th></tr></thead><tbody><tr><th scope="row" data-label="Year">2011–2012</th><td data-label="Government">PASOK, then the Papademos coalition (second programme)</td><td data-label="Choice">Extension of sectoral agreements suspended from 2011; minimum wage cut by 22 per cent in 2012</td><td data-label="Direction">Internal devaluation</td></tr>
+<tr><th scope="row" data-label="Year">2016–2017</th><td data-label="Government">SYRIZA (third programme)</td><td data-label="Choice">Fiscal consolidation; the largest single-year rise in the tax gap between labour and capital</td><td data-label="Direction">Burden shifted towards labour</td></tr>
+<tr><th scope="row" data-label="Year">2018</th><td data-label="Government">SYRIZA</td><td data-label="Choice">Extension mechanism and favourability principle restored at programme exit</td><td data-label="Direction">Bargaining partly restored</td></tr>
+<tr><th scope="row" data-label="Year">Feb 2019</th><td data-label="Government">SYRIZA</td><td data-label="Choice">Minimum wage from €586 to €650; youth sub-minimum abolished</td><td data-label="Direction">First rise in a decade</td></tr>
+<tr><th scope="row" data-label="Year">Oct 2019</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Law 4635/2019 revises the extension rules and restricts unilateral recourse to arbitration</td><td data-label="Direction">Bargaining weakened</td></tr>
+<tr><th scope="row" data-label="Year">2019</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Law 4646/2019: corporate tax from 28 to 24 per cent, dividend tax from 10 to 5 per cent, VAT on new buildings suspended. Earlier the same year, the ENFIA property tax cut by about 22 per cent</td><td data-label="Direction">After-tax returns on capital and property up</td></tr>
+<tr><th scope="row" data-label="Year">2021</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Corporate tax from 24 to 22 per cent; Law 4808/2021, including stricter rules for strikes</td><td data-label="Direction">Capital tax down, labour law reshaped</td></tr>
+<tr><th scope="row" data-label="Year">2022–2026</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Six minimum wage rises, from €650 to €920</td><td data-label="Direction">Floor raised by government decision</td></tr>
+<tr><th scope="row" data-label="Year">2023</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Presumptive minimum income for the self-employed (Law 5073/2023), upheld by the Council of State</td><td data-label="Direction">Enforcement against under-declaration</td></tr>
+<tr><th scope="row" data-label="Year">2025</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Law 5239/2025, allowing working days of up to 13 hours with the employee's consent</td><td data-label="Direction">More employer flexibility</td></tr>
+<tr><th scope="row" data-label="Year">2025–2026</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Tripartite agreement (November 2025) and Law 5278/2026 easing the extension of sectoral agreements, under the EU Minimum Wage Directive</td><td data-label="Direction">Partial restoration of bargaining</td></tr>
+<tr><th scope="row" data-label="Year">Jan 2026</th><td data-label="Government">Nea Demokratia</td><td data-label="Choice">Law 5246/2025: most income tax rates cut by 2 points, lower rates on rental income</td><td data-label="Direction">First broad cut in tax on wages, also a cut for landlords</td></tr>
+</tbody></table>
+<figcaption>Figure 2. The choices, by government, 2011–2026. Decisions on wage-setting and tax that shaped the split between wages and profits. Sources: ENA Institute (Karamessini, December 2026), Graph 4; Eurofound; OECD Economic Outlook 2019; PwC Greece; WorldwideERC; EY; Taxheaven; Greek Reporter; Lockton; Zeya; KPMG Greece.</figcaption></figure>
+```
+
+From 2010 to 2018, inside the euro and with no currency to devalue, the creditors and successive governments made wages the adjustment variable. The doctrine had a German pedigree. Germany's Agenda 2010 and the Hartz labour market reforms of 2003–2005 were widely held up as the template for the euro crisis countries, with structural reform, wage restraint and flexibility as the road back to competitiveness. Greece's programme was not a copy. Hartz centred on unemployment benefits, activation, temporary work and mini-jobs, in a country that then had no statutory minimum wage. Greece went further. Under PASOK and then a coalition that included Nea Demokratia, the extension of sector-wide agreements was suspended from 2011 and the minimum wage cut by 22 per cent in 2012. What travelled from Germany was the belief that labour costs had to come down, although later assessments find that Hartz's own economic effect was modest and that it mainly pushed down low wages.
+
+SYRIZA governed inside the same programme from 2015. The report's own tax chart shows the sharpest single-year widening of the gap between the taxation of labour and capital in 2016–2017. At the programme's end in 2018 SYRIZA restored the extension of sectoral agreements, and in February 2019 it raised the minimum wage from €586 to €650.
+
+From 2019 Nea Demokratia combined three things: early cuts to taxes on profits, dividends and property, more flexibility for employers in 2019, 2021 and 2025, and a minimum wage raised by government decision from €650 to €920. Its defenders point to more than 550,000 new jobs by the government's count and a minimum wage up 41.5 per cent since 2019. The ENA data show the other face of the same model, a wage share that kept falling and capital and business income gathering at the top. Both rest on official figures, so the disagreement is about priorities.
+
+In my reading the order is telling. Corporate tax was cut from 28 to 22 per cent and the tax on dividends from 10 to 5 per cent in 2019–2021, while the first broad cut in tax on wages took effect in January 2026 (Law 5246/2025), about eighteen months before the elections due by mid-2027. Wage gains arrived as something granted by government rather than won through bargaining. Collective bargaining returned only partly, through the EU Minimum Wage Directive and the 2026 law that followed it, and slowly. Seven months after that law, only two of ten new sectoral agreements had been extended to whole sectors.
+
+Not everything was a choice. Imported inflation, the euro, the emigration of skilled workers and weak productivity narrowed the options. The report, for its part, blames 2012 and 2019 and passes over the SYRIZA years. Read across all governments since 2012, the shift is a pattern, not the work of one party.
+
+## The Double Economy
+
+I use the term Double Economy for the gap between Greece's macroeconomic success and the lived experience of most of its people. One economy, which I call the rated economy, is the one the headline figures describe: growth, primary surpluses, credit ratings, bank profits, tourist arrivals and asset prices. The other, the wage economy, is the economy of wages, rents paid and household budgets. Both are real. The ENA report is the strongest single piece of distributional evidence for the gap so far, because it shows the two economies coming apart inside one official dataset.
+
+Three mechanisms explain why gains in the first economy do not reach the second, and the report supplies evidence for each (Figure 3).
+
+```{=html}
+<figure class="data-table stacked"><table><thead><tr><th scope="col">Mechanism</th><th scope="col">What it means</th><th scope="col">What the evidence shows</th><th scope="col">How far it carries</th></tr></thead><tbody><tr><th scope="row" data-label="Mechanism">Rent capture</th><td data-label="What it means">Income from tourism, property and other assets goes to their owners, while costs such as higher rents fall on others</td><td data-label="What the evidence shows">Richest tenth's share of capital income up from 39.5 to 51.2 per cent, richest 1 per cent's from 9.3 to 16.1 (2014–2024)<br><b>OECD:</b> 62 per cent of Airbnb listings from hosts with more than three listings (2025)</td><td data-label="How far it carries">Strong on concentration; the rental channel is plausible but not measured</td></tr>
+<tr><th scope="row" data-label="Mechanism">A broken transmission</th><td data-label="What it means">Growth and new jobs do not turn into higher real pay per worker</td><td data-label="What the evidence shows">Wage share down from 63.4 (2012) to 56.7 per cent of GDP (2025); mean real wage income up only 1–3 per cent in a decade (author's calculation)<br><b>OECD:</b> real average wage down 6 per cent in the decade to 2025</td><td data-label="How far it carries">Strong</td></tr>
+<tr><th scope="row" data-label="Mechanism">Fiscal incidence</th><td data-label="What it means">Compared with the EU average, revenue leans on labour and consumption, and less on capital and property</td><td data-label="What the evidence shows">Implicit tax rate of 44.8 per cent on labour, the EU's highest, against 23 per cent on capital (2024)</td><td data-label="How far it carries">Strong on the burden; the gap is not new and includes pension contributions</td></tr>
+</tbody></table>
+<figcaption>Figure 3. Three mechanisms and what the report shows. Sources: ENA Institute (Karamessini, December 2026); European Commission, Annual Report on Taxation 2026; OECD Economic Surveys: Greece 2026. The real-terms wage figure is the author's calculation from the ENA report and consumer price data.</figcaption></figure>
+```
+
+**Rent capture.** Income from tourism, property and other assets goes to those who own them, while the costs, above all higher rents, fall on those who do not. The report shows the concentration directly. It cannot test the tourism and rental channel, because it does not split capital income by type, but the OECD's data make that channel plausible. In 2025, 62 per cent of Airbnb listings came from hosts with more than three listings. Household net wealth per head reached about 2.6 times its 2014 level (read from the OECD's chart), amid what the OECD, citing the ECB, calls "historically high wealth concentration". Rents have risen 21 per cent since 2017.
+
+**A broken transmission.** Growth and new jobs do not turn into higher real pay per worker. The link between what the economy produces and what workers are paid is weak, not least when collective bargaining covers so few of them.
+
+**Fiscal incidence.** Compared with the EU average, Greece raises an unusually large share of its revenue from labour and consumption and a small share from capital and property.
+
+The report also clarifies where one economy ends and the other begins. The line between the two economies runs between sources of income and ownership of assets, not between high and low pay. A household living on wages with no property to let belongs to the wage economy whatever its pay. A professional practice or a tourism business near the top belongs to the rated economy, even though the survey files its income under labour.
+
+In my interpretation, which the report does not test, a growth model led by tourism, property and services produces exactly the kinds of income that concentrated, proprietor income and rents. If so, the pattern is structural rather than a passing effect of the recovery. It would also help explain why so many Greeks feel poorer during a recovery. In 2025 Greece had the EU's highest subjective poverty rate, at 67.2 per cent according to Eurostat. Wage earners saw jobs return but little real gain per head, while the gains they could see around them, in rents, tourism businesses and professional fees, went to others.
+
+## What the report does not cover
+
+The report covers 2014–2024, the years for which the survey microdata exist, with a single set of national accounts figures for 2025. Its causal story stops in 2023. The general indicators since then do not suggest a reversal. The AMECO forecast puts the wage share for 2026 roughly level with 2025 (read from the report's chart). Eurostat's figures for 2025 show severe material and social deprivation rising to 14.9 per cent, the third highest rate in the EU, against a falling EU trend, even as the minimum wage kept rising. The next EU-SILC wave, for income year 2025, should on ELSTAT's recent timing appear in spring 2027 and will be the real test.
+
+A few caveats apply to the findings themselves. The decade is measured from 2014, near the bottom of the crisis, which flatters the rise in capital income. The survey under-records some capital and business income, so the true concentration is probably higher than shown. Part of the 2024 rise in self-employment income may reflect tougher tax rules that made people declare more. And because the report does not split capital income into rents, interest and dividends, the role of tourism and short-term rentals can be inferred but not measured.
+
+## Conclusion
+
+Greece's recovery was real, and so was its split. Wages became more equal because the floor rose while the top of the pay scale stood still. Income from owning things, from property, businesses and financial assets, gathered at the top. The official measure of inequality fell because it looks mainly at wages and pensions. Labour and consumption carried the fiscal surplus, while policy raised the after-tax returns on the very assets whose income concentrated.
+
+None of this was fate. The choices behind it were made by governments of every colour, and Europe pushed first one way and then the other, demanding decentralised bargaining in 2012 and legislating to rebuild it a decade later. The question the ENA report leaves open is not whether Greece recovered, but who the recovery was for, and whether the next round of policy will change that balance.
+
+## Sources
+
+Figures marked as my calculation are derived from the sources below. Figures read from charts are approximate. Everything else is stated by the source named.
+
+### Main source
+
+- Karamessini, Maria (December 2026), «Μερίδιο των μισθών, φορολογία και εισοδηματικές ανισότητες στην Ελλάδα», ENA Institute for Alternative Policies
+
+### Theory, as cited in the ENA report
+
+- [Atkinson, Anthony B. (2009), "Factor shares: the principal problem of political economy?", Oxford Review of Economic Policy 25(1), pp. 3–16](https://doi.org/10.1093/oxrep/grp007)
+- [Milanovic, Branko (2017), "Increasing capital income share and its effect on personal income inequality", in H. Boushey, J. B. DeLong and M. Steinbaum (eds), After Piketty: The Agenda for Economics and Inequality, Harvard University Press, pp. 235–258](https://stonecenter.gc.cuny.edu/files/2017/05/milanovic-increasing-capital-income-share-and-its-effect-on-personal-income-inequality-2017.pdf)
+
+### Added evidence
+
+- [OECD (2026), OECD Economic Surveys: Greece 2026](https://doi.org/10.1787/14edd919-en), chapters 1, 3 and 4; Figures 1.2 and 1.18 read from the charts
+- Eurostat, EU Labour Force Survey, [lfsa_egaps](https://ec.europa.eu/eurostat/databrowser/view/lfsa_egaps/default/table) and [lfsa_esgan2](https://ec.europa.eu/eurostat/databrowser/view/lfsa_esgan2/default/table)
+
+### Official statistics and tax
+
+- [ELSTAT, income inequality, SILC 2025 (income year 2024), 19 March 2026](https://www.statistics.gr/documents/20181/1a15bbfa-74f9-1101-7381-56a83db53ad9)
+- [European Commission, Annual Report on Taxation 2026, 10 July 2026](https://taxation-customs.ec.europa.eu/taxation/economic-analysis/annual-report-taxation_en)
+- [To Vima, 14 July 2026, on VAT and labour taxation in the Annual Report on Taxation 2026](https://www.tovima.com/finance/greece-bucks-eu-trend-leaning-ever-harder-on-vat/) and [Greek Reporter, 15 July 2026, on the implicit tax rate on labour](https://greekreporter.com/2026/07/15/greece-eu-highest-tax-rate-labor/)
+- [Eurostat, EU-SILC quality metadata for Greece](https://ec.europa.eu/eurostat/cache/metadata/en/ilc_simsilc_el.htm)
+- [in.gr, 24 April 2025, on incomes declared for 2023](https://www.in.gr/2025/04/24/economy/poso-ayksithikan-ta-eisodimata-2024-ta-tekmiria-dagkosan-2-stous-10-forologoumenous/)
+- OECD unemployment rate ([FRED](https://fred.stlouisfed.org/data/LRUNTTTTGRA156N)), OECD consumer prices ([FRED](https://fred.stlouisfed.org/series/GRCCPIALLAINMEI)) and Eurostat HICP ([FRED](https://fred.stlouisfed.org/data/CP0000GRM086NEST)), used for the real-terms calculations
+- [Brussels Times, 8 December 2026, on subjective poverty](https://www.brusselstimes.com/2441210/subjective-poverty-rates-still-rising-in-eu-as-women-children-bear-brunt) and [To Vima, 17 November 2026, on severe deprivation](https://www.tovima.com/society/greece-3rd-highest-in-severe-deprivation-in-eu-eurostat-says/), both reporting Eurostat
+
+### Wages, bargaining and policy
+
+- [WSI Böckler minimum wage database, Greece](https://www.boeckler.de/pdf/ta_greece_mwdb.pdf) and [Ius Laboris via JD Supra, on the April 2026 minimum wage and the rise since 2019](https://www.jdsupra.com/legalnews/greece-minimum-wage-rises-in-april-2026-7948107/)
+- [Greek Reporter, 26 March 2026, on six minimum wage rises](https://greekreporter.com/2026/03/26/greece-minimum-wage-hike-920-euros/) and [To Vima, 1 May 2026, on jobs since 2019](https://www.tovima.com/politics/mitsotakis-may-day-message-touts-reforms-nods-to-akyla/)
+- [Zeya, on Law 5278/2026](https://www.zeya.com/newsletters/greece-strengthens-collective-bargaining-new-rules-under-law-52782026) and [WageIndicator, on sectoral agreements since the national agreement](https://wageindicator.org/ai/work/collective-bargaining-agreement/updates/2026/greece-ten-sectoral-deals-only-two-extended-since-national-agreement-september-30-2026/)
+- [PwC Greece, Tax Flash, December 2019, on Law 4646/2019](https://www.pwc.com/gr/en/tax-services/news/assets/Tax%20Flash%20-%20Tax%20Law_en.pdf), [EY, on the 2021 corporate tax cut](https://globaltaxnews.ey.com/news/2021-5594-greece-implements-income-tax-reductions-and-other-tax-amendments) and [WorldwideERC, on the 2019 property tax cut](https://www.worldwideerc.org/news/public-policy/greece-to-cut-corporate-tax-rate-for-fiscal-2019)
+- [Proto Thema, 6 September 2025, on the announced tax reform](https://en.protothema.gr/2025/09/06/mitsotakis-tax-revolution-major-tax-cuts-for-young-people-families-and-property-see-rates-and-examples/) and [KPMG Greece, November 2025, on Law 5246/2025](https://kpmg.com/gr/en/insights/2025/11/tax-updates-20112025.html)
+- [Eurofound, Greece background](https://www.eurofound.europa.eu/countries/greece/background), [Eurofound, Q4 2019](https://www.eurofound.europa.eu/en/publications/all/greece-latest-developments-working-life-q4-2019), [Eurofound, industrial action and disputes](https://www.eurofound.europa.eu/countries/greece/industrial-action-and-disputes) and [OECD Economic Outlook 2019, Greece](https://www.oecd.org/en/publications/2019/05/oecd-economic-outlook-volume-2019-issue-1_432786b2/full-report/component-23.html)
+- [Greek Reporter, 16 October 2025](https://greekreporter.com/2025/10/16/greek-parliament-approves-new-labor-law-13-hour-workday/) and [Lockton](https://global.lockton.com/us/en/news-insights/greece-introduces-major-labor-law-reform), on Law 5239/2025, and [Taxheaven, Council of State 1796/2025](https://www.taxheaven.gr/circulars/53938/ste-1796-2025)
+
+### Germany and the Hartz reforms
+
+- [Dauderstädt, Michael and Julian Dederke (2012), Reformen und Wachstum: Die deutsche Agenda 2010 als Vorbild für Europa?, Friedrich-Ebert-Stiftung, WISO direkt](https://collections.fes.de/publikationen/ident/fes/09197)
+- [Odendahl, Christian (2017), The Hartz myth: A closer look at Germany's labour market reforms, Centre for European Reform](https://www.cer.eu/sites/default/files/pbrief_german_labour_19.7.17.pdf)
+
+### Author and institute
+
+- [in.gr, 9 March 2015](https://www.in.gr/2015/03/09/greece/i-maria-karamesini-nea-dioikitis-toy-oaed/), [CNN Greece, 3 January 2019](https://www.cnn.gr/ellada/story/160477/oaed-24-000-theseis-ergasias-apo-ta-nea-programmata) and [Parapolitika, 29 March 2023, on ENA's founding](https://www.parapolitika.gr/politiki/article/1262468/sunedrio-ena-ta-shedia-tou-oikonomikou-think-tank-tou-suriza-gia-anaptuxiako-kratos-kai-epiheirimatikous-thulakes/)
+
+### Related
+
+- [Højgaard, Mads Henrik (June 2026), The Anatomy of a Selective Success Story](https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f/)
+
+## A note on AI use
+
+The article was drafted through a manually made outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.

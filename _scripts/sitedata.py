@@ -164,7 +164,12 @@ def talks_html():
         d = _date(t["date"])
         article = ""
         if t.get("article"):
-            article = (f'<p class="series-more"><a href="{esc(t["article"])}">'
+            where = str(t["article"])
+            if not re.match(r"https?://", where):
+                if not (ROOT / where / "index.qmd").exists():
+                    raise SystemExit(f'_data/talks.yml: there is no article in the folder "{where}" ({t["title"]})')
+                where = base + where.rstrip("/") + "/index.html"
+            article = (f'<p class="series-more"><a href="{esc(where)}">'
                        f'Read the article: {esc(t.get("article-title", t["title"]))}</a></p>')
         blocks.append(
             f'<section class="series-block">'

@@ -7,7 +7,8 @@
 #            or a full address if it lives somewhere else
 #   date     year-month-day
 #   summary  one or two sentences
-#   article  (optional) the address of the article it belongs to
+#   article  (optional) the article it belongs to: its folder in this
+#            site, or a full address
 #   article-title  (optional) the name of that article
 #
 # The newest is shown first, whatever the order here. To take one off
@@ -18,7 +19,7 @@
   link: talks/step-back/
   date: 2026-12-22
   summary: "A recovery, but for whom? One drawing of a café in Athens, in twelve steps. Up close the recovery looks equal. From across the street you see who owns the building."
-  article: "https://www.linkedin.com/pulse/recovery-whom-wages-wealth-tax-greece-20142024-mads-henrik-h%C3%B8jgaard-2e8if/"
+  article: posts/2026-12-17-a-recovery-but-for-whom/
   article-title: "A Recovery, But for Whom?"
 
 - title: "The Double Economy of Greece"

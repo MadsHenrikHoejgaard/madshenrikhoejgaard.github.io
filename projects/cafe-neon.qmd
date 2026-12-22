@@ -5,7 +5,7 @@ listing:
   id: series
   contents:
     - ../external.yml
-    - ../posts
+    - "../posts/*/index.qmd"
   include:
     series: "cafe-neon"
   template: ../_listing/ledger.ejs

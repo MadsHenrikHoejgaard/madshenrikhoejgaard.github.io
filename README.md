@@ -44,6 +44,10 @@ Files ending in `.qmd` are ordinary text written in Markdown: `*italic*`, `**bol
 
 Write the description in your own words. Do not paste text from the original article.
 
+## An article that is both here and on LinkedIn
+
+The full text is a folder in `posts/`, like any post, with two extra lines in its header: `linkedin:` with the address on LinkedIn, and `series:` as in `external.yml`. Remove the entry for the same article from `external.yml`, so that it is listed and counted once. `posts/2026-12-17-a-recovery-but-for-whom/` is an example.
+
 ## Write a new post
 
 1. On GitHub, click **Add file**, then **Create new file**.

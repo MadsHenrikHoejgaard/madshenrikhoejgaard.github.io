@@ -36,6 +36,9 @@ const splitDate = (d) => {
 <% if (item.outlet) { %>
   <p class="entry-outlet"><%= outletPrefix(item.outlet) %> <%= item.outlet %></p>
 <% } %>
+<% if (item.linkedin) { %>
+  <p class="entry-outlet">Full text here, also <a href="<%- item.linkedin %>" class="no-external-icon">on LinkedIn</a></p>
+<% } %>
 <% if (item.description) { %>
   <p class="entry-description listing-description"><%= item.description %></p>
 <% } %>
