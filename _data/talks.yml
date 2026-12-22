@@ -1,0 +1,27 @@
+# ------------------------------------------------------------------
+# PRESENTATIONS ON THE PROJECTS PAGE
+#
+# Each presentation has:
+#   title    the name readers see
+#   link     its folder in this site, such as  talks/step-back/
+#            or a full address if it lives somewhere else
+#   date     year-month-day
+#   summary  one or two sentences
+#   article  (optional) the address of the article it belongs to
+#   article-title  (optional) the name of that article
+#
+# The newest is shown first, whatever the order here. To take one off
+# the page for now, put a # in front of each of its lines.
+# ------------------------------------------------------------------
+
+- title: "Step Back"
+  link: talks/step-back/
+  date: 2026-12-22
+  summary: "A recovery, but for whom? One drawing of a café in Athens, in twelve steps. Up close the recovery looks equal. From across the street you see who owns the building."
+  article: "https://www.linkedin.com/pulse/recovery-whom-wages-wealth-tax-greece-20142024-mads-henrik-h%C3%B8jgaard-2e8if/"
+  article-title: "A Recovery, But for Whom?"
+
+- title: "The Double Economy of Greece"
+  link: https://madshenrikhoejgaard.github.io/gap-talk/
+  date: 2026-12-16
+  summary: "Seven slides on the discrepancy between Greece's macroeconomic success and the lived experience of its population. Use the arrow keys to move through them, or scroll on a phone."

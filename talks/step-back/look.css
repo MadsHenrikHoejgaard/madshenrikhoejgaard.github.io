@@ -1,0 +1,53 @@
+/* Colours, type and layout. You do not need to open this file. */
+@font-face{font-family:"GFS Didot";src:url(fonts/GFSDidot-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Literata;src:url(fonts/Literata-Variable.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{--board:#000549;--chalk:#EEEBE3;--soft:#B4BBD3;--link:#8ED3E3;--gold:#E3B45B}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--board);color:var(--chalk);font:17px/1.5 Literata,Georgia,serif;overflow:hidden;
+  display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1.5fr) minmax(340px,1fr);grid-template-areas:"pic words" "pic nav"}
+#picture{grid-area:pic;position:relative;overflow:hidden}
+#picture svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+main{grid-area:words;display:grid;overflow:hidden}
+section{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .35s;overflow-y:auto;padding:clamp(24px,5vh,64px) clamp(20px,3vw,48px) 20px;display:flex;flex-direction:column;justify-content:safe center}
+section.on{visibility:visible;opacity:1;transition:opacity .5s .3s}
+section>*{max-width:32rem}
+h1,h2{font-family:"GFS Didot",Didot,Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .45em;text-wrap:balance}
+h1{font-size:clamp(46px,6vw,80px)}h2{font-size:clamp(29px,3.1vw,44px)}
+p{margin:0 0 .8em}.lead{font-size:1.3em;line-height:1.35;text-wrap:balance}
+dl{margin:.4em 0 .6em}dt{color:var(--soft);font-size:15px;line-height:1.35}
+dd{margin:0 0 .7em;font-family:"GFS Didot",Didot,Georgia,serif;font-size:22px;line-height:1.2}
+dd b{font-weight:400;font-size:36px;color:var(--gold)}
+b{font-weight:650}.source{font-size:14px;line-height:1.4;color:var(--soft);margin-top:.5em}
+a{color:var(--link)}ul{margin:0 0 1em;padding-left:1.1em}li{margin-bottom:.5em}
+.notices{padding:0;list-style:none;font-size:16px;line-height:1.4}.notices li{border-top:1px solid #ffffff40;padding-top:.5em}
+[data-step=sources]{justify-content:flex-start;font-size:16px}
+nav{grid-area:nav;display:flex;align-items:center;gap:16px;padding:12px clamp(20px,3vw,48px) max(20px,env(safe-area-inset-bottom))}
+button{font:600 16px/1.1 Literata,Georgia,serif;min-height:46px;padding:0 18px;border:1px solid var(--soft);border-radius:4px;background:none;color:var(--chalk);cursor:pointer}
+#next,#light{background:var(--chalk);color:var(--board);border-color:var(--chalk)}
+#light{align-self:flex-start;margin-top:12px}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+#trail{flex:1;height:4px;border-radius:2px;background:#ffffff2e}
+#trail i{display:block;height:100%;width:0;border-radius:2px;background:var(--gold);transition:width .6s}
+.years{display:flex;margin:4px 0 14px}.years button{border-radius:0;min-width:92px}
+.years button:first-child{border-radius:4px 0 0 4px;border-right:0}.years button:last-child{border-radius:0 4px 4px 0}
+.years [aria-pressed=true]{background:var(--gold);color:var(--board);border-color:var(--gold)}
+label{display:block;font-size:19px}output{color:var(--gold);font-size:28px}
+input[type=range]{width:100%;max-width:32rem;height:44px;accent-color:var(--gold);margin:0}
+[hidden]{display:none!important}
+/* labels that stand on the drawing, always the same size on screen */
+.tag{position:absolute;left:0;top:0;font-size:15px;line-height:1.2;white-space:nowrap;opacity:0;transition:opacity .4s;pointer-events:none}
+.tag.on{opacity:1}.tag b{display:block;font:400 26px/1 "GFS Didot",Didot,Georgia,serif;color:var(--gold)}
+.lamp{transition:transform 1.2s cubic-bezier(.5,0,.2,1),opacity .6s}
+#receipt{transition:transform 2s .9s cubic-bezier(.3,0,.3,1)}
+@media(max-width:760px){
+  body{font-size:16px;grid-template:minmax(0,1fr) minmax(0,auto) auto/minmax(0,1fr);grid-template-areas:"pic" "words" "nav"}
+  main{height:46svh}section{padding:14px 20px 6px;justify-content:flex-start}
+  h2{font-size:27px;margin-bottom:.3em}h1{font-size:46px}.lead{font-size:1.18em}p{margin-bottom:.6em}
+  dl{margin:.2em 0}dt{font-size:14px}dd{font-size:18px;margin-bottom:.4em}dd b{font-size:28px}.source{font-size:13px}
+  body.long main{height:58svh}.notices{font-size:15px}.tag{font-size:13px}.tag b{font-size:20px}
+  nav{padding:8px 20px max(12px,env(safe-area-inset-bottom))}
+  body.reading #picture{display:none}body.reading main{height:auto}body.reading{grid-template-rows:0 minmax(0,1fr) auto}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

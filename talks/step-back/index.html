@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Step Back</title>
+<meta name="description" content="A recovery, but for whom? Wages, wealth and tax in Greece, 2014–2024, told as one drawing of a café that the reader keeps stepping back from.">
+<meta name="author" content="Mads Henrik Højgaard">
+<link rel="stylesheet" href="look.css">
+</head>
+<body>
+
+<div id="picture" aria-hidden="true"></div>
+
+<main id="words">
+
+<!-- ================================================================
+     THE WORDS
+     One block for each step, in the order the reader meets them.
+     Change the text between > and <. Leave the rest as it is.
+
+     A number written as  data-figure="..."  comes from figures.js.
+     Change it there, not here.
+     ================================================================ -->
+
+<!-- COVER -->
+<section data-step="cover">
+  <h1>Step Back</h1>
+  <p class="lead">A recovery, but for whom?</p>
+  <p>Wages, wealth and tax in Greece, 2014–2024. One drawing in twelve steps, by Mads Henrik Højgaard.</p>
+</section>
+
+<!-- STEP 1 -->
+<section data-step="cup">
+  <h2>The cup</h2>
+  <p>This is Café NEON in Athens. It does not exist.</p>
+  <p>The figures in this story do.</p>
+</section>
+
+<!-- STEP 2 -->
+<section data-step="table">
+  <h2>Greece came back</h2>
+  <p>Look closely, and the recovery seems equal. More people are in work, and the café is open late.</p>
+  <dl>
+    <dt>Unemployment, 2014 to 2024</dt>
+    <dd><b data-figure="unemployment, 2014"></b> to <b data-figure="unemployment, 2024"></b> per cent</dd>
+  </dl>
+  <p class="source">Source: OECD unemployment rate.</p>
+</section>
+
+<!-- STEP 3 -->
+<section data-step="payslip">
+  <h2>Pay became more equal</h2>
+  <p>It did so because the floor rose, while the middle and the top stood still.</p>
+  <dl>
+    <dt>Monthly minimum wage, 2014 to April 2024</dt>
+    <dd>€<b data-figure="minimum wage, 2014"></b> to €<b data-figure="minimum wage, 2024"></b></dd>
+    <dt>The poorer half's share of all wages, 2014 to 2024</dt>
+    <dd><b data-figure="wages, poorer half, 2014"></b> to <b data-figure="wages, poorer half, 2024"></b> per cent</dd>
+  </dl>
+  <p class="source">Sources: WSI minimum wage database; ENA Institute, Table 1.</p>
+</section>
+
+<!-- STEP 4 -->
+<section data-step="counter">
+  <h2>Behind the counter, the other way</h2>
+  <p>Income from running a business gathered at the top.</p>
+  <dl>
+    <dt>The richest tenth's share of self-employment income, 2014 to 2024</dt>
+    <dd><b data-figure="self-employment, richest tenth, 2014"></b> to <b data-figure="self-employment, richest tenth, 2024"></b> per cent</dd>
+    <dt>The poorer half's share</dt>
+    <dd><b data-figure="self-employment, poorer half, 2014"></b> to <b data-figure="self-employment, poorer half, 2024"></b> per cent</dd>
+  </dl>
+  <p class="source">Source: ENA Institute, Table 1.</p>
+</section>
+
+<!-- STEP 5 -->
+<section data-step="surveyor">
+  <h2>The surveyor counts the cups</h2>
+  <p>He counts correctly. The Gini, the usual measure of inequality, looks at one year's income, and that is mostly wages and pensions.</p>
+  <dl>
+    <dt>Gini coefficient, income years 2014 to 2024</dt>
+    <dd><b data-figure="gini, 2014"></b> to <b data-figure="gini, 2024"></b></dd>
+  </dl>
+  <p class="source">Source: ELSTAT. A lower number means less inequality.</p>
+</section>
+
+<!-- STEP 6 -->
+<section data-step="wages">
+  <h2>Now step back</h2>
+  <p>Each floor is a tenth of the population, the richest at the top. Each lamp is 1 per cent of all wages. Change the year, and they spread down the building.</p>
+  <div class="years" role="group" aria-label="Year"><button data-year="2014">2014</button><button data-year="2024">2024</button></div>
+  <p class="source">Source: ENA Institute, Table 1. The study gives three groups, so the lamps are spread evenly over the floors within each group.</p>
+</section>
+
+<!-- STEP 7 -->
+<section data-step="guess">
+  <h2>Your guess</h2>
+  <div class="before">
+    <p>The same building, but now the lamps are income from rents, interest and dividends. How many of the hundred burn on the top floor?</p>
+    <label for="guess">My guess: <output id="guessed">20</output></label>
+    <input id="guess" type="range" min="0" max="100" value="20">
+    <button id="light">Light the lamps</button>
+  </div>
+  <div class="after" hidden>
+    <p><span id="verdict"></span> In 2014 it was <b data-figure="capital, richest tenth, 2014"></b>.</p>
+    <p>The richest 1 per cent alone went from <b data-figure="capital, richest 1, 2014"></b> to <b data-figure="capital, richest 1, 2024"></b>.</p>
+    <div class="years" role="group" aria-label="Year"><button data-year="2014">2014</button><button data-year="2024">2024</button></div>
+  </div>
+  <p class="source">Source: ENA Institute, Table 1. Net capital income, in per cent.</p>
+</section>
+
+<!-- STEP 8 -->
+<section data-step="both">
+  <h2>Both are true</h2>
+  <p>Pay became more equal. Owning became less equal.</p>
+  <p class="lead">The line runs between earning and owning, not between high and low pay.</p>
+  <p class="source">Source: ENA Institute, Table 1. Both buildings show 2024.</p>
+</section>
+
+<!-- STEP 9 -->
+<section data-step="bill">
+  <h2>Who pays for the surplus?</h2>
+  <p>Greece taxes labour at the highest rate in the EU, and almost twice as heavily as capital. VAT's share of tax revenue also grew more than in any other EU country.</p>
+  <p class="source">Sources: European Commission, Annual Report on Taxation 2026, implicit tax rates for 2024; VAT, 2014–2024, as reported by To Vima, 14 July 2026.</p>
+</section>
+
+<!-- STEP 10 -->
+<section data-step="notices">
+  <h2>None of this was fate</h2>
+  <ul class="notices">
+    <li><b>2011, PASOK.</b> The extension of sector-wide pay agreements is suspended.</li>
+    <li><b>2012, a coalition including Nea Demokratia.</b> The minimum wage is cut by 22 per cent.</li>
+    <li><b>2015–2019, SYRIZA.</b> The gap between tax on labour and on capital widens sharply. The minimum wage rises to €650.</li>
+    <li><b>From 2019, Nea Demokratia.</b> Tax falls from 28 to 22 per cent on profits and from 10 to 5 on dividends. The minimum wage reaches €830 in 2024.</li>
+  </ul>
+  <p class="source">Sources: see the article and the last page. The first two were part of the programmes agreed with Greece's creditors.</p>
+</section>
+
+<!-- STEP 11 -->
+<section data-step="absent">
+  <h2>Not in the room</h2>
+  <p>The survey asks households living in Greece. Those who left are not in it. Neither are owners abroad.</p>
+  <p>The study's author, Maria Karamessini, headed the public employment service under the SYRIZA-led government. The survey data behind it are official.</p>
+  <p class="source">Source: ENA Institute, December 2026; in.gr, 9 March 2015.</p>
+</section>
+
+<!-- STEP 12 -->
+<section data-step="closer">
+  <h2>Step closer</h2>
+  <p>The same cup.</p>
+  <p class="lead">The question is not whether Greece recovered, but who the recovery was for.</p>
+</section>
+
+<!-- LAST PAGE: SOURCES -->
+<section data-step="sources">
+  <h2>Sources</h2>
+  <p>The café and its people are invented. Their figures are for Greece, never for a character.</p>
+  <p><a href="https://www.linkedin.com/pulse/recovery-whom-wages-wealth-tax-greece-20142024-mads-henrik-h%C3%B8jgaard-2e8if/">Read the article this is based on: A Recovery, But for Whom?</a></p>
+  <ul>
+    <li><b>Shares of wages, capital income and self-employment income:</b> Maria Karamessini, <a href="https://tvxs.gr/oikonomia/oikonomia-meridio-ton-misthon-forologia-kai-eisodimatikes-anisotites-stin-ellada/">Wage share, taxation and income inequalities in Greece</a> (in Greek), ENA Institute, December 2026, Table 1, from EU-SILC survey data for income years 2014 and 2024.</li>
+    <li><b>Gini coefficient:</b> <a href="https://www.statistics.gr/documents/20181/1a15bbfa-74f9-1101-7381-56a83db53ad9">ELSTAT, income inequality, SILC 2025</a>, 19 March 2026.</li>
+    <li><b>Unemployment:</b> <a href="https://fred.stlouisfed.org/data/LRUNTTTTGRA156N">OECD unemployment rate, via FRED</a>.</li>
+    <li><b>Minimum wage:</b> <a href="https://www.boeckler.de/pdf/ta_greece_mwdb.pdf">WSI Böckler minimum wage database, Greece</a>.</li>
+    <li><b>Implicit tax rates:</b> <a href="https://taxation-customs.ec.europa.eu/taxation/economic-analysis/annual-report-taxation_en">European Commission, Annual Report on Taxation 2026</a>. The rate on labour includes social contributions.</li>
+    <li><b>VAT:</b> <a href="https://www.tovima.com/finance/greece-bucks-eu-trend-leaning-ever-harder-on-vat/">To Vima, 14 July 2026</a>.</li>
+    <li><b>Taxes on profits and dividends:</b> <a href="https://www.pwc.com/gr/en/tax-services/news/assets/Tax%20Flash%20-%20Tax%20Law_en.pdf">PwC Greece, December 2019</a>, and <a href="https://globaltaxnews.ey.com/news/2021-5594-greece-implements-income-tax-reductions-and-other-tax-amendments">EY, 2021</a>.</li>
+  </ul>
+  <p>Wages are not all of labour income. When the study adds self-employment, the richest tenth's share hardly moves (30.5 to 30.1 per cent), because the two kinds of income went opposite ways.</p>
+  <p>The survey under-records some capital and business income, so the real concentration is probably higher. The study does not split capital income into rents, interest and dividends.</p>
+</section>
+
+</main>
+
+<!-- Buttons. The words on them can be changed. -->
+<nav aria-label="Steps">
+  <button id="back">Back</button>
+  <div id="trail" role="img"></div>
+  <button id="next">Step back</button>
+</nav>
+
+<script src="figures.js"></script>
+<script src="drawing.js"></script>
+<script src="move.js"></script>
+</body>
+</html>

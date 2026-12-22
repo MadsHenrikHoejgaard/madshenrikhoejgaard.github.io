@@ -90,6 +90,18 @@ To start a new series:
 2. Open one of the small series pages in `projects/`, such as `projects/portraits.qmd`, copy its contents, and create a new file in `projects/` named after the id, for example `projects/elections.qmd`. Change the title, the text and the id in the line `series: "portraits"`.
 3. Add `series: [elections]` to the pieces that belong to it.
 
+## Presentations
+
+Each presentation is a folder inside `talks/`, and the Projects page builds its list from `_data/talks.yml`. Nothing needs a repository or settings of its own.
+
+**Add one.** Put its folder in `talks/`, with a file named `index.html` in it. Then copy an entry in `_data/talks.yml` and change the details. If the folder name in the entry is misspelled, the build stops and says so, and the live site stays as it was.
+
+**Change words in Step Back.** Open `talks/step-back/index.html`. Every step is a marked block. Change the text and commit.
+
+**Change a number in Step Back.** Open `talks/step-back/figures.js`. Change the number there, once. The words and the lamps follow.
+
+**Undo a change.** Open the file, click **History**, choose the version before the mistake, click the three dots, then **View file**. Copy its contents back into the file and commit.
+
 ## The map of the writing
 
 The map at the end of the Projects page shows the places listed in `_data/places.yml`, with the pieces whose entry has a matching `place:` line. To add a place, copy one entry in `_data/places.yml`, give it an id, a name and its latitude and longitude (right-click the spot in Google Maps or OpenStreetMap to see them), then use the id in `place:` lines. If two names overlap on the map, change `label:` to `left`, `right`, `above` or `below`.

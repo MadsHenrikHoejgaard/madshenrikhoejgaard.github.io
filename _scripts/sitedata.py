@@ -150,6 +150,33 @@ def series_overview_html(latest_n=3):
     return lead + '<div class="series-grid">' + "".join(rest) + "</div>"
 
 
+def talks_html():
+    """The presentations listed in _data/talks.yml, newest first."""
+    base = to_root()
+    talks = yaml.safe_load((ROOT / "_data" / "talks.yml").read_text(encoding="utf-8")) or []
+    blocks = []
+    for t in sorted(talks, key=lambda t: _date(t["date"]), reverse=True):
+        link = str(t["link"])
+        if not re.match(r"https?://", link):
+            if not (ROOT / link / "index.html").exists():
+                raise SystemExit(f'_data/talks.yml: there is no presentation in the folder "{link}" ({t["title"]})')
+            link = base + link.rstrip("/") + "/index.html"
+        d = _date(t["date"])
+        article = ""
+        if t.get("article"):
+            article = (f'<p class="series-more"><a href="{esc(t["article"])}">'
+                       f'Read the article: {esc(t.get("article-title", t["title"]))}</a></p>')
+        blocks.append(
+            f'<section class="series-block">'
+            f'<h3 class="series-title"><a href="{esc(link)}">{esc(t["title"])}</a></h3>'
+            f'<p class="series-meta">{d.day} {d.strftime("%B %Y")}</p>'
+            f'<p class="series-summary">{esc(t["summary"])}</p>'
+            f'<p class="series-more"><a href="{esc(link)}">Open the presentation</a></p>'
+            f'{article}</section>'
+        )
+    return "".join(blocks)
+
+
 def series_meta(series_id):
     pieces = [p for p in writing() if series_id in p["series"]]
     return f'{count_words(len(pieces), "piece", "pieces")}, {span(pieces)}' if pieces else ""

@@ -8,7 +8,8 @@ description: "The long-running threads in my writing, and where it is set."
   The series below build themselves. Their names and summaries are in
   _data/series.yml, and a piece joins a series through the series:
   line of its entry in external.yml. The map at the end works the same
-  way, from _data/places.yml and the place: lines.
+  way, from _data/places.yml and the place: lines. The presentations
+  are listed in _data/talks.yml.
   The interactive explorers are listed by hand further down.
 -->
 
@@ -42,18 +43,10 @@ print(sitedata.series_overview_html())
 
 ## Presentations {#talks}
 
-<!--
-  Presentations. Each one has its own address. To add another, copy
-  the block from <section to </section> below, and change the link
-  (it appears twice), title, date and text.
--->
-
-<section class="series-block">
-<h3 class="series-title"><a href="https://madshenrikhoejgaard.github.io/gap-talk/">The Double Economy of Greece</a></h3>
-<p class="series-meta">16 December 2026</p>
-<p class="series-summary">Seven slides on the discrepancy between Greece's macroeconomic success and the lived experience of its population. Use the arrow keys to move through them, or scroll on a phone.</p>
-<p class="series-more"><a href="https://madshenrikhoejgaard.github.io/gap-talk/">Open the presentation</a></p>
-</section>
+```{python}
+#| output: asis
+print(sitedata.talks_html())
+```
 
 ## Where the writing is set {#map}
 
