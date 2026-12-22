@@ -40,7 +40,7 @@ listing:
 My academic and journalistic work is focused on contemporary Greek society, politics and economics, with a background in global studies, migration politics and international relations. I am a deeply curious human with a constant need to take in new knowledge and to analyze and learn.
 
 ::: {.hero-links}
-[More about me](about.qmd) [The Double Economy](projects/double-economy.qmd) [Presentation](https://madshenrikhoejgaard.github.io/gap-talk/)
+[More about me](about.qmd) [The Double Economy](projects/double-economy.qmd) [Presentations](projects.qmd#talks)
 :::
 :::
 :::
