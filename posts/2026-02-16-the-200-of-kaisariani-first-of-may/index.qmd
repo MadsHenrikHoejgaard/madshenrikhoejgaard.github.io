@@ -1,0 +1,135 @@
+---
+title: "The 200 of Kaisariani. First of May, 1944"
+description: "The discovery of photos casts new light on the execution of Greek resistance fighters in May 1944"
+date: 2026-02-16
+categories: [History]
+series: [memory]
+place: [athens]
+image: opening.jpg
+image-alt: "A group of men in shirts and jackets walking past a wall."
+linkedin: "https://www.linkedin.com/pulse/200-kaisariani-first-may-1944-mads-henrik-h%C3%B8jgaard-qcmbf/"
+---
+
+![](opening.jpg){width=657 fig-alt="A group of men in shirts and jackets walking past a wall."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/200-kaisariani-first-may-1944-mads-henrik-h%C3%B8jgaard-qcmbf/) on 16 February 2026.
+:::
+
+## The 200 of Kaisariani: Greece's blood-soaked May Day
+
+On the morning of May 1, 1944, two hundred Greek communist political prisoners were marched from Haidari concentration camp to the Kaisariani Shooting Range on the slopes of Mount Hymettus and executed by machine-gun fire in batches of twenty. The massacre was a German reprisal for the killing of Wehrmacht Major General Franz Krech by ELAS partisans four days earlier, a ratio of fifty Greek lives for each dead German officer. These were not random civilians seized in a roundup. Most had been imprisoned since 1936 under the Metaxas dictatorship, handed to the Axis occupiers when Greece fell in 1941, and shuffled between prisons for eight continuous years without ever regaining their freedom. Their execution on International Workers' Day, a holiday the Metaxas regime had itself abolished, transformed an already symbolically charged date into one of the most potent sites of memory in modern Greek history. Eighty-two years later, in February 2026, the first known photographs of the condemned walking to their deaths surfaced on eBay, reigniting a national debate over how Greece remembers its occupation and its dead.
+
+### From Metaxas's prisons to Hitler's firing squads
+
+The trajectory of the 200 began not under German occupation but under the Greek state itself. On August 4, 1936, General Ioannis Metaxas, with the backing of King George II, suspended parliament and established a fiercely anti-communist dictatorship. The Communist Party of Greece (KKE) was outlawed, and between 1,000 and 5,000 leftists were imprisoned or exiled to Aegean islands and fortress prisons. The primary detention center was the Akronafplia fortress in Nafplio, a medieval castle turned political prison, where KKE cadres, trade unionists, and socialist intellectuals were concentrated from February 1937 onward. The prisoners developed a distinctive collective identity, they called themselves "Akronafpliotes" and composed their own songs, which they would sing on the day of their execution seven years later.
+
+When Germany invaded Greece in April 1941 and the country was divided into German, Italian, and Bulgarian occupation zones, the collaborationist government that replaced Metaxas did not release these political prisoners. Instead, it transferred them, along with detailed lists of known communists compiled by the Greek security services, directly to Axis control. Most of those executed were handed over to the Occupation forces by the previous 4th of August regime. The prisoners passed through Italian custody in the Peloponnese zone, then to the Larissa concentration camp, and finally, after Italy's surrender in September 1943, to Haidari, a former military barracks on the western outskirts of Athens that the Germans converted into a concentration camp under SS administration. At Haidari, the commandant was SS Captain Karl Fischer, who would personally oversee the selection of the 200 condemned.
+
+The German occupation of Greece was among the most brutal in Europe. An estimated 300,000 Athenians died in the Great Famine of 1941–42. The Wehrmacht applied standing reprisal orders, the Sühnebefehl, that mandated the execution of fifty civilians for every wounded German soldier and one hundred for every killed one. In practice, these ratios were applied with devastating frequency: 317 people massacred at Kommeno in August 1943 (including 172 women and 97 children), 693 men and boys shot at Kalavryta in December 1943, 218 civilians slaughtered at Distomo in June 1944. By war's end, approximately 91,000 Greeks had been murdered or shot as hostages, some 1,600 villages and towns had been destroyed, and 80–90 percent of Greece's Jewish population had perished in the Holocaust.
+
+### The killing of General Krech and the reprisal order
+
+![Proclamation of the execution of the 200 in Kathimerini on 30. April, 1944](picture-1.jpg){.tall fig-alt="Printed German proclamation in Greek announcing the execution of 200 communists."}
+
+The specific trigger for the Kaisariani execution was an ELAS ambush near the town of Molaoi in Laconia, on the southern Peloponnese. On April 27, 1944, a platoon of the 8th Laconian Regiment of ELAS under Second Lieutenant Manolis Stathakis attacked a German convoy, killing Major General Franz Krech, commander of the 41st Fortress Division, along with four members of his escort. This came just one day after another humiliation for the Wehrmacht: the kidnapping of Major General Heinrich Kreipe by British SOE agents in Crete. The American OSS attempted to prevent reprisals through a disinformation operation (Operation Hemlock), spreading the rumor that Krech had been executed by the Gestapo as a dissident, but the ruse failed.
+
+The reprisal orders came from Major General Karl von Le Suire, the same officer who had ordered the Kalavryta massacre months earlier. On April 30, the occupation press published the German proclamation: "On 27 April 1944, communist bands near Molaoi, by means of an ambush, cowardly murdered a German general and three officers accompanying him. In reprisal will be carried out: the execution by firing squad of 200 communists on 1 May 1944." The announcement also noted that "Greek volunteers on their own initiative killed a further 100 communists", a reference to the collaborationist Security Battalions under Colonel Dionysios Papadongonas, a personal friend of Krech, who ordered these additional killings independently. At the Nuremberg "Hostages Trial," General Hellmuth Felmy justified the scale of reprisals by citing Krech's rank as a divisional commander. The total death toll from the Krech reprisals reached at least 325, with additional killings carried out along the Molaoi-to-Sparta road.
+
+### Napoleon Soukatzidis and the ones who would not be saved
+
+![Napoleon Soukatzidis](picture-2.jpg){.tall width=275 fig-alt="Portrait of Napoleon Soukatzidis in uniform."}
+
+The 200 were not anonymous. They were men with names, families, and histories, teachers, engineers, bakers, accountants, agronomists, trade union leaders, who had spent most of their adult lives behind bars for their political beliefs. On the evening of April 30, when word of the impending execution spread through Haidari, SS Captain Fischer called the workshop foremen, all former Akronafplia inmates, and asked which prisoners could replace them, claiming they would be "moved to a different camp." The Akronafplia men understood immediately. They held an impromptu farewell party in Cell Block 3, singing and dancing to two guitars and a violin, Pontic and Cretan music, revolutionary songs, a defiance that reportedly bewildered their captors.
+
+On the morning of May 1, Fischer selected approximately 170 former Akronafplia inmates, supplemented by exiles from Anafi island and a handful of others. Only sixteen Akronafplia prisoners were spared, the skilled workshop foremen the Germans still needed. The condemned included Stelios Sklavainas, known for the pre-war Sophoulis-Sklavainas Pact between the Liberals and the KKE; Nikos Mariakakis, an agronomist from Chania who wrote in his last letter that "it is better dying in the struggle for freedom rather than living as a slave"; and Vasilis Papadimas, an engineer from Pylos whose brother was the publisher Dimitris Papadimas.
+
+But the figure who has come to embody the moral meaning of the execution is Napoleon Soukatzidis. Born in 1909 in Bursa (Prousa) to a Greek family that resettled in Arkalochori, Crete after the population exchange, Soukatzidis was an extraordinary polyglot, fluent in Greek, Russian, English, German, French, and Turkish by age nineteen. He worked as an accountant in Heraklion and served as president of the local shop clerks' union. A KKE member from the age of eighteen, he was arrested in June 1936, six weeks before the Metaxas coup, and never saw freedom again. At Akronafplia he became a beloved teacher, instructing fellow prisoners, many of them workers and farmers, in history, literature, and languages. At Haidari, his knowledge of German made him indispensable as Fischer's interpreter, a position he used to protect fellow inmates.
+
+On the morning of the execution, it was Soukatzidis who read aloud the list of the condemned. When he reached his own name - number 167 on one account, number 71 on another - he called out "Παρών!" ("Present!") in a thundering voice and moved to stand with the condemned. Fischer motioned for him to stay, saying "Not you, Napoleon!" But Soukatzidis asked the question that has echoed through Greek memory ever since: "If I am saved, will one fewer be executed, or will someone else take my place?" Fischer confirmed his orders were clear: two hundred must die. Soukatzidis replied: "Then I will be in my place in the line." He turned to his fellow interpreter, Thanasis Meremethis, and said: "Thanasi, never forget you are a Greek prisoner serving Greek soldiers. Always be good to them. In your person, I bid them all farewell." Camp elder Antonis Vartholomaios was offered the same reprieve and also refused. Neither man would let another die in his place.
+
+In his final hours, Soukatzidis wrote three farewell notes. To his father Fotis: "Dear father, I'm going to the firing squad. Be proud of your only son." To his fiancée Hara Lioudaki: "My last thought is with you. I would have wanted to make you happy. Find a life companion worthy of you and worthy of me." To her sister Maria: "Dear little sister, I'm going for execution. I adored you as much as I adored my wife."
+
+### Ten trucks, twenty at a time, and notes thrown to the wind
+
+![May 1, 1944. Trucks with German soldiers in Haidari, Athens](picture-3.jpg){fig-alt="A line of German lorries and soldiers on a country road."}
+
+The execution followed a nightmarish choreography. The 200 were loaded onto ten German military trucks at Haidari and driven across Athens to the Kaisariani Shooting Range, a rifle range in a ravine at the foot of Mount Hymettus. Along the route, prisoners wrote last messages on scraps of paper and threw them from the moving vehicles. Athenian passersby picked up these notes and became, in one historian's phrase, "unofficial postmen" for the dead, tracking down mothers, fathers, siblings, and lovers to deliver a few final words. One prisoner, Dimitris Christakopoulos, inscribed a photograph of his wife and daughter: "Dimitris Christakopoulos, 1 May '44, they are taking us for execution." His son Dionysis later recalled opening the package of returned clothes and finding it.
+
+At the shooting range, the prisoners were executed in groups of twenty by machine-gun fire, beginning around 10:00 a.m. Each successive group was forced to load the corpses of the previous twenty onto garbage trucks before taking their own place at the wall. The condemned refused to undress, as victims were normally required to do, and went to their deaths fully clothed. They sang the Greek national anthem, the Song of Zalongo, a folk ballad commemorating women who leapt to their deaths rather than submit to Ottoman captivity, and the Song of Akronafplia. Witnesses on surrounding hillsides watched helplessly. Their final cry, shouted in unison as the machine guns opened fire, was "Ζήτω η Ελλάδα! Ζήτω η λευτεριά!" "Long live Greece! Long live freedom!"
+
+The bodies were transported to the Third Athens Cemetery and buried in 200 individual graves arranged in a square formation of eight rows of twenty-five, which the gravediggers had been ordered to prepare the night before. Cemetery workers later testified that "blood was dripping from the trucks" and that "some appeared to be breathing." One worker reported hearing faint moans, but armed Germans forced them to bury quickly. The occupiers refused to release the victims' names, the families identified their dead only through returned clothing. Full identification of all 200 was completed only years later during exhumation. The day after the execution, residents of Kaisariani renamed the street from "Skopeftiriou" (Shooting Range Road) to "Odos Iroon", Road of Heroes, and painted graffiti that read: "This road is the Road of Heroes. The brave of the nation walk upon it."
+
+### Photographs from the dead: a Belgian eBay listing shocks Greece
+
+![](picture-4.jpg){fig-alt="A group of men seen from behind and from the side in a field."}
+
+For eighty-two years, the execution of the 200 existed in Greek memory through names on a list, letters thrown from trucks, oral testimony, and poetry, but never through images. That changed on February 15, 2026, when approximately **eight photographs appeared for sale on eBay**, listed by a Belgian antiquarian under the code "ATHENS Kaisariani Greece 1944." The images were first brought to wide public attention by the Facebook page "Greece at WWII Archives" and by historian Iasonas Chandrinos, who shared them on social media.
+
+The photographs come from the personal album of a German Wehrmacht noncommissioned officer identified as Sergeant Hermann Heuer (also rendered as Höyer or Hoyer), who served in the 1012th Festungs-Bataillon (Fortress Battalion), a unit based at Malakasa in Attica. The German Federal Military Archive (Bundesarchiv-Militärarchiv) in Freiburg has confirmed the unit's existence and posting. The images show prisoners being transported by truck from Haidari, marching on foot with steady steps and composed expressions, and standing at the wall of the Kaisariani Shooting Range awaiting execution. The men wear simple civilian clothes. "Simple clothes, steady pace, gallant gaze, pride and dignity," one Greek news report described. "No fear even if they know they will die in the next moments."
+
+Historian Chandrinos offered a strong preliminary assessment of authenticity: "The Kaisariani Shooting Range is certain, the Haidari camp is certain, a mass execution is certain. If these are not from the May Day execution, someone falsified the inscriptions on the back of the photos, and I don't see why a German seller would do that." Within hours of publication, family members began identifying victims. Vasilis Papadimas — the tall man in the white shirt — was identified first, by historian Nikos Sarantakos on social media, and confirmed by the Papadimas family. A second man, Ilias Rizos, a baker from Lamia described as "the smiling child," was also identified.
+
+The photographs triggered an intense political response. Former Prime Minister Alexis Tsipras wrote to Parliament President Nikitas Kaklamanis urging the Hellenic Parliament Foundation to purchase the images as "a tribute to the Resistance and its fallen." The KKE called them "invaluable historical documents" and demanded their return to the Museum of EAM National Resistance in Kaisariani. Starting bids of €36.50 escalated past €2,100 before the Belgian seller suspended the auction amid public outcry. In a grim counterpoint, unknown vandals damaged the memorial's marble plaque at Kaisariani just hours after the photographs went public — an act the municipality condemned, declaring: "Historical memory cannot be erased, no matter how much it may bother some."
+
+### A neighborhood, a poem, a film, and eighty years of contested memory
+
+![Tassos Alivezos. First of May, 1944 (The Slaughter) (Woodcut)](picture-5.jpg){fig-alt="Woodcut of a row of people standing against a wall before an officer."}
+
+Kaisariani itself was no accidental backdrop for this atrocity. Founded in 1922 as a refugee settlement for Greeks expelled from Asia Minor, the neighborhood had become a bastion of left-wing politics by the 1930s. During the occupation, it was a stronghold of EAM-ELAS resistance; the British who fought ELAS in the December 1944 Dekemvriana reportedly called it "the Greek Stalingrad." Between 1942 and 1944, approximately 600 people were executed at the shooting range, but the May Day massacre of the 200 became the defining event, the number itself acquiring an almost sacred resonance in Greek left-wing culture.
+
+The execution immediately entered literature. The poet Kostas Varnalis (1884–1974), a Nobel Prize nominee and committed leftist who reportedly heard the machine-gun fire from Kaisariani that morning, wrote "Πρωτομαγιά του 1944" (May Day 1944), which opens with an invocation that has been recited at every May Day commemoration since: "Fall to your knees, bow before / this most holy earth / with your soul raised upright to the sky, / whoever you are, wherever you're from and whatever you are — be human!" Yannis Ritsos, Greece's other great poet of the left, wrote "Σκοπευτήριο Καισαριανής" (Kaisariani Shooting Range): "Here we fell. Children of the people. You know why. / Naked: wearing only the flags..." His poem ends with a warning: "Remember this: if freedom / does not walk in the tracks of our blood, / here they will kill us every day." These works made Kaisariani not just a place but a text. Layered, mythologized, politically charged.
+
+![Poster for the 2017 movie The Last Note](picture-6.jpg){.tall width=562 fig-alt="Film poster with a woman walking away towards a gate."}
+
+In 2017, director Pantelis Voulgaris released "The Last Note" (Το Τελευταίο Σημείωμα), a feature film centering on Soukatzidis (played by Andreas Konstantinou, who won the Hellenic Film Academy Award for Best Actor). The film reconstructs the last hours at Haidari, Fischer's offer, Soukatzidis's refusal, and the farewell notes thrown from the trucks. Critics praised its emotional power and historical fidelity while noting the budgetary constraints that confined most of the action to the prison setting. The physical memorial at the shooting range, designed by sculptor Apostolos Fanakidis and installed in 2005, consists of two seven-meter bronze-and-granite columns flanking a passage that directs the visitor's gaze toward the execution wall, along with twelve horizontal black granite slabs engraved with the names of the dead. A German machine gun has been left in situ.
+
+Yet the memory of the 200 has never been politically neutral. After the Greek Civil War (1946–1949), the victorious right-wing government banned the KKE, imprisoned thousands of leftists, and systematically suppressed the memory of the communist-led resistance. EAM fighters were reclassified as bandits; Security Battalion collaborators were rehabilitated and absorbed into the gendarmerie. Greece became the only European country that celebrated the beginning of World War II (OXI Day, October 28) rather than its end, a commemorative calendar that conveniently sidelined the left's role in resistance and liberation. For decades, the Kaisariani memorial existed in a kind of political underground, maintained by the KKE and the left but unrecognized by the state.
+
+The turning point came in 1982, when Andreas Papandreou's PASOK government passed Law 1285/1982, officially recognizing the EAM-led National Resistance as part of the nation's history. Conservative ND deputies walked out of parliament in protest, calling it "a shameless attempt to whitewash communist crimes." In 1987, German President Richard von Weizsäcker chose Kaisariani for his commemorative visit to Greek WWII sites, a gesture that provoked discomfort in conservative circles in both countries. Most dramatically, when Alexis Tsipras was sworn in as prime minister in January 2015, his first act was to lay red roses at the Kaisariani memorial rather than the traditional wreath at the Tomb of the Unknown Soldier, a symbolically explosive choice that linked anti-austerity politics to anti-fascist resistance in the context of the Greek debt crisis with Germany.
+
+Today, the KKE and its labor front PAME organize annual May Day pilgrimages to Kaisariani, with the party's general secretary laying wreaths and delivering speeches that connect the sacrifice of the 200 to contemporary anti-capitalist struggle. The Municipality of Kaisariani holds the "Soukatzidia", memorial cross-country races named after Soukatzidis, each spring. For the Greek left, the 200 remain what they were on the morning of their death: proof that conviction can outlast the firing squad. For the Greek right, the memory remains more complicated, entangled with the civil war, collaboration, and the long postwar suppression of left-wing memory that only began to unravel in the 1980s.
+
+### What scholarship reveals about reprisal and remembrance
+
+![](picture-7.jpg){.tall width=360 fig-alt="Cover of the book Inside Hitler's Greece by Mark Mazower."}
+
+The academic literature on the Kaisariani execution is anchored by several foundational works. Mark Mazower's *Inside Hitler's Greece: The Experience of Occupation, 1941–44* (Yale University Press, 1993), widely regarded as the definitive English-language study of the occupation, discusses the execution on page 226 and situates it within the broader architecture of German reprisal policy, SS terror, and the destruction of Greek society. Hagen Fleischer's monumental *Im Kreuzschatten der Mächte: Griechenland 1941–1944* (Peter Lang, 1986), the leading German-language study, draws on extensive Bundesarchiv research and was the first to bring systematic archival rigor to the occupation's taboo subjects. Fleischer and Loukia Droulia's edited volume *Von Lidice bis Kalavryta* (Metropol Verlag, 1999) provides the most focused scholarly treatment of Wehrmacht reprisal policy across occupied Europe, with Fleischer's chapter on German "order" in Greece directly addressing the mechanisms that produced events like Kaisariani.
+
+Polymeris Voglis's *Becoming a Subject: Political Prisoners during the Greek Civil War* (Berghahn, 2002) traces the continuum of political imprisonment from the Metaxas era through the occupation, when unrepentant communists were turned over to the Germans, to the postwar camps, providing essential context for understanding how men imprisoned in 1936 ended up before German machine guns in 1944. Stathis Kalyvas's *The Logic of Violence in Civil War* (Cambridge, 2006), which uses the Greek case as its primary empirical foundation, offers a theoretical framework for understanding the escalating cycle of partisan attack and indiscriminate reprisal. Greek-language scholarship includes Stratos Dordanas's *To Aima ton Athoon* (2007) on German reprisal policy in Macedonia, and the Voglis and Nioutsikos historiographical survey "The Greek Historiography of the 1940s" (*Südosteuropa*, 2017), which provides a comprehensive bibliography of the field. Primary sources include the Nuremberg "Hostages Trial" (USA v. Wilhelm List et al., 1947–48), where General Felmy's testimony documented the command chain behind the Kaisariani reprisals, and the oral history collections at the US Holocaust Memorial Museum, which hold several testimonies related to Haidari camp.
+
+### Final thoughts
+
+The execution of the 200 at Kaisariani was not an anomaly, but an extreme expression of the German occupation's systemic logic: the use of pre-identified political prisoners, men the Greek state had imprisoned for their beliefs and then delivered to their executioners, as expendable units in a reprisal calculus. What makes it singular in Greek memory is the intersection of political symbolism (May Day), moral drama (Soukatzidis's refusal), collective defiance (the singing, the raised fists, the notes thrown from trucks), and the sheer duration of the victims' suffering, eight years of imprisonment ending not in liberation but in a ravine on Mount Hymettus. The surfacing of the Heuer photographs in 2026, and the vandalism that followed within hours, confirms that this is not settled history but living political terrain. The 200 remain, as Ritsos warned, a test: whether the freedom they died for walks in the tracks of their blood, or whether they are killed again each day by forgetting.
+
+## Epilogue
+
+**Shooting Range of Kaisariani by Yannis Ritsos (1964**
+
+[![](picture-8.jpg){.tall width=527 fig-alt="A poem in English and Greek, shown as a picture of text."}](picture-8.jpg)
+
+## Sources
+
+Dordanas, S. (2007) *Το αίμα των αθώων: Αντίποινα των γερμανικών αρχών κατοχής στη Μακεδονία 1941–1944* \[The blood of the innocents: Reprisals by the German occupation authorities in Macedonia 1941–1944\]. Athens: Estia.
+
+Fleischer, H. (1986) *Im Kreuzschatten der Mächte: Griechenland 1941–1944 (Okkupation – Resistance – Kollaboration)*. 2 vols. Frankfurt am Main: Peter Lang.
+
+Fleischer, H. and Droulia, L. (eds.) (1999) *Von Lidice bis Kalavryta: Widerstand und Besatzungsterror*. Berlin: Metropol Verlag.
+
+Kalyvas, S.N. (2006) *The logic of violence in civil war*. Cambridge: Cambridge University Press.
+
+Mazower, M. (1993) *Inside Hitler's Greece: The experience of occupation, 1941–44*. New Haven: Yale University Press.
+
+Ritsos, Y. (1974) *Σκοπευτήριο Καισαριανής* \[Kaisariani Shooting Range\]. In: *Ποιήματα* \[Poems\]. Athens: Kedros.
+
+United States Military Tribunal (1948) *United States of America v. Wilhelm List et al.* (Case No. 7, "The Hostages Trial"). Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. XI. Washington, D.C.: U.S. Government Printing Office.
+
+US Holocaust Memorial Museum (n.d.) *Oral history collections: Haidari camp testimonies*. 73 testimonies. Washington, D.C.: USHMM.
+
+Varnalis, K. (1944) 'Πρωτομαγιά του 1944' \[May Day 1944\]. In: *Ποιήματα* \[Poems\]. Athens.
+
+Voglis, P. (2002) *Becoming a subject: Political prisoners during the Greek Civil War*. New York: Berghahn Books.
+
+Voglis, P. and Nioutsikos, I. (2017) 'The Greek historiography of the 1940s', *Südosteuropa*, 65(2), pp. 235–273.
+
+Voulgaris, P. (dir.) (2017) *Το Τελευταίο Σημείωμα* \[The Last Note\]. Athens: Mega Channel / Greek Film Centre.

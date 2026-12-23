@@ -1,0 +1,263 @@
+---
+title: "Living Well With Little. Ikaria, Degrowth and Two Perspectives on the Commons"
+description: "Real-existing Degrowth on a Greek Island"
+date: 2026-11-11
+categories: [Political economy, Environment and commons]
+series: [islands, commons]
+place: [ikaria]
+image: opening.jpg
+image-alt: "A dancing crowd at night at a festival on Ikaria."
+linkedin: "https://www.linkedin.com/pulse/living-well-little-ikaria-degrowth-two-perspectives-commons-h%C3%B8jgaard-wb3se/"
+---
+
+![Panigyri on Ikaria. Photo: Christina Georgiadou/Greece-is](opening.jpg){fig-alt="A dancing crowd at night at a festival on Ikaria."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/living-well-little-ikaria-degrowth-two-perspectives-commons-h%C3%B8jgaard-wb3se/) on 11 November 2026.
+:::
+
+*A new household survey in The Lancet Planetary Health asks whether a Greek island can combine a good life with a small carbon footprint. Read alongside its authors' essay on Ikaria's history, it also says something about the commons, and about the difference between institutions that last and moments that transform.*
+
+### An island that keeps its distance
+
+Most images of the Greek islands follow a familiar script: a whitewashed port, a crowded quay, a sunset sold by the hour. Ikaria has never fitted it well. It is a mountainous island in the eastern Aegean, west of Samos, with some 8,500 inhabitants at the 2021 census. Its villages are scattered across steep green slopes, many households grow part of their own food, and its summer festivals run through the night. Abroad it is best known as one of the world's "Blue Zones" of exceptional longevity,¹ although the reliability of the underlying records has been questioned.²
+
+![Ikaria. Map by Athanasios Skentos](picture-1.png){width=676 fig-alt="Map of the Aegean with Ikaria marked in the east."}
+
+For degrowth researchers, Ikaria matters for a different reason. Their field starts from a sobering finding. When O'Neill and colleagues compared more than 150 countries against social thresholds and planetary boundaries, no country met the basic needs of its population while keeping resource use at a globally sustainable level.³ Countries that do well socially overshoot ecologically, and those within ecological limits fall short socially. National averages, however, can hide local exceptions. Could there be places, even in rich economies, where people already live well on a small material footprint?
+
+Ikaria has been proposed as one such place. The degrowth scholar Giorgos Kallis, the commons researcher Angelos Varvarousis, the sustainability researcher Marula Tsagkari and their colleagues have described the island as a case of "real-existing degrowth", a territory whose history, institutions and everyday culture already resemble what degrowth thinkers argue for. Sufficiency, conviviality, relative equality and a modest use of energy and materials are among its features.⁴
+
+In 2026 two new texts took that claim further. The first is a household survey published in *The Lancet Planetary Health*.⁵ Its authors describe it as the first quantitative assessment of a place thought to display real-existing degrowth, and it asks whether the island really combines high wellbeing with low emissions. The second is an essay in the e-flux Architecture series "Real Existing Degrowth", in which Varvarousis and Tsagkari trace the history that might explain the numbers.⁶
+
+As I have long taken an interest in both the concept of the commons and of the quality of life in Greece and on the Greek islands, the new work from Ikaria caught my attention right from the publishing. This article presents both texts and then reads them in a lens of commons theory, setting Elinor Ostrom's classic work on long-lasting commons beside Varvarousis's concept of "liminal commons". Important to state from the beginning that Angelos Varvarousis co-wrote the survey, the e-flux essay and the theory of liminal commons, so reading his case through his own theory is not an independent test, but instead a deep perspective. Ostrom's framework, and Dimitra Koumparou's Ostrom-based study of an Ikarian forest,⁷ therefore serve as a second lens. Key terms are explained in a glossary at the end.
+
+### Measuring a hypothesis
+
+The survey team, based at the Autonomous University of Barcelona and funded by the European Research Council project REAL, set out to test what it calls the degrowth hypothesis.⁸ This is the idea that more egalitarian and democratic societies, in which wellbeing comes mainly from social relations rather than possessions, might help achieve high wellbeing alongside low economic output and low resource use.
+
+Official statistics on energy use, emissions and wellbeing do not exist for a single island, so the team collected its own data. Between 8 October and 12 December 2023, a local team interviewed permanent residents, defined as people living on the island for more than eight months a year, in five villages and the three main towns of Agios Kirykos, Evdilos and Raches. Of 159 responses, 149 complete household surveys were used. They cover around 4% of the island's estimated 3,720 households and follow the geographical spread of its population.
+
+The study measures two things. The first is a consumption-based household carbon footprint. Households reported what they spend on electricity, heating oil, transport, food, clothing and other goods, and this spending was converted into greenhouse gas emissions using standard carbon intensity factors. Because no survey captures every purchase, the result was scaled up to cover the consumption the questionnaire missed, which gives a range rather than a single number. International flights were left out of the baseline.
+
+The second is wellbeing, measured in three ways. Ikaria was compared with a set of decent living thresholds drawn from O'Neill and colleagues,⁹ covering areas from life expectancy and nutrition to social support, democratic quality and equality. Residents rated thirteen dimensions of their lives on a five-point scale, from sleep and loneliness to connection with nature. And they answered a standard life satisfaction question scored from 0 to 10. Finally, the authors built scenarios to see how far the footprint could fall without harming wellbeing.
+
+### A small footprint
+
+Ikaria's household footprint came out at 2.35–2.94 tonnes of carbon dioxide equivalent (tCO2e) per person per year, depending on the correction applied, and the authors work with the more conservative upper figure. That is well under half the EU average of 7.5 tonnes and the Greek figure of 6.6 tonnes that they cite. It is also close to the 2.5 tonnes per person that lifestyle footprints would need to reach by 2030 to be compatible with limiting warming to 1.5 °C.¹⁰
+
+The authors are careful about what this means. Against stricter benchmarks, such as the 1.6 tonnes per person associated with a safe climate in O'Neill's framework, or Greece's fair share of a 1.5 °C carbon budget once past emissions are counted (about 1.5 tonnes), Ikaria still emits too much. Against a fair-share pathway for 1.7 °C, at roughly 2.9 tonnes, it already fits.
+
+[![](picture-2.png){fig-alt="Bar chart of the household carbon footprint per person in tonnes of CO2 a year. EU average 7.5, Greece 6.6, Ikaria 2.35 to 2.94, and an Ikaria scenario with cuts and renewable power 1.60 to 1.70."}](picture-2.png)
+
+Almost half of Ikarian household emissions (47%) come from housing energy, mainly heating and electricity. Food, clothing and water make up about a third, and transport about a fifth. The authors read the large housing share not as a sign of lavish living but as a mark of island conditions: isolation, imported heating oil in the absence of a gas network, high energy and transport costs, and car-dependent mobility patterns common on islands.
+
+The most striking result concerns income. In other high-income settings, richer households tend to have much larger footprints than poorer ones. On Ikaria, the authors found no significant difference between income groups, and high-income households emitted at most 0.46 tCO2e more than low-income households. Incomes themselves are modest and fairly equal. The largest group of households reported between €1,000 and €1,999 a month, only two of the 149 reported more than €5,000, and the authors estimate a Gini coefficient of 0.26.
+
+What did make a difference was the shape of everyday life. Higher-emitting households used air conditioning more and lived in larger homes. Lower-emitting households were larger, so that shared living spread energy use across more people, and they reported more participation in community projects. The authors suggest that part of the explanation lies in what the island lacks. Unlike heavily touristified islands, Ikaria has no luxury hotels, high-end shops or exclusive leisure venues, the kind of infrastructure that elsewhere allows some people to consume far more than others.
+
+### A good life
+
+![Photo: Lucia Gracey - e-flux](picture-3.jpg){fig-alt="A priest and other men talking at a table in a cafe."}
+
+On the wellbeing side, Ikaria met or exceeded nearly all of the decent living thresholds. Average life satisfaction was 7.1 out of 10. That is above the threshold of 6.5 and above the Greek average of 6.9, though just below the EU average of 7.3, and the authors treat these comparisons as indicative only, given cultural differences and differences in survey design. Social support was close to universal, with 95.9% of respondents saying they have friends and family they can rely on. Life expectancy in the wider region is 82.3 years, nutrition and sanitation are adequate, and almost everyone has access to energy.
+
+The self-rated dimensions show where Ikarian wellbeing comes from. The highest scores went to thermal comfort, a sense of belonging, participation in community events and personal relationships. Three quarters of respondents (112 of 149) said they take part regularly in cultural events. The lowest score by far went to access to health care, a point this article returns to below, followed by physical activity and access to education. Many households also reported feeling reasonably secure financially despite low monthly incomes. The authors explain this with features that income statistics do not capture. Home ownership is the norm, and many goods circulate through home production, sharing and gifting rather than through the market.
+
+For the degrowth argument, the key result is that a higher footprint did not go with higher life satisfaction. In a statistical model, the carbon footprint showed only a weak and non-significant association with life satisfaction, while thermal comfort, community participation, the local environment and connection to nature mattered more. The authors distinguish hedonic wellbeing, the pleasure of comfort and consumption, from eudaimonic wellbeing, the Aristotelian idea of flourishing through meaningful activity and relationships. They find conditions associated with the second kind on Ikaria, sustained by a slow daily tempo that puts relationships, rest and social participation before productivity and accumulation.
+
+### How low could it go?
+
+The scenario analysis asks how much further emissions could fall. On the demand side, the authors model more efficient heating and retrofits of older homes, lower-carbon mobility and more sufficient consumption. Moderate cuts of 40% in housing energy, 23.4% in transport and 21.1% in consumption would bring the footprint from 2.94 to 2.04 tonnes. On the supply side, they model renewables covering 50%, 70% or 90% of electricity demand. Combining moderate cuts with 70–90% renewable electricity gives 1.60–1.70 tonnes, and the most ambitious combination reaches 1.44.
+
+The renewable capacity this requires is small. It amounts to around 10–15 MW, roughly five modern 3 MW wind turbines or 22–38 hectares of ground-mounted solar panels. The authors set this against the project planned for the Atheras ridge, which foresees 110 turbines and 330 MW and which, as they note, is a source of conflict with local residents.
+
+Their policy suggestions follow the logic of sufficiency rather than expansion. They include retrofitting older homes, regulating speculative construction, short-term rentals and second homes, rural transport such as community-run minibuses and restored footpaths, repair, local food networks and community-owned renewable energy. They also call for investment in public services. A stronger local hospital would improve wellbeing and cut the emissions from trips to Athens for specialised care.
+
+### What about tourism and the state?
+
+An obvious objection is that Ikaria's small footprint might rest on a high-footprint export industry. Tourism is the island's main economic activity, and a consumption-based footprint counts only what residents consume. The authors therefore estimate tourism-related emissions separately, at around 0.76 tCO2e per permanent resident per year. They call this a high estimate, because it assigns the whole carbon cost of a visit to Ikaria, and they keep it apart from the household footprint, since a flight from London to Ikaria belongs to the traveller's footprint rather than the islanders'.
+
+More important, in their view, is whether tourism subsidises the low-impact way of life. Their answer is that Ikaria has a modest visitor economy rather than mass tourism, with limited formal accommodation and much of its tourism in the form of domestic travel, family homes, second homes, camping and longer stays. Low-impact lives on the island, they conclude, are maintained alongside tourism rather than because of it.
+
+They are equally open about the island's dependence on the Greek state for health care, education, defence and policing. The point, they argue, is not to find self-sufficient communities, which are unlikely to exist, but to understand how local sufficiency combines with collective provisioning at larger scales. That combination, in their view, lies at the core of the degrowth question.
+
+### The island behind the numbers
+
+![Photo: Lucia Gracey - e-flux](picture-4.jpg){fig-alt="A hillside village on Ikaria at dusk above the sea."}
+
+The survey describes Ikaria today, and the e-flux essay by Varvarousis and Tsagkari offers a historical answer to why.¹¹ Its title echoes the idea of frugal abundance developed by the French degrowth thinker Serge Latouche, which the essay cites.¹² Frugality here does not mean destitution. It means living with little in a way that is built around music, shared food and collective spending rather than accumulation. The essay traces it through five historical layers.
+
+The first is *afaneia*, or invisibility. In the sixteenth century, when piracy made the coasts dangerous, Ikarians did not build fortified towns as many neighbouring islands did. They dispersed into small, hidden mountain settlements, so successfully that, according to the essay, the island was recorded as uninhabited for more than a hundred years. Dispersal left little room for display and hierarchy, the authors argue, and self-limitation became a social norm rather than an imposed constraint. With little stratification, arranged marriages also mattered less, and the village festival became a central axis of social life and one of the main places where couples met.
+
+The second layer concerns the island's institutions in the Ottoman period. On neighbouring islands such as Chios, Lesvos and Andros, trade and shipping produced bourgeois classes. On Ikaria, merchants gave sailors shares in their vessels, so that risk and profit were spread rather than concentrated. The three main communities governed with a seal divided into three equal parts, one for each community, so that no official document could be signed without the agreement of all three.
+
+![The flag of the 1912 revolution depicted on a sign. Photo: Lucia Gracey - e-flux](picture-5.jpg){fig-alt="A village square with a sign and a flag on a pole."}
+
+The third is the revolution of 1912. Ikarians freed their island from Ottoman control almost without bloodshed. According to the essay, they shared out the garrison's treasury equally among the departing soldiers, their commander included, and sent them home. For a few months the island was an independent state, with a constitution that provided for equal rights for men and women and for the common management of shared resources, before it joined the Kingdom of Greece.
+
+The fourth layer is political. Emigrants returning from the United States between the wars brought socialist trade unionism home with them. During the Civil War of 1946–1949, the island became a place of exile for large numbers of left-wing political exiles. Many of them were doctors, teachers and engineers, who worked unpaid among the islanders who housed them. Ikaria earned the nickname "the red rock" and has remained strongly left-leaning. In the national election of May 2023, the Communist Party of Greece (KKE) came first on the island with about 35% of the vote.¹³
+
+![Flag of the Kommunistiki Organosi Elladas (Communist Organisation of Greece). Photo: Michael Kaziales - e-flux](picture-6.jpg){fig-alt="A red flag on a rocky slope."}
+
+The fifth layer is still visible today, in the *panigyri* or village festival. Ikarians hold more than 160 of them a year. Each lasts twelve hours or more and is prepared through days of unpaid work by village cultural associations, in which about half of all Ikarians are active. The revenue is publicly reported and handed to the association, which uses it to support vulnerable residents, cover health costs and sometimes fund local infrastructure. The panigyri has also been read through the lens of the gift and the commons.¹⁴ The same ethos runs through a local football club and an orchestra, whose members describe collaboration rather than winning as the point, and respect on the island goes to teachers, musicians, caregivers and storytellers. Frugal abundance, in this reading, does not mean having little. It means having learned to circulate what exists through institutions of reciprocity and care.
+
+![Panigyri on Ikaria. Photo: Christina Georgiadou/gastronomos.gr](picture-7.jpg){.tall fig-alt="A man carrying a tray of food in front of a dancing crowd."}
+
+The essay ends with a warning. Ikaria sits inside a rapidly commodifying Aegean. Rising land values, luxury development and large infrastructure projects are reaching the island, and Lonely Planet included Ikaria among the 50 destinations of its Best in Travel 2024 selection.¹⁵ Ikarians resist large infrastructure projects that could loosen their control over the island, but nothing about the outcome is guaranteed.
+
+### Two ways of seeing a commons
+
+Neither text presents itself as a study of the commons. The Lancet paper does not cite Ostrom and speaks of "provisioning systems". Yet the explanation both texts offer, institutions of sharing, reciprocity and collective care that keep consumption low and social life rich, is exactly what commons research studies. Two traditions within it are especially useful here, and they see different things and add to each other.
+
+### Elinor Ostrom: commons that last
+
+In 1968 the ecologist Garrett Hardin argued that any resource open to all would be overused and destroyed.¹⁶ This "tragedy of the commons" seemed to leave only two solutions, state control or private property. Elinor Ostrom spent her career showing that the tragedy is the exception. In *Governing the Commons* (1990), drawing on cases from Swiss alpine pastures and Japanese village forests to irrigation systems in Spain and the Philippines, she showed that communities often govern shared resources sustainably for centuries through rules they make themselves.¹⁷ She called these common-pool resources, meaning forests, fisheries, pastures or aquifers that are hard to fence off but can be depleted.
+
+Ostrom distilled the conditions of long-lasting commons into eight design principles. They are clearly defined boundaries, rules that fit local conditions, users' participation in making those rules, monitoring by people accountable to the users, graduated sanctions, cheap and accessible conflict resolution, outside recognition of the community's right to organise and, for larger systems, governance nested in several layers. Ostrom - as the first woman - received the Nobel Memorial Prize in Economic Sciences in 2009, and her framework remains the most influential account of why some commons survive and others collapse.
+
+### Angelos Varvarousis: commons that transform
+
+Varvarousis's *Liminal Commons: Modern Rituals of Transition in Greece* (2022) starts from the Greek crisis after 2008 and the commons that emerged in it. Its main cases are the occupation of Syntagma Square in 2011, the solidarity initiatives that followed in Athens, and the self-organised refugee camp of Platanos on Lesvos, which 1,000–1,300 volunteers ran between October 2015 and June 2016 while some 200,000 migrants passed through.¹⁸
+
+To make sense of these cases, Varvarousis turns to anthropology. Arnold van Gennep showed that rites of passage share three stages, separation from an old status, a transitional phase and incorporation into a new one.¹⁹ He called the middle phase liminal, from the Latin *limen*, threshold. Victor Turner described people in this phase as "betwixt and between" established positions, and used the term *communitas* for the intense sense of equality that can arise when ordinary hierarchies are suspended.²⁰
+
+Varvarousis argues that crises open such liminal phases for whole societies. The commons that form in them are liminal commons, improvised collective rituals whose purpose is not to manage a resource over generations but to help people pass through a transition. They tend to be open to newcomers, porous and quick to change. Once they have served their purpose they tend to dissolve into the wider urban fabric, but they leave lasting effects, both on the people who took part and in the form of new commons that multiply across the city and the country.²¹
+
+This leads to a direct challenge to Ostrom. In Varvarousis's reading, her framework treats commoners as rational users of a resource, sorted into fixed types from free riders to altruists, and pays little attention to their motives, emotions and life stories. Her insistence on clear boundaries rests on scarcity and on the need to exclude outsiders. And she has no theory of how commons spread or how they transform the people in them.²² Liminal commons, he concludes, "violate almost all criteria of success Elinor Ostrom laid out for the commons".²³ Yet Varvarousis is explicit that Ostrom's typology is not wrong and that his aim is not to replace her model, only to warn against treating its categories as fixed.²⁴
+
+The contrast can be expressed in a simple way. Ostrom asks how a commons lasts, while Varvarousis asks what a commons does to the people who pass through it. For Ostrom, time is measured in generations and success means endurance. For Varvarousis, a commons can succeed by ending well. Ostrom's commons have clear boundaries, and liminal commons are porous. Ostrom's commoners are users with stable interests, while Varvarousis's are people in transition whose identities are changing. In established commons, trust is usually built through repetition, shared values and shared experience. At Platanos, Varvarousis found that under emergency trust became almost automatic.²⁵
+
+### Ikaria through both lenses
+
+![Rantis Forest, Ikaria. Photo credit: Dimitra Koumparou - Heinrich Böll Stiftung](picture-8.jpg){width=648 fig-alt="Old twisted oaks in the Rantis forest."}
+
+Ikaria is unusual because its history contains both kinds of commons, and because the panigyri seems to combine them.
+
+Some Ikarian institutions are textbook Ostrom. Dimitra Koumparou finds all eight design principles in the community-based management of the Rantis forest, some 1,600 hectares of mainly oak woodland on the slopes of Mount Atheras.²⁶ They include boundaries recognised by the surrounding communities, rotational grazing, decisions taken in assemblies, mutual supervision through daily relationships, social pressure and moral condemnation backed by the possibility of fines, cheap and accessible conflict resolution, a right to self-management respected by outside powers since Ottoman times, and governance organised at several levels, from the village to the island as a whole. The shareholding sailors and the three-part seal fit the same frame, as deliberate, rule-bound ways of sharing risk and authority over long periods.
+
+Other episodes read more naturally as liminal commons. The revolution of 1912 was born in crisis, egalitarian in content and short-lived, yet its ideals of equality and common management outlived the state that produced them. That is close to Varvarousis's central claim that liminal commons need not endure to matter. The Civil War years, when the island absorbed large numbers of outsiders under external pressure and islanders and exiles built dense, improvised cooperation, resemble a longer and darker cousin of Platanos.
+
+The panigyri is where the two lenses meet. Each festival works like a liminal event. For a night, ordinary hierarchies recede, locals, visitors and generations mix, and the event closes by redistributing what it has raised. Turner would recognise communitas in it. But the panigyri as an institution is anything but improvised. It recurs more than 160 times a year, has done so for generations, and is run by associations with members, rules and public accounts. In Ostrom's terms it has defined users, collective choice, monitoring through transparency and a durable common fund.
+
+This is more than a pleasing fit. In the epilogue of *Liminal Commons*, Varvarousis asks whether people can consciously choose to go through a liminal commoning ritual, rather than wait for a crisis to impose one.²⁷ The panigyri suggests an answer. It looks like the work of a society that has domesticated liminality, turning a temporary suspension of hierarchy into a repeated, rule-bound civic institution. The two frameworks then stop competing and start dividing the work. Ostrom explains why the festival fund survives decade after decade. Varvarousis explains what each night of it does to the people inside it, and why that matters for a society that wants to remain equal.
+
+The survey offers some signs that support this reading, although it was not designed to test it. Participation in community events and a sense of belonging were among the highest-rated dimensions of wellbeing. Lower-emitting households took part more often in community projects. And much of what Ikarians consume circulates outside the market. Both frameworks would expect exactly this, a commons that keeps social life rich and material needs modest. But it remains an interpretation rather than a finding, since the survey did not measure institutions directly.
+
+### Rantis: where the commons meet the energy transition
+
+[![Proposed Natura 2000 protection zones on Ikaria, mapped for the Ministry of Environment and Energy in November 2024. The coloured areas are zones with different levels of protection, from strict nature protection to sustainable use.](picture-9.png){width=592 fig-alt="Map of Ikaria with the proposed Natura 2000 protection zones in colour."}](picture-9.png)
+
+The two lenses meet most sharply in a current conflict. According to a March 2025 study by Nikos Trantas for the ENA Institute for Alternative Policies, the 330 MW project would place 110 turbines along nearly the whole crest of Mount Atheras, also known as Pramnos. The study states that the wind farm directly threatens an area that includes the Rantis forest, declared a protected nature monument in 2014, and that much of Ikaria, Mount Atheras included, belongs to the Natura 2000 network. It reports that the licence was granted in 2011 and renewed in 2021, that offshore wind zones of a further 1,760 MW are planned off the coast, and that the Municipality of Ikaria and 17 local associations have taken legal action.²⁸
+
+The scale matters. According to the ENA study, the island's electricity demand peaks at around 9 MW, while the plans on land and offshore together provide for 2,090 MW. The study concludes that they are about producing large amounts of power for the mainland and for export, not about the island's own energy autonomy. The Lancet authors' low-carbon scenarios, for comparison, need only 10–15 MW of renewables. The municipality has drawn up its own clean energy transition plan, but according to the ENA study no dialogue on it was taking place with the national authorities.²⁹
+
+Read through Ostrom, the conflict turns on her seventh design principle, the recognition by outside authorities of local users' right to organise and govern their own resources. A forest that was governed as a commons for centuries would be reshaped by a licensing decision taken elsewhere, for an energy market far beyond the island. Her eighth principle, nested governance, would require the national energy transition and the island's own commons to fit together. Here they collide.
+
+Read through Varvarousis, the question is also what such a conflict does to the community. Collective mobilisations can become liminal moments in which a community re-forms around what it values. Whether that is happening on Ikaria is an open question, but the e-flux essay notes that the island keeps a living memory of how to remain partly out of sight of outside power.³⁰
+
+The Lancet study adds a third angle. Its scenarios show that Ikaria could decarbonise much of its energy use with a small, distributed and community-owned system. The choice is therefore not between renewables and no renewables. It is between an energy transition sized for sufficiency and one sized for export. Degrowth research is well placed to ask that question, and Ikaria makes it concrete.
+
+### What the study can and cannot tell
+
+The authors are open about the limits of their work. The survey is a snapshot of one island in one autumn. It covers around 4% of households, and voluntary participation and snowball recruitment may have introduced some self-selection. Only permanent residents took part, so it describes the year-round community rather than the seasonal population. Wellbeing is self-reported, and comparisons with Greek and EU averages are only indicative. The footprint rests on spending data and on a correction for uncovered consumption, hence the range, and by design it leaves out international flights and tourism. Finally, the survey measures outcomes rather than the institutions that might produce them, so the commons reading offered here is consistent with the data but not proven by it.
+
+The authors' own conclusions are cautious. Ikaria, they write, offers "some tentative support" to the degrowth hypothesis.³¹ It is approaching degrowth outcomes but has not yet reached them, especially when measured against the stricter fair-share standards. They also point to a real weakness in Ikarian wellbeing. Access to health care received by far the lowest score, and the authors describe health care on the island as strained by understaffing, limited specialist services and the need to travel off the island for complex treatment. Living well with little, in other words, does not mean living well without public investment.
+
+### Unfinished presents
+
+What Ikaria can teach students of degrowth and social solidarity is that first, a good life on a small footprint is more than a theoretical possibility. In one European place, measured household by household, people report high wellbeing, strong social ties and relative equality while emitting well under half the EU average. Second, that the explanation seems to lie less in individual virtue than in collective arrangements, institutions that circulate rather than accumulate and a public life organised around shared time. Third, that these arrangements are both enduring and transformative. Ostrom helps us see the rules that keep them alive, and Varvarousis helps us see the moments in which they renew the people who take part.
+
+Ikaria also shows how fragile all this is. The survey's authors expect the current balance to erode if tourism expands further.³² A Lonely Planet listing, rising land prices and a 330 MW wind project are very different pressures, but they share one feature. Each would turn something held in common, whether a landscape, a festival or a mountain ridge, into something priced and sold. For centuries Ikaria protected itself through afaneia, by staying out of sight. The island is now visible to tourists, investors and energy planners, and, it should be said, to degrowth researchers. Whether its commons can survive that visibility is the question these two texts leave us with. Ikaria, as Varvarousis and Tsagkari put it, is not the future of degrowth but one of its "unfinished presents".³³
+
+### A short glossary
+
+- **Afaneia (αφάνεια).** Invisibility. The strategy of dispersal and concealment that Ikarians adopted against piracy from the sixteenth century onwards, and the culture of modesty and self-limitation it left behind.
+- **Blue Zone.** A region where unusually many people are reported to reach a very old age. Ikaria is one of five popularly named Blue Zones, although the reliability of the longevity records behind the label is debated.
+- **Commons and common-pool resources.** A commons is a resource, such as a forest, pasture or fishery, that is shared and governed by a community rather than owned privately or run by the state. Ostrom's term common-pool resource stresses that such resources are hard to fence off but can be depleted.
+- **Commoning.** The ongoing social practice of creating and governing commons together. The term shifts attention from the resource to the relationships and activities of the people involved.
+- **Communitas.** The term Victor Turner used for the intense feeling of equality and togetherness that can arise when ordinary social roles and hierarchies are suspended.
+- **Consumption-based carbon footprint.** The greenhouse gas emissions caused by what a person or household consumes, wherever those emissions occur, measured in tonnes of carbon dioxide equivalent (tCO2e) per year. Territorial accounting, by contrast, counts the emissions produced within a country's borders.
+- **Decent living thresholds.** Minimum levels of social outcomes, such as life expectancy, nutrition, education and social support, needed to secure a good life for everyone. Together with planetary boundaries, they define a "safe and just space" for humanity.
+- **Degrowth.** A field of research and a social movement which argues that rich economies should reduce their use of energy and materials in a planned and equitable way, putting wellbeing, equality and ecological limits before growth in GDP.
+- **Design principles.** Ostrom's eight conditions associated with long-lasting commons, from clear boundaries and locally adapted rules to monitoring, graduated sanctions and recognition by outside authorities.
+- **Frugal abundance.** Serge Latouche's term, taken up by Varvarousis and Tsagkari, for a life that is rich in relationships, culture and enjoyment but modest in material consumption.
+- **Liminality.** From the Latin *limen*, threshold. The in-between phase of a rite of passage, when people have left an old status but not yet entered a new one.
+- **Liminal commons.** Varvarousis's term for commons that emerge in times of crisis, are open and often short-lived, and help people and communities through a transition rather than managing a resource over the long term.
+- **Panigyri (πανηγύρι).** A village festival, usually held on a saint's feast day. On Ikaria, panigyria last through the night, are run by local cultural associations and redistribute their revenue to community needs.
+- **Real-existing degrowth.** Places or communities that already display degrowth-like features, such as sufficiency, conviviality and low material use, without having adopted degrowth as a programme.
+- **Sufficiency.** The principle of having enough, meeting needs well rather than maximising consumption.
+
+![Photo: Michael Kaziales - e-flux](picture-10.jpg){fig-alt="A steep rock by the sea at dusk with a small boat."}
+
+### Notes
+
+1\. Michel Poulain, Anne Herm and Gianni Pes, ‘The Blue Zones: Areas of Exceptional Longevity around the World’, *Vienna Yearbook of Population Research*, 11 (2013), 87–108; Dan Buettner and Sam Skemp, ‘Blue Zones: Lessons from the World’s Longest Lived’, *American Journal of Lifestyle Medicine*, 10.5 (2016), 318–21.
+
+2\. ‘Analysis: “The Data on Extreme Human Ageing Is Rotten from the Inside Out”’, *UCL News*, 16 September 2024, an interview with Saul Justin Newman first published in *The Conversation* \<<https://www.ucl.ac.uk/news/2024/sep/analysis-data-extreme-human-ageing-rotten-inside-out>\> \[accessed 11 November 2026\].
+
+3\. Daniel W. O’Neill and others, ‘A Good Life for All within Planetary Boundaries’, *Nature Sustainability*, 1 (2018), 88–95.
+
+4\. Giorgos Kallis, Angelos Varvarousis and Panos Petridis, ‘Southern Thought, Islandness and Real-Existing Degrowth in the Mediterranean’, *World Development*, 157 (2022), 105957; Marula Tsagkari, Chris Vrettos and Agisilaos Koulouris, ‘Greece: Real-Existing Degrowth and Its Challenges’, in *The Routledge Handbook of Degrowth*, ed. by Anitra Nelson (Abingdon: Routledge, 2025), pp. 126–41.
+
+5\. Marula Tsagkari, Giorgos Kallis and Angelos Varvarousis, ‘Investigating the Path to Degrowth on the Island of Ikaria, Greece: A Cross-Sectional Household Survey’, *The Lancet Planetary Health* (2026) \<<https://doi.org/10.1016/j.lanplh.2026.101542>\>.
+
+6\. Angelos Varvarousis and Marula Tsagkari, ‘Ikaria’s Path to Frugal Abundance’, *e-flux Architecture: Real Existing Degrowth*, September 2026 \<<https://www.e-flux.com/architecture/real-existing-degrowth/6783058/ikaria-s-path-to-frugal-abundance>\> \[accessed 11 November 2026\].
+
+7\. Dimitra Koumparou, ‘The Rantis Forest in Ikaria: A Characteristic Example of the “Commons”’, Heinrich Böll Stiftung Thessaloniki, 29 April 2025 \<<https://gr.boell.org/en/2025/04/29/rantis-forest-ikaria-characteristic-example-commons>\> \[accessed 11 November 2026\].
+
+8\. Unless otherwise stated, the account of the survey in this and the following four sections draws on Tsagkari, Kallis and Varvarousis, ‘Investigating the Path to Degrowth’.
+
+9\. O’Neill and others, ‘A Good Life for All’.
+
+10\. Institute for Global Environmental Strategies, Aalto University and D-mat ltd., *1.5-Degree Lifestyles: Targets and Options for Reducing Lifestyle Carbon Footprints*, Technical Report (Hayama: IGES, 2019); Ryu Koide and others, ‘Lifestyle Carbon Footprints and Changes in Lifestyles to Limit Global Warming to 1.5 °C, and Ways Forward for Related Research’, *Sustainability Science*, 16 (2021), 2087–99.
+
+11\. Unless otherwise stated, this section draws on Varvarousis and Tsagkari, ‘Ikaria’s Path to Frugal Abundance’.
+
+12\. Serge Latouche, *Vers une société d’abondance frugale: contresens et controverses sur la décroissance* (Paris: Mille et une nuits, 2011).
+
+13\. ‘Ικαρία – Εκλογές: Πρώτο κόμμα το ΚΚΕ, δεύτερος ο ΣΥΡΙΖΑ’ \[Ikaria, elections: KKE first party, SYRIZA second\], [*in.gr*](http://in.gr/), 23 May 2023 \<<https://www.in.gr/2023/05/23/politics/politiki-grammateia/ikaria-ekloges-proto-komma-kke-deyteros-o-syriza/>\> \[accessed 11 November 2026\]. The figure for the Municipality of Ikaria in the election of 21 May 2023 was 35.08%.
+
+14\. Maria Bareli, ‘Το Ικαριώτικο πανηγύρι, το δώρο και τα κοινά’ \[The Ikarian panigyri, the gift and the commons\], in *Διάλογοι ενάντια στην κρίση, για τα κοινά: Προς ένα μεσογειακό φαντασιακό* \[Dialogues Against Crisis, For the Commons: Towards a Mediterranean Imaginary\], ed. by Maria Bareli and Argyro Fakari (Athens, 2014), pp. 133–45. The page range follows Tsagkari, Kallis and Varvarousis, who date the volume to 2013, the year of the seminar on Ikaria from which it grew.
+
+15\. ‘Lonely Planet: Ikaria in the Top 50 Destinations Worldwide for 2024’, *Greek City Times*, 25 October 2023 \<<https://greekcitytimes.com/2023/10/25/lonely-planet-ikaria-top-50-2024/>\> \[accessed 11 November 2026\]. The e-flux essay describes the listing as a place among the top twenty destinations.
+
+16\. Garrett Hardin, ‘The Tragedy of the Commons’, *Science*, 162 (1968), 1243–48.
+
+17\. Elinor Ostrom, *Governing the Commons: The Evolution of Institutions for Collective Action* (Cambridge: Cambridge University Press, 1990).
+
+18\. Angelos Varvarousis, *Liminal Commons: Modern Rituals of Transition in Greece* (London: Bloomsbury Academic, 2022), p. 139.
+
+19\. Arnold van Gennep, *The Rites of Passage*, trans. by Monika B. Vizedom and Gabrielle L. Caffee (Chicago: University of Chicago Press, 1960; first publ. 1909).
+
+20\. Victor Turner, *The Forest of Symbols: Aspects of Ndembu Ritual* (Ithaca, NY: Cornell University Press, 1967); Victor Turner, *The Ritual Process: Structure and Anti-Structure* (Chicago: Aldine, 1969).
+
+21\. Varvarousis, *Liminal Commons*, pp. 179, 181–84.
+
+22\. Varvarousis, *Liminal Commons*, pp. 17–19 and 48–51 on the commoner as a rational actor, pp. 114–15 on boundaries, and p. 83 on expansion.
+
+23\. Varvarousis, *Liminal Commons*, p. 182.
+
+24\. Varvarousis, *Liminal Commons*, p. 51.
+
+25\. Varvarousis, *Liminal Commons*, p. 182.
+
+26\. Koumparou, ‘The Rantis Forest in Ikaria’.
+
+27\. Varvarousis, *Liminal Commons*, p. 186.
+
+28\. Nikos Trantas, *Ο Ίκαρος τσακίστηκε στις ανεμογεννήτριες: πράσινος εξορυκτισμός και περιβαλλοντική δικαιοσύνη στα σχεδιαζόμενα αιολικά πάρκα της Ικαρίας* \[Icarus crashed into the wind turbines: green extractivism and environmental justice in Ikaria’s planned wind farms\] (Athens: ENA Institute for Alternative Policies, March 2025), pp. 2–5, 20 \<[https://enainstitute.org/wp-content/uploads/2025/03/ENA_Iκαρία_Ανεμογεννήτριες-1.pdf](https://enainstitute.org/wp-content/uploads/2025/03/ENA_I%CE%BA%CE%B1%CF%81%CE%AF%CE%B1_%CE%91%CE%BD%CE%B5%CE%BC%CE%BF%CE%B3%CE%B5%CE%BD%CE%BD%CE%AE%CF%84%CF%81%CE%B9%CE%B5%CF%82-1.pdf)\> \[accessed 11 November 2026\]. All details in this paragraph are taken from this study.
+
+29\. Trantas, *Ο Ίκαρος τσακίστηκε στις ανεμογεννήτριες*, pp. 23, 26–27.
+
+30\. Varvarousis and Tsagkari, ‘Ikaria’s Path to Frugal Abundance’.
+
+31\. Tsagkari, Kallis and Varvarousis, ‘Investigating the Path to Degrowth’.
+
+32\. Tsagkari, Kallis and Varvarousis, ‘Investigating the Path to Degrowth’.
+
+33\. Varvarousis and Tsagkari, ‘Ikaria’s Path to Frugal Abundance’.
+
+## A note on AI use
+
+The article and was drafted through an outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.

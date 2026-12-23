@@ -1,0 +1,106 @@
+---
+title: "The Mitsotakis Doctrine: Power, Spectacle, and Simulation"
+description: "Greek politics in a sociological perspective"
+date: 2025-10-18
+categories: [Sociology, Politics]
+series: [accountability]
+image: opening.jpg
+image-alt: "The prime minister with a small cup of coffee, reading a newspaper in his office."
+linkedin: "https://www.linkedin.com/pulse/mitsotakis-doctrine-power-spectacle-simulation-mads-henrik-h%C3%B8jgaard-camef/"
+---
+
+![](opening.jpg){fig-alt="The prime minister with a small cup of coffee, reading a newspaper in his office."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/mitsotakis-doctrine-power-spectacle-simulation-mads-henrik-h%C3%B8jgaard-camef/) on 18 October 2025.
+:::
+
+Recently, I came across the Substack blog of the Greek writer and cartoonist **Thanos Kalamidas**. His *Northern Spectator* contains a wealth of sharp analyses, including two scorching portraits of Prime Minister **Kyriakos Mitsotakis**:
+
+<https://northernspectator.substack.com/p/the-photo-opportunity-greek-pm>
+
+<https://northernspectator.substack.com/p/opekepe-voridis-and-the-art-of-political>
+
+At the same time, the issue of the Monument of the Unknown Soldier in front of the parliament in Athens has reignited public debate after Mitsotakis transferred responsibility for it to Defence Minister Nikos Dendias.
+
+Having recently re-delved into the theory of the **Spectacle** and its relevance for understanding contemporary politics, I was struck by how a larger pattern emerges from events now unfolding in Greece and from Mitsotakis’s own choreography of leadership.
+
+Politics today no longer unfolds mainly in parliaments or policy papers. It unfolds in images: the rolled-up sleeve, the solemn gaze, the rehearsed silence before the cameras. These are now the instruments of rule in a world of a perpetual news flow hitting us like a tide.
+
+Few have mastered this theatre of appearances more skillfully than Kyriakos Mitsotakis. His premiership reveals not a so much a programme but a method of power sustained through optics, silence, and repetition. To understand this, I will here attempt to view him through three stages in the evolution of political power: **Machiavelli’s manipulation, Debord’s mediation, and Baudrillard’s simulation.**
+
+![](picture-1.jpg){fig-alt="A group of men in white shirts walking out of a hospital."}
+
+------------------------------------------------------------------------
+
+## 1. The Machiavellian Calm
+
+When the OPEKEPE corruption scandal consumed the former Agricultural Minister and rival for the leadership of Nea Demokratia, Makis Voridis in 2024, Mitsotakis did nothing. No defence, no condemnation, only watchful silence. In a culture of constant noise, this was a deliberate strategy, not passivity. It was a textbook example of political elimination by inertia. The rival collapsed beneath his own scandal while the leader appeared calm, embodying self-control. Machiavelli would have approved.
+
+The same method was visible during the Predator spyware affair. Mitsotakis conceded that Greece’s intelligence service had legally wiretapped opposition leader Nikos Androulakis, called the act “wrong,” but denied any prior knowledge. Two officials resigned but the Prime Minister remained untouched. Responsibility was dissolved in ambiguity and in a perfect calibration of distance and control.
+
+Even earlier, after the Tempi railway crash that killed 57 people, Mitsotakis offered an early Facebook apology: “*As Prime Minister, I owe everyone, but above all the relatives of the victims, a huge APOLOGY.*” The gesture was emotionally disarming yet politically protective. It was an apology that proactively eluded any accountability.
+
+In a spectacle-driven era, silence and controlled remorse are stronger than outrage. Power lies not in solving the crisis but in framing it.
+
+------------------------------------------------------------------------
+
+## 2. The Perfect Trap
+
+After the names of the Tempi victims were painted across the Tomb of the Unknown Soldier, Mitsotakis quietly transferred responsibility for the monument to his most dangerous rival, Defence Minister Nikos Dendias. It was a masterstroke ensuring that if Dendias will remove the names, he will become the executor of oblivion, and if he refuses, he will defy the Prime Minister. Either way, Mitsotakis is emerging stainless.
+
+Debord described such manoeuvres as *“the staging of social relations.”* Crises are not solved but performed. The government becomes a theater cast, the leader the director and playwright. This is politics as scripted dramaturgy, calibrated to sustain appearance rather than substance.
+
+![](picture-2.jpg){fig-alt="The prime minister bending to greet a seated woman in a hospital corridor."}
+
+------------------------------------------------------------------------
+
+## 3. The Performance of Reality
+
+Be it wildfires, floods, or global summits, Mitsotakis appears everywhere, framed in moderation, shirt sleeves rolled, voice steady, face grave. The photographs matter more than the policy.
+
+At the 2023 summit on Gaza’s future in Egypt, he nailed the photo opportunities, among them a handshake with the U.S. President Trump, while at the same occasion contributing little to policy substance.
+
+In 2021, when Dutch journalist Ingeborg Beugel accused him of lying about migrant pushbacks, Mitsotakis snapped: *“You will not come into this building and insult me.”* The exchange went viral. The anger was not spontaneous, it was a reaffirmation of authority. Soon afterwards, the government-aligned media vilified Beugel in yet another act in the ongoing performance of control.
+
+Debord would call this *the substitution of image for action*. Baudrillard would push further: in the age of hyperreality, *“the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none.”*
+
+Mitsotakis no longer performs leadership, he simulates it. The blue shirt and measured tone do not symbolise command, they constitute it. Greece is governed through the choreography of empty reassurances and *Success Stories* that is shamelessly promoted without any reference to the lived experience of the people.
+
+![](picture-3.jpg){width=640 fig-alt="The prime minister shaking hands with the president of the United States."}
+
+------------------------------------------------------------------------
+
+## 4. The Death of the Political Real
+
+Here the lenses converge. Debord foresaw citizens turning into an audience. Baudrillard foresaw democracy surviving only as ritual.
+
+Polling confirms this paradox. Despite scandals, from Tempi to Predator to OPEKEPE, support for the ruling Nea Demokratia remains largely unchanged. The public has assumed the role of spectators, sustaining the system through passive continuity rather than by ideological or political conviction.
+
+Protests erupted after the Tempi train crash, but dissipated rather quickly. Outrage did not transform into movement; inertia reasserted itself into a stymie. In a country scarred by austerity and economic precarity, where press freedom ranks among the lowest in Europe and media ownership rests in few partisan hands, disbelief no longer threatens power, it feeds it.
+
+In this continuum between spectacle and simulation, the less citizens trust, the more urgent it is that the show must go on.
+
+![](picture-4.jpg){width=468 fig-alt="The prime minister leaning out of a train window to take a selfie."}
+
+------------------------------------------------------------------------
+
+## 5. The Screen Replaces the Throne
+
+Across five centuries, the logic of power has evolved: **Machiavelli → manipulation** to **Debord → mediation** to **Baudrillard → simulation.**
+
+Mitsotakis stands at this intersection. As the Machiavellian operator of Debord’s spectacle and the Baudrillardian sovereign of hyperreality. He no longer governs citizens but entertains spectators. He no longer manages crises but controls images, and he no longer hides the truth because there is none left to hide.
+
+The **Mitsotakis Doctrine** is not classic corruption nor crude authoritarianism. It is something even more clinical and cold. A regime of optics, a politics of immaculate illusion. His Greece survives through the maintenance of stability of images, a continuous broadcast of seemingly order masking a hollow core. The highest art of leadership is not persuasion but projection.
+
+This triadic lens is only one among many through which Greek politics can be read. Causality is difficult to prove, and elements of technocratic professionalism coexist with hyperreal manipulation. Yet Greece remains a prime case. A media system concentrated in loyal hands, institutions weakened by austerity, and a society whose Orthodox roots and economic fatigue have been nurturing political exhaustion and resignation.
+
+The spectacle and the hyperreal are global phenomena, but in Greece they have found a near-perfect incarnation.
+
+And thus, **In the birthplace of democracy, politics has returned to its most ancient art — not persuasion through** ***logos*, but enchantment through spectacle.**
+
+![](picture-5.png){.tall width=421 fig-alt="The prime minister and another man laughing over iced coffee."}
+
+\
+
+\

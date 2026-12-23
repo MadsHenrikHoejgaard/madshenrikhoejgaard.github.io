@@ -1,0 +1,238 @@
+---
+title: "The Malaise Beneath the Surface in Greece - A Convergence of Crises"
+description: "Greece's convergence of institutional crises"
+date: 2026-04-04
+categories: [Politics, Justice]
+series: [accountability]
+image: opening.jpg
+image-alt: "The Greek flag above the lit pediment of the Parliament at night."
+linkedin: "https://www.linkedin.com/pulse/malaise-beneath-surface-greece-convergence-crises-h%C3%B8jgaard-upwfe/"
+---
+
+![](opening.jpg){fig-alt="The Greek flag above the lit pediment of the Parliament at night."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/malaise-beneath-surface-greece-convergence-crises-h%C3%B8jgaard-upwfe/) on 4 April 2026.
+:::
+
+## Greece's convergence of institutional crises
+
+The Mitsotakis government faces its most severe period of political exposure since taking office in 2019. As of April 3, 2026, multiple institutional scandals are simultaneously escalating. A cabinet reshuffle was announced on Friday in response to the OPEKEPE agricultural fraud crisis, even as the Tempi train disaster trial proceeds in Larissa and the first-ever EU conviction of spyware executives reverberates through Greece's political system. Twenty Nea Demokratia political figures now face criminal scrutiny in the OPEKEPE case alone, the European Commission has imposed a €392.2 million fine for agricultural subsidy mismanagement, and Greece remains the lowest-ranked EU member state in press freedom for the fourth consecutive year. Yet the government retains a parliamentary majority, opposition parties remain deeply fragmented, and Prime Minister Kyriakos Mitsotakis has categorically ruled out early elections before spring 2027. The question is whether the cumulative institutional damage can up the pressure and outweigh the structural advantages of a divided opposition.
+
+[![](picture-1.png){fig-alt="The convergence of institutional crises, April 2026: the Tempi train disaster, the OPEKEPE subsidy fraud, Predatorgate and six secondary scandals."}](picture-1.png)
+
+---
+
+## The Tempi trial opens amid unresolved forensic questions
+
+![](picture-2.jpg){fig-alt="A banner reading I have no oxygen, with a drawn train and portraits of the victims."}
+
+The criminal trial for Greece's deadliest rail disaster, a head-on collision on February 28, 2023, that killed 57 people, mostly university students, began on March 23, 2026, at a converted conference center at the University of Thessaly in Larissa. It immediately adjourned amid chaotic conditions. Overcrowding, non-functioning microphones, flickering lights, and families unable to find seats. The trial resumed on April 1 under enhanced security with separate entrances for defendants and victims' families. The next session was scheduled for after the Orthodox Easter.
+
+Thirty-six non-political defendants face charges, including the Larissa station master on duty that night, railway employees absent from their posts, and officials from OSE, ERGOSE, and Hellenic Train. The case file exceeds 60,000 pages, involves 352 witnesses and approximately 250 lawyers, and is expected to last at least two years. Critically, no politicians sit on the dock, a fact that continues to enrage the families of the victims.
+
+Two former ministers face separate proceedings through the Judicial Council. Former Transport Minister Kostas Karamanlis was referred by parliamentary vote in July 2025 for breach of duty (a misdemeanor), after a preliminary inquiry committee process that was boycotted by all the opposition parties. Former Deputy Civil Protection Minister Christos Triantopoulos, who resigned in February 2025 amid evidence-tampering allegations, testified before the Judicial Council in December 2025, denying involvement in illegal alterations to the crash site. The Judicial Council must now decide whether to send both to the Special Court.
+
+The forensic dimension of the trial remains deeply contested. The EODASAAM railway safety report, published on the second anniversary in February 2025, identified an "unknown fuel" of possible external origin that may have contributed to the fireball that killed approximately 30 survivors of the initial impact. However, the report suffered a credibility crisis in April 2025 when the University of Ghent and the University of Pisa both publicly denied approving or supporting the conclusions attributed to them, prompting the Supreme Court Prosecutor to order an urgent probe. A supplementary EODASAAM report in February 2026, based on German laboratory testing, found that passenger train seats failed fire resistance standards, a significant but partial finding.
+
+Chemical evidence points in a disturbing direction. A General State Chemistry Laboratory report from August 2025 detected xylene, benzene, and other cyclic hydrocarbons in crash debris stored at an OSE-owned plot near Larissa, but this report arrived one day after the investigating magistrate closed the main inquiry and was never included in the judicial investigation. The crash site itself was bulldozed within days of the disaster, tracks repaired, gravel and concrete laid over approximately two hectares, and personal belongings mixed with human remains found in landfill material days later.
+
+The exhumation saga illustrates the institutional dysfunction. After Panos Rucci, the father of the 22-year-old victim Denis, undertook a 23-day hunger strike outside Parliament in September 2025, prosecutors finally approved full exhumations and toxicological testing. But by February 2026, five of six ordered exhumations were suspended due to procedural failures. Greek laboratories confirmed they lack capacity for the specialized forensic examinations required, and the Supreme Court rejected requests from the families to send samples to foreign accredited laboratories.
+
+On March 27, 2026, in a landmark ruling, an Athens administrative court awarded €400,000 to four relatives of a victim, the first judicial decision formally recognizing Greek state responsibility for the disaster. The government announced that it would not challenge compensation rulings, potentially opening the door to dozens more claims.
+
+Public mobilization around Tempi has been and remains extraordinary. The third anniversary on February 28, 2026, drew over 100,000 people to Athens' Syntagma Square during a nationwide 24-hour strike. This followed what multiple sources described as the largest protests in Greece since World War II on the second anniversary in 2025. An estimated more than 430,000 participants in Athens and over one million nationwide. The victims' association, led publicly by Maria Karystianou (mother of victim Martha) and president Pavlos Aslanidis, has sustained continuous pressure. Karystianou, who now polls at 33% personal popularity, and higher than Prime Minister Mitsotakis, formally launched a new political party called "Xekiname" (We Begin) on April 1, 2026.
+
+---
+
+## OPEKEPE - the real-time escalation threatening government stability
+
+[![](picture-3.png){fig-alt="OPEKEPE timeline in five steps, from the EU fine of 392.2 million euros in June 2025 to the third file and cabinet reshuffle on 3 April 2026."}](picture-3.png)
+
+The OPEKEPE agricultural subsidy fraud scandal escalated dramatically in the first days of April 2026. On April 1, the European Public Prosecutor's Office (EPPO) submitted a second criminal case file to the Greek Parliament, requesting the lifting of parliamentary immunity for 11 sitting Nea Demokratia MPs on charges including incitement to breach of trust, electronic fraud, and false certification. Two days later, on April 3, a third file was delivered naming former Minister Spilios Livanos and former Deputy Minister Fotini Arampatzi under the Article 86 about ministerial accountability provisions.
+
+The government responded within hours. A cabinet reshuffle removed three implicated ministers: Agriculture Minister Costas Tsiaras, Civil Protection Minister Giannis Kefalogiannis, and Deputy Health Minister Dimitris Vartzopoulos. Former European Commissioner Margaritis Schinas was appointed to take over agriculture, a signal of the political gravity that the government assigns to this crisis.
+
+The OPEKEPE investigation has revealed systemic fraud of staggering scale. The scheme involved fictitious pastureland declarations, livestock numbers that defied biological reality, Crete alone declared 7.8 million sheep and goats, and subsidies registered to deceased persons, DJs, waiters, and the now infamous "banana plantations on Mount Olympus." EPPO-led operations arrested 37 suspects in October 2025 for an organized criminal ring operating since 2018, with estimated damage of €19.6 million to the EU budget in that operation alone. Police separately identified 1,036 cases of illegal subsidies totaling €22.7 million for 2019-2024.
+
+The political dimension centers on testimony from former OPEKEPE President Evangelos Simandrakos, who served from July 2022 to December 2023. His explosive testimony described "repeated and suffocating pressure" from Agriculture Minister Lefteris Avgenakis to release prepayments for approximately 9,300 blocked tax identification numbers tied to fraudulent pasture declarations. When Simandrakos excluded the suspicious accounts, he was summoned and told that the Agriculture Minister demanded his and the entire Board's resignation. In March 2026 testimony, Simandrakos stated that "all ministers knew about the sheep and goats in Crete."
+
+Wiretap evidence is central to the EPPO's case. Legally authorized intercepts from 2021 captured dozens of conversations described as "startlingly brazen," including high-ranking officials discussing how to remove European prosecutors from the investigation and MPs requesting favors for constituents. Former Agriculture Minister Makis Voridis resigned in June 2025 after being named in the first EPPO file. He denied any wrongdoing but acknowledged that his position was politically untenable.
+
+The EU financial consequences are severe. The European Commission imposed a €392.2 million fine on Greece in June 2025, one of the largest CAP-related sanctions ever imposed on a member state, covering systemic failures from 2016 to 2023, with a 5% flat-rate cut on all future Greek direct CAP payments. OPEKEPE was formally dissolved on January 1, 2026, and its functions absorbed into the national tax authority (AADE).
+
+A constitutional confrontation has emerged between EPPO and Greek institutions. EPPO formally complained to the European Commission that Article 86 of the Greek Constitution bars it from investigating current or former ministers, forcing it to split its investigation and limiting its competence in breach of the EPPO Regulation. This structural barrier means the political tier of the fraud may ultimately be adjudicated through parliamentary processes rather than independent prosecutorial action.
+
+---
+
+## Predatorgate produces the EU's first spyware convictions
+
+[![](picture-4.png){fig-alt="Predatorgate: on 26 February 2026 an Athens court convicted four Intellexa executives. Below, five points on unresolved state involvement."}](picture-4.png)
+
+On February 26, 2026, an Athens court delivered the first-ever criminal conviction of spyware vendor executives in the European Union. Four individuals, Intellexa founder Tal Dilian, his former business partner Sara Aleksandra Fayssal Hamou, deputy administrator Felix Bitzios, and Krikel company owner Yiannis Lavranos, were found guilty on all charges of interfering with personal data systems, violating telephone confidentiality, and unlawful system access. Each received a cumulative sentence of 126 years and 8 months, calculated by aggregating the penalties for each individual target who had been spied on, but due to the misdemeanor classification, the maximum enforceable sentence is eight years per defendant, that has been all suspended pending appeal. None of them were present at sentencing.
+
+The conviction was hailed by Amnesty International, Human Rights Watch, and the International Press Institute as a landmark. But the verdict also raised uncomfortable questions. The presiding judge noted the defendants appeared to have acted with "unknown third parties," a transparent reference to state intelligence officials. The court referred the case for further investigation into the serious felony of espionage, software trafficking, and potential false testimony, and identified additional suspects including senior Intellexa managers.
+
+The question of state involvement remains unresolved. Investigative journalist Dimitris Terzis testified that his assessment pointed to a joint EYP and Predator surveillance centre. Trial evidence showed the Ministry of Citizen Protection signed six classified contracts with Krikel during the Predator deployment period, and Greek classified state expenditure totaled approximately €435 million between 2020 and 2024, exceeding the budgeted amounts by more than 50%. Of 116 phone numbers that received malicious Predator messages, 28 were confirmed as simultaneously under EYP surveillance, though the Supreme Court's investigation dismissed this as a "minor proportion."
+
+Intellexa founder Tal Dilian, in his appeal statement, directly pointed to EYP, stating: "Many witnesses mentioned the possible intervention of the EYP... National agencies define the targets and execute the operation without our knowledge." He remains on the US sanctions list, though the Trump administration in December 2025 lifted sanctions on three other Intellexa-linked executives.
+
+The promotion of the prosecutor Vasiliki Vlachou, who authorized approximately 15,475 surveillance orders in 2021 (averaging 40 per day) while serving as EYP's supervising prosecutor, to Deputy Prosecutor of the Supreme Court in May 2025 has not been reversed. Vlachou was herself a Predator target during the period she was authorizing surveillance. No disciplinary consequences have materialized.
+
+Globally, Intellexa continues operating despite the Greek conviction and US sanctions. Amnesty International's December 2025 "Intellexa Leaks" investigation revealed new deployments in Pakistan, Iraq, Kazakhstan, Angola, and elsewhere, including a new zero-click infection system called "Aladdin", exploiting mobile advertising ecosystems. At the EU level, despite the PEGA Committee's 2023 recommendations, no binding EU regulation on commercial spyware exists. The European Media Freedom Act prohibits spyware use against journalists, but member states have largely rejected broader binding instruments, citing national security exemptions.
+
+---
+
+## The constellation of secondary scandals
+
+[![](picture-5.png){fig-alt="Secondary scandals: the Novartis whistleblowers, the Violanta factory explosion, the Golden Dawn release and the newborn DNA privatisation."}](picture-5.png)
+
+Novartis whistleblower convictions represent perhaps the most symbolically damaging development for Greece's rule-of-law credentials. In September 2025, two former protected witnesses, Philistor Destempasides and Maria Marangeli, were convicted of making false accusations against politicians including Adonis Georgiadis and former PM Antonis Samaras. They received suspended sentences of 25 and 33 months respectively. This occurred despite the fact that Novartis itself paid over \$345 million in the United States to settle FCPA violations for bribing employees at Greek state hospitals. In Greece, no Novartis-connected defendant was convicted; instead, the state prosecuted the messengers. Appeals have been filed. The case underscores what international observers describe as a system that is focused on the messenger rather than the message.
+
+The Violanta factory explosion on January 26, 2026 killed five women, all mothers who worked night shifts to be home with their children during the day, at a biscuit factory in Trikala. Workers had reported smelling propane gas for months and punctured propane pipes were found in a basement. The company owner Konstantinos Tziortziotis was arrested, and charges were upgraded to felony in February. A National Technical University report released April 1, 2026, detailed the causes of pipe corrosion and safety lapses. A mysterious 881-square-meter second basement not shown on official plans added to the scandal. Greece recorded 630 worker deaths between 2022-2025.
+
+The Neo-Nazi Golden Dawn leader Nikos Michaloliakos was released from prison on September 12, 2025, under house arrest on health grounds, having served roughly five years of a 13.5-year sentence for running a criminal organization responsible for murder and systematic violence. This was his second release attempt, a May 2024 conditional release was overturned in June 2024 when an appeals court ruled him "unrepentant." The September release, near the anniversary of the murder of anti-fascist rapper Pavlos Fyssas, drew condemnation across the political spectrum.
+
+The Chania Porsche incident of January 11, 2025, involved a drunk driver in a Porsche Cayenne who killed 22-year-old footballer Panagiotis Karatzis in a head-on collision, hours after police had stopped him for drunk driving but inexplicably failed to arrest him or impound his vehicle. The driver was convicted on multiple charges and sentenced to 18 years' imprisonment. Three police officers faced disciplinary action.
+
+The newborn DNA privatization program ("First Steps"), signed by Health Minister Adonis Georgiadis with companies RealGenix and Beginnings in May 2024, collapsed within 49 days of its exposure by the independent media platform Reporters United in April 2025. The agreement would have made genomic research findings the exclusive property of a private company for just €10 per infant sample, without public consultation, bioethics approval, or even publication on the government's transparency portal. The Institute of Child Health's Scientific Council had unanimously been opposing the agreement. Adonis Georgiadis remains Health Minister despite this and of severe protests like the Nikaia Hospital confrontation of February 2026, where riot police entered hospital premises during his visit.
+
+The NSRF/GSEE vocational training fraud involves €73 million in government and EU funds for professional education programs. In February 2026, the anti-money laundering authority froze assets of Yiannis Panagopoulos (GSEE president since 2006) and six others on charges of embezzlement and money laundering. PASOK expelled Panagopoulos. The investigation was triggered by an anonymous tip about a below-market property purchase.
+
+---
+
+## International assessments paint a deteriorating picture
+
+[![](picture-6.png){fig-alt="Bar chart of public trust in judicial independence: 55 per cent in 2021, 50, 45, 42 and 38 in 2025. Beside it, international assessments of the rule of law and press freedom."}](picture-6.png)
+
+Greece's position in international rule-of-law and press freedom metrics has declined steadily. The 2025 Reporters Without Borders index ranks Greece 89th out of 180 countries, the lowest in the EU for the fourth consecutive year, and remarkably lower than even Viktor Orbán's Hungary at 68th. Economic conditions affecting media rank 127th out of 180. Prime Minister Mitsotakis angrily dismissed the RSF report as "crap."
+
+The 2025 European Commission Rule of Law Report documented a dramatic erosion of trust: only 38% of the general population perceive courts as independent, down from 55% in 2021, a 17-point decline in four years. The Commission found some progress on corruption prosecutions, but noted that the latest published asset declarations date to 2021, that lobbying frameworks need improvement, and that civil society engagement saw only limited progress. Six Greek civil society organizations publicly declared that the Commission's report was "flawed and selective", failing yet again to highlight chronic problems and structural deficiencies underlying Greek institutions, and "strikingly out of touch with the reality of the Rule of Law in the country."
+
+Transparency International's 2025 Corruption Perceptions Index gives Greece a score of 50 out of 100 (rank 56th globally), making it the seventh-lowest performer among the 27 EU member states. The 2025 Eurobarometer found that 97% of Greeks believe corruption is widespread, the highest figure in the entire EU.
+
+GRECO (the Council of Europe's anti-corruption body) found in its most recent compliance report that several key recommendations remain unimplemented, including the establishment of a dedicated freedom of information act and adequate post-employment cooling-off periods for officials.
+
+The European Parliament's February 2024 resolution expressed "grave concerns about very serious threats to democracy, the rule of law and fundamental rights" in Greece, noting the replacement of communications privacy authority board members on the eve of a decision to fine EYP, the "Petsas List" scandal (€20 million in state funds distributed to media outlets including non-existent websites), and the government's unprecedented refusal to meet with Parliament's Democracy, Rule of Law, and Fundamental Rights Monitoring Group. Human Rights Watch's May 2025 report, "From Bad to Worse," documented systematic deterioration of media freedom since 2019 across 101 pages.
+
+The comparative European picture is telling. The Liberties Rule of Law Shadow Report classifies Greece as a "Stagnator." Not yet in the "Dismantler" category of Hungary, Bulgaria, or Croatia, but showing zero recommendations fully implemented and 13% of indicators backsliding. An academic analysis from the Rosa-Luxemburg-Stiftung warned Greece "risks ending up with an Orbán more than a Macron," while scholars describe the system as "competitive particularism" where corruption transfers between parties rather than being reformed. Greece has not faced Article 7 proceedings or conditionality mechanism activation, but the €392.2 million OPEKEPE fine represents the sharpest EU financial intervention to date.
+
+---
+
+## The political calculus. A fragmented opposition as a firewall
+
+[![](picture-7.png){fig-alt="Bar chart of approximate polling averages in March 2026: New Democracy 28, PASOK 14, SYRIZA 5, KKE 7, Xekiname 3, others 8."}](picture-7.png)
+
+Despite the weight of accumulated scandals, the Mitsotakis government's survival depends less on its own strength than on the opposition's structural fragmentation. Nea Demokratia has declined from approximately 40% in the June 2023 election to 25-31% in current polling. But even facing this significant erosion, the party retains a commanding lead because the opposition votes is scattered across at least six parties.
+
+PASOK, the official opposition under Nikos Androulakis, polls at 12-15% and has demanded snap elections. SYRIZA, under new leader Sokratis Famellos, is in what multiple analysts describe as terminal decline at 3.5-7%. The Karystianou movement is estimated at roughly 3%. Alexis Tsipras's rumored return with a new center-left party threatens to fragment the space further. Under these conditions, even with the Greek seat bonus system, polls suggest that Nea Demokratia might secure only approximately 105 seats in a 300-seat parliament, short of a majority, but with no viable alternative coalition in sight.
+
+The government has deployed several communicative shields. The economic narrative, early debt repayment of €7 billion, FTSE Russell reclassification to developed market status, minimum wage increases, provides a rhetorical attempt of a counter-narrative. The escalation of the Iran conflict in early 2026 created a "rally-around-the-flag" effect worth roughly one percentage point. Greece's scheduled assumption of the EU Council Presidency in the second half of 2027 has been utilised as an institutional argument against destabilization.
+
+Yet the economic shield has limits. Fifty-nine percent of Greeks say government economic measures are "in the wrong direction" and 77% say they have not personally benefited. The €392.2 million EU fine directly undermines the competence narrative. Cost of living remains the electorate's primary concern.
+
+On April 2, 2026, SYRIZA leader Famellos called on progressive parties to jointly file a motion of no confidence. Such a motion would be the third since the Tempi disaster (previous ones were defeated 157-136 in March 2025). With ND's current parliamentary majority, it would almost certainly fail unless significant defections should surface, but the spectacle of up to 20 ND political figures under criminal investigation creates an unprecedented environment. The immunity-lifting process for 11 sitting MPs, which must be processed by the Parliamentary Ethics Committee within approximately 90 days, will dominate the legislative calendar through summer 2026.
+
+---
+
+## Institutional patterns reveal systemic dysfunction
+
+[![](picture-8.png){fig-alt="Institutional patterns: obstruction of investigations, protection of political allies, the gap between law and practice, and a constitutional shield for ministers."}](picture-8.png)
+
+Across all nine scandals, several recurring patterns emerge that suggest structural rather than incidental failure.
+
+Obstruction of investigative processes is the most consistent theme. In the Tempi case, the crash site was bulldozed within days, the chemical evidence report was excluded from the judicial file, exhumations were approved then suspended, and the Supreme Court blocked foreign laboratory analysis. In the Predator surveillance case, EYP files on surveillance targets were reportedly destroyed, the two original prosecutors investigating the case were removed after requesting cross-checks, and the Supreme Court prosecutor closed the state-involvement investigation declaring "absolutely no involvement." In OPEKEPE, EPPO documented "difficulties collecting digital evidence" during raids on agency headquarters, requiring police assistance to do their work. In the Novartis case, the system prosecuted whistleblowers rather than the corruption they reported.
+
+Protection of political allies and capture of independent institutions recurs across cases. Vasiliki Vlachou's promotion to the Supreme Court after authorizing thousands of surveillance orders during the Predator deployment period, the replacement of communications privacy authority (ADAE) board members on the eve of a decision to sanction EYP, the forced resignation of OPEKEPE President Grigoris Varras after he exposed fake pastureland declarations, the closing of the Predatorgate state-involvement investigation. All point to a pattern where institutional safeguards are bended to protect political interests.
+
+The gap between formal legislative progress and practical implementation is consistently noted by every international monitoring body. Greece adopted new laws on judicial appointments, press transparency, and journalist protection in 2025. None of these has been assessed as effectively implemented. The Rule of Law Report finds "some further progress" on paper while public trust in judicial independence collapses by 17 points. Asset declarations remain unpublished since 2021.
+
+The EPPO confrontation crystallizes the tension between European accountability mechanisms and Greek constitutional protections. Article 86 effectively creates a parallel legal universe for ministers, where only Parliament — controlled by the governing majority — can authorize prosecution. This structural barrier means that the most politically consequential aspects of the OPEKEPE scandal will be adjudicated through a process where the accused party's colleagues control the outcome.
+
+---
+
+## Key persons across all scandals
+
+[![](picture-9.png){fig-alt="Key persons across all scandals in three lists: government figures, judicial and prosecutorial figures, and civil society and victims."}](picture-9.png)
+
+The web of individuals spans government, judiciary, intelligence services, and civil society.
+
+Government figures under pressure include PM Kyriakos Mitsotakis (overall political responsibility), Kostas Karamanlis (uniquely named in both the Tempi Judicial Council referral and the OPEKEPE felony immunity-lifting request), Adonis Georgiadis (DNA privatization, Nikaia Hospital, and named by the convicted Novartis whistleblowers), former chief of staff Grigoris Dimitriadis (Predatorgate), Makis Voridis and Lefteris Avgenakis (OPEKEPE) and the 11 sitting MPs facing EPPO immunity requests.
+
+Judicial and prosecutorial figures shaping outcomes include Supreme Court Prosecutor Georgia Adeilini (who both ordered the EODASAAM probe and closed the Predatorgate state-involvement investigation), Tempi trial presiding judge Georgia Stefanidou, Vasiliki Vlachou (promoted despite surveillance controversy), and European Chief Prosecutor Laura Codruța Kövesi (driving the OPEKEPE investigation).
+
+Victims' representatives and civil society actors include Maria Karystianou (Tempi families, now a political party leader), Panos Ruci (whose hunger strike forced the exhumation decision), lawyer Zoe Konstantopoulou (former Parliament Speaker, now both trial lawyer and party leader), and journalist Thanasis Koukakis (first confirmed Predator victim).
+
+---
+
+## What lies ahead: April through December 2026
+
+[![](picture-10.png){fig-alt="Critical points from April to December 2026, from the Tempi trial and immunity files to the EU Rule of Law Report."}](picture-10.png)
+
+The coming months will see several critical inflection points. The Tempi trial will resume after Easter and proceed through the year with 352 witnesses, though a verdict is years away. The Parliamentary Ethics Committee must process the OPEKEPE immunity-lifting requests within approximately 90 days (by early July), followed by plenary votes. Misdemeanor charges for OPEKEPE acts from 2020-2021 face statute of limitations expiry within 2026 unless proceedings advance quickly, creating a race against the clock. A potential motion of no confidence may be filed by opposition parties in April. The Predatorgate espionage investigation ordered by the court following the February conviction will bring new individuals into prosecutorial focus. Greece's Universal Periodic Review at the United Nations is scheduled for 2026. Additional EPPO case files concerning subsequent years of OPEKEPE fraud are expected. And the political landscape will be reshaped by the formal emergence of the Karystianou movement and the possible launch of a Tsipras party.
+
+The trajectory through the remainder of 2026 points toward a slow-burning institutional crisis rather than a sudden collapse. The government retains sufficient parliamentary support to survive no-confidence votes and control immunity proceedings. But the sheer volume of simultaneous legal processes, combined with the EPPO's persistent, externally-driven prosecution that Greek political actors cannot fully control, creates a ratchet effect. Each new revelation feeds public distrust, and the gap between institutional performance and democratic expectations continues to widen. Whether this amounts to a critical mass capable of forcing early elections depends less on the scandals themselves than on whether the fragmented opposition can find a common ground, and whether the 50% of Greeks who say that no party adequately represents them find a political home before spring 2027.
+
+## Wrap-up
+
+Greece in April 2026 presents a paradox familiar to students of democratic backsliding: formal institutions continue to function while a substantial amount of accountability erodes. The Tempi trial proceeds, but without politicians in the dock. EPPO pursues agricultural fraud, but the Greek constitutional barriers shield ministers. Spyware executives are convicted, but the state officials who ordered surveillance remain unidentified. Whistleblowers are punished while the corruption they exposed goes domestically unprosecuted.
+
+The novel dimension is the simultaneity and European entanglement of these crises. Unlike previous Greek scandals that could be managed domestically, the EPPO's constitutional confrontation, the EU's €392 million fine, the first-ever EU spyware conviction, and the European Parliament's formal expression of "grave concerns" create new external pressure points that the government cannot fully absorb through domestic political management.
+
+The critical variable for the months ahead is whether these external accountability mechanisms, in particular the EPPO's continuing investigation, can compensate for the weaknesses in Greece's domestic institutional safeguards, or whether the structural advantages of a fragmented opposition and constitutional protections for ministers will continue to insulate and protect the governing party from the full consequences of what amounts to the most concentrated period of institutional scandal in Greece's post-dictatorship history.
+
+![](picture-11.jpg){.tall width=692 fig-alt="Mural of praying hands, upside down, on the side of a building."}
+
+## Abbrevations
+
+AADE — Ανεξάρτητη Αρχή Δημοσίων Εσόδων (Independent Authority for Public Revenue). Greece's national tax authority, into which OPEKEPE was absorbed on January 1, 2026.
+
+ADAE — Αρχή Διασφάλισης του Απορρήτου των Επικοινωνιών (Hellenic Authority for Communication Security and Privacy). The independent authority whose board members were replaced on the eve of a decision to sanction EYP.
+
+CAP — Common Agricultural Policy. The EU's agricultural subsidy framework under which OPEKEPE distributed funds.
+
+CPI — Corruption Perceptions Index. Transparency International's annual ranking; Greece scored 50/100 in 2025.
+
+CSO — Civil Society Organization. Used in reference to the six Greek CSOs that criticized the EU Rule of Law Report.
+
+EODASAAM — The Greek railway accident investigation agency, responsible for the contested official report on the Tempi crash.
+
+EPPO — European Public Prosecutor's Office. The EU-level prosecution body driving the OPEKEPE criminal investigation and submitting case files to the Greek Parliament.
+
+ERGOSE — The Greek state railway infrastructure and construction company. Several of its officials are among the 36 Tempi trial defendants.
+
+EYP — Εθνική Υπηρεσία Πληροφοριών (National Intelligence Service). Greece's principal intelligence agency, implicated in the Predatorgate surveillance scandal.
+
+FCPA — Foreign Corrupt Practices Act. The US federal law under which Novartis paid \$345 million in settlements for bribing Greek state hospital employees.
+
+FTSE — Financial Times Stock Exchange. Referenced in the context of FTSE Russell's reclassification of Greece to developed market status.
+
+GRECO — Group of States against Corruption. The Council of Europe's anti-corruption monitoring body, which found several Greek reform recommendations unimplemented.
+
+GSEE — Γενική Συνομοσπονδία Εργατών Ελλάδας (General Confederation of Greek Workers). Greece's main private-sector trade union federation, subject to a €73 million fraud investigation.
+
+HRW — Human Rights Watch. Referenced for its reports on rule-of-law failings, media freedom, and the Predatorgate convictions.
+
+KKE — Κομμουνιστικό Κόμμα Ελλάδας (Communist Party of Greece). Appears in the polling data on slide 13.
+
+ND — Nea Demokratia (Νέα Δημοκρατία). The governing center-right party led by PM Mitsotakis.
+
+NSRF — National Strategic Reference Framework. The EU structural funds programming framework referenced in connection with the vocational training subsidy fraud case.
+
+OPEKEPE — Οργανισμός Πληρωμών και Ελέγχου Κοινοτικών Ενισχύσεων Προσανατολισμού και Εγγυήσεων (Payment and Control Agency for Guidance and Guarantee Community Aid). The Greek state agency for distributing EU agricultural subsidies, dissolved January 1, 2026.
+
+OSE — Οργανισμός Σιδηροδρόμων Ελλάδος (Hellenic Railways Organization). The state railway infrastructure manager; several officials are defendants in the Tempi trial.
+
+PASOK — Πανελλήνιο Σοσιαλιστικό Κίνημα (Panhellenic Socialist Movement). The main center-left opposition party, led by Nikos Androulakis.
+
+PEGA — The European Parliament's Committee of Inquiry to Investigate the Use of Pegasus and Equivalent Surveillance Spyware. Its 2023 recommendations on spyware regulation remain largely unimplemented.
+
+RSF — Reporters Sans Frontières (Reporters Without Borders). Publisher of the annual World Press Freedom Index in which Greece ranks 89th.
+
+SYRIZA — Συνασπισμός Ριζοσπαστικής Αριστεράς (Coalition of the Radical Left). The left-wing opposition party, now led by Sokratis Famellos.
+
+UPR — Universal Periodic Review. The United Nations human rights review mechanism scheduled for Greece in 2026.
+
+## Sources
+
+<https://docs.google.com/document/d/1dY2_iOXFxzIgaZTBRO8txzaWV7vytSydTMksODqrpDA/edit?usp=sharing>

@@ -1,0 +1,140 @@
+---
+title: "The Witnesses Who Cannot Be Called - Greece has closed its Predator spyware file for a third time."
+description: "On the stalling of the Predator spyware case at the Greek Supreme Court"
+date: 2026-08-08
+categories: [Politics, Justice]
+series: [accountability]
+image: opening.jpg
+image-alt: "The entrance of the Greek Supreme Court building in Athens."
+linkedin: "https://www.linkedin.com/pulse/witnesses-who-cannot-called-greece-has-closed-its-spyware-h%C3%B8jgaard-eclve/"
+---
+
+![(Areios Pagos, The Greek Supreme Court, Athens. Photo credit: Ekathimerini)](opening.jpg){fig-alt="The entrance of the Greek Supreme Court building in Athens."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/witnesses-who-cannot-called-greece-has-closed-its-spyware-h%C3%B8jgaard-eclve/) on 8 August 2026.
+:::
+
+On 7 August 2026, the Prosecutor of the Areios Pagos, Greece's Supreme Court, refused four separate requests to take the country's spyware scandal back out of the archive. Evangelos Bakelas had been in the post for five weeks.
+
+[![](picture-1.jpg){fig-alt="One decision, four rejected applications, by Antonis Samaras, Christos Spirtzis and Thanasis Koukakis, who filed two."}](picture-1.jpg)
+
+The applicants made an unusual group. One was Antonis Samaras, the former prime minister from Nea Demokratia, the party now in government. One was Christos Spirtzis, a former infrastructure minister from SYRIZA. Two came from the lawyer Zacharias Kesses on behalf of Thanasis Koukakis, the financial journalist whose phone was the first confirmed Predator infection in Greece. When a former conservative prime minister and a former left-wing minister ask the same institution for the same thing and are both turned down, the case has stopped being a party-political quarrel.
+
+All four applications failed on the same narrow ground. Under Article 43(6) of the Greek Code of Criminal Procedure, a file that a prosecutor has archived can be reopened only if new material facts or evidence come to light. Bakelas found that none had. What the applicants offered, he held, amounted to asking for a different assessment of evidence that had already been assessed.
+
+In the abstract, that is a defensible reading of the law. What makes the decision worth close attention is not the result but one specific piece of the reasoning, which reaches well beyond this case.
+
+## How Greece got here
+
+[![](picture-2.jpg){fig-alt="How Greece got here: a timeline of the Predator affair from 2019 to 2022."}](picture-2.jpg)
+
+Predator is commercial spyware. Once installed on a phone, it gives the operator effectively total access, including the microphone and camera. It was built inside a loose network of companies assembled by Tal Dilian, a former commander of an Israeli military intelligence technology unit, and marketed under the Intellexa name. In Greece it was procured through a company called Krikel.
+
+Between 2020 and 2022 it was used against Greek public figures. The scandal broke into the open in 2022, when Koukakis established that his phone had been infected, and again when Nikos Androulakis, the leader of PASOK and at the time a member of the European Parliament, learned from the Parliament's own security service that he had been targeted. Two senior figures resigned that summer, the director of the National Intelligence Service, Panagiotis Kontoleon, and the prime minister's general secretary, Grigoris Dimitriadis, who is also Kyriakos Mitsotakis's nephew.
+
+From the beginning the affair has had two strands, and Greek prosecutors have consistently kept them apart.
+
+The first is lawful interception. The intelligence service, EYP, obtained prosecutor-approved warrants against a number of people, Koukakis and Androulakis among them. That surveillance was formally legal. It was placed under the direct authority of the prime minister's office in 2019, days after Nea Demokratia took power, an arrangement that removed a layer of insulation between the intelligence service and the political executive.
+
+The second strand is the illegal one. Somebody bought Predator, somebody paid for it, and somebody chose the targets. That is the strand that has never been resolved.
+
+The question that connects the two is whether they overlapped. Here the documented position needs stating precisely, because it is frequently overstated. The preliminary examination conducted for the Supreme Court found that of 116 numbers which received malicious Predator messages, 28 were confirmed as being under EYP surveillance at the same time. The prosecutor who compiled that finding treated the proportion as minor. Others read the same number as the single most important fact in the case.
+
+What it establishes is an overlap of targets. It does not, by itself, establish a shared operation, a shared command, or a shared purpose. That is precisely the sort of question a full investigation exists to settle. No such investigation has taken place.
+
+[![](picture-3.jpg){fig-alt="Two strands, kept apart: lawful interception and illegal spyware. Of 116 numbers that received Predator messages, 28 were under intelligence surveillance at the same time."}](picture-3.jpg)
+
+## The paradox of February
+
+Greece did convict people. On 26 February 2026, after 39 hearings, an Athens misdemeanour court found four defendants guilty of unlawful interference with a personal data system, violation of the confidentiality of communications, and illegal access to an information system. They were Tal Dilian, his partner Sara Hamou, Felix Bitzios, identified as beneficial owner of Intellexa, and Giannis Lavranos, the owner of Krikel.
+
+The headline sentence, 126 years and eight months, was widely reported and is close to meaningless. Because the offences were classed as misdemeanours, the maximum that can actually be served is eight years. The sentences were suspended pending appeal, which is due to be heard in December 2026. All four are free.
+
+The scale of the targeting and the scale of the convictions are also two different things. The court's own finding concerned at least 87 confirmed victims. The communications privacy authority, ADAE, has separately counted more than 90. The convictions themselves rested on two proven victims, Koukakis and Artemis Seaford, a lawyer then working at Meta.
+
+So Greece has now punished the salesmen. It has not asked who the customer was.
+
+The court itself seemed aware of the gap. It sent the file back for further investigation, and a prosecutor subsequently sought to investigate the four convicted men and eight others for espionage, raising the possibility of cooperation with foreign state actors. That referral is the thing the two subsequent closures have declined to take up.
+
+## Three closures, not one
+
+[![](picture-4.jpg){fig-alt="Three closures, not one: summer 2024, 27 April 2026 and 7 August 2026."}](picture-4.jpg)
+
+The August decision is best understood as the third in a sequence.
+
+The first came in the summer of 2024. Following a preliminary examination by a deputy Supreme Court prosecutor, the then Prosecutor of the Areios Pagos, Georgia Adeilini, concluded that no state agency had any involvement with Predator or comparable software, naming the intelligence service, the anti-terrorist unit and the Ministry of Citizens' Protection. She archived the state strand and sent only the four private individuals to trial. That is the origin of the misdemeanour case decided in February 2026.
+
+The second came on 27 April 2026, when Prosecutor Tzavellas held that what had emerged at the trial did not amount to new facts under Article 43(6) and refused to revive the file.
+
+The third is Bakelas on 7 August. Each closure has been narrower than the last, because each has been able to lean on the one before it. Bakelas invoked what Greek lawyers call quasi-res judicata, the principle that a matter already decided should not be reopened without genuine new evidence. The effect is cumulative. The longer a file stays archived, the harder the law makes it to unarchive.
+
+## The circle at the centre of the reasoning
+
+[![](picture-5.jpg){fig-alt="The circle at the centre of the decision: the five named are effectively suspects, so Article 244(3) applies, so they are never questioned, and nothing is gathered that could test whether they are suspects."}](picture-5.jpg)
+
+The part of the decision that deserves scrutiny concerns five people whom the applicants wanted questioned.
+
+Bakelas declined to have them examined, and his stated reason is the striking thing. On the applicants' own account, he observed, these individuals are the alleged perpetrators of any espionage that occurred. Under Article 244(3) of the Code of Criminal Procedure, testimony taken from someone who is effectively a suspect cannot later be used against them. Any statement taken now would therefore have to be removed from the file and disregarded at every subsequent stage. So there was no point taking it.
+
+Read slowly, that is a closed loop. The witnesses cannot be questioned because they might be suspects. Whether they are suspects cannot be determined, because the evidence that would determine it is never gathered. The same reasoning was applied to the four convicted men, who were also held to be too implicated to be examined as witnesses.
+
+Bakelas is not inventing the rule. Greek criminal procedure does bar the use of a suspect's own witness testimony against them, and there is a real protection at the heart of that rule. The objection is that his application of it proves far too much. Taken to its logical end, it would place beyond investigation any case in which the people who know what happened are also the people who might have done it, which describes a large share of serious organised crime. Kesses called the reasoning a set of interpretive acrobatics. That is advocacy, but the structural point underneath it is sound and does not depend on assuming bad faith.
+
+This is a more precise and more damaging criticism than the word most commonly reached for in Greek public debate, which is cover-up. Cover-up is an accusation about motive, and motive here is unproven. The circularity is an argument about method, and it can be assessed on the face of the document.
+
+## The profession closes ranks
+
+[![](picture-6.jpg){fig-alt="The profession closes ranks: the statement by the Union of Prosecutors and the reply to it."}](picture-6.jpg)
+
+Within hours, the Union of Prosecutors of Greece issued a statement. It did not defend the reasoning. It objected to the language used by critics, singling out the vocabulary of cover-up and the suggestion that the prosecutor is himself part of the problem, and argued that connecting prosecutorial decisions to current political developments is an affront to the democratic order.
+
+Two things about this are worth registering. The first is that a professional body of prosecutors publicly admonished journalists and lawyers for criticising a prosecutorial decision, which is a datapoint about institutional culture regardless of what one thinks of the decision. The second is that Bakelas chaired that same union for two terms, the most recent ending only months before he took up the post. Kesses replied that the real question was the accountability of those responsible.
+
+## What can and cannot be concluded
+
+[![](picture-7.jpg){fig-alt="Defensible at every step, taken one at a time: five steps from 2019 to 2026."}](picture-7.jpg)
+
+Greece's constitution gives the cabinet the decisive say in appointing the leadership of the highest court and the prosecution service, choosing from senior judges after an internal ballot and a parliamentary hearing. That is the constitutional design, and it is not unique in Europe.
+
+The specifics of this appointment are nonetheless awkward. Bakelas led the internal ballot in late June 2026 ahead of Deputy Prosecutor Vasilis Floridis, who is the brother of the Justice Minister, Giorgos Floridis, on whose recommendation the cabinet then made the appointment. Only six of 37 eligible candidates put themselves forward at all, and two of those said they were not interested. Whatever else that low turnout signals, it is not a sign of a senior judiciary confident in the process.
+
+None of this proves that anyone instructed Bakelas, or Tzavellas, or Adeilini. There is no documented order. Prosecutorial independence is guaranteed in Greek law, and the individuals concerned are career prosecutors of long standing. Presenting inference as proof would repeat exactly the error that makes so much of the Greek commentary on this case easy to dismiss.
+
+The honest conclusion is narrower, and in some respects more uncomfortable. Consider the sequence. The intelligence service moved under the prime minister's office in 2019. A safeguard requiring surveilled citizens to be told why they had been watched was struck down in 2021 and then reworked in a 2022 law that moved the notification power away from ADAE and delayed it by three years. ADAE's board was reconstituted in September 2023, with reporting at the time connecting the timing to a pending decision to fine the intelligence service for obstructing its investigation. In October 2023 the case was moved from the Athens first-instance prosecution to the Supreme Court, officially because of delays. Then came three archivings in twenty-five months.
+
+Every one of those steps is individually defensible in formal terms. Some of the readings attached to them, including the reading of the October 2023 transfer as a manoeuvre, are inference rather than established fact and should be labelled as such. But the cumulative pattern describes something real, which is the effective containment of the politically sensitive core of a scandal while its commercial periphery was prosecuted.
+
+The defensible finding is therefore about structure rather than instruction. Greece's arrangements make it very difficult for a prosecutor to demonstrate independence in a case that touches the executive which appoints him, and in this case that demonstration has not been made. The European Commission's most recent rule of law reporting found that only 40 per cent of Greek citizens and 48 per cent of Greek businesses rate judicial independence as good or very good. Reporters Without Borders has ranked Greece last in the European Union for press freedom for four consecutive years. The European Parliament's own inquiry into spyware concluded in 2023 that use in Greece looked less like an authoritarian programme than "a tool used on an ad hoc basis for political and financial gains", which is in its way a more corrosive finding.
+
+[![](picture-8.jpg){fig-alt="Structure, not instruction: what the evidence does not show and what it does show."}](picture-8.jpg)
+
+## What is still open
+
+The file is not permanently sealed. Three things are worth watching.
+
+The appeal in the misdemeanour case is listed for December 2026. If the appeal court makes findings about the state's role, or again refers the matter for further investigation, that could supply the new facts Article 43(6) requires, and the whole question returns.
+
+Strasbourg remains a route, though a narrower one than is often assumed. Koukakis brought a case to the European Court of Human Rights which was declared inadmissible in July 2024, but on procedural grounds relating to his conduct of the proceedings rather than on the substance of the surveillance. No European court has yet ruled on whether Greece investigated this adequately. A finding that it did not would be the most consequential external check available.
+
+International attention has proved less reliable than it looked. The United States sanctioned Intellexa and Dilian in 2024, but in December 2025 the US Treasury removed three individuals connected to the network from its list. Greek accountability will not be delivered from outside.
+
+The structural test is simpler than any of these. The reform repeatedly urged by European bodies is to insulate senior prosecutorial appointments from cabinet control. Until something like that happens, every future closure in a case touching the government will carry the same appearance of dependence, and every prosecutor who makes such a decision, however honestly, will be denied the ability to prove it was his own.
+
+That is the real cost of 7 August. It is not that Greeks now know their intelligence service spied on them illegally. It is that they have been told, three times, that the question of who ordered it is one the state has no intention of asking.
+
+[![](picture-9.jpg){fig-alt="Closing text: Greeks have been told three times that the question of who ordered the surveillance is one the state has no intention of asking."}](picture-9.jpg)
+
+## A note about the writing of the article
+
+The article was poked out of my own need to understand and to make an overview of the structure, process and status of the Predator case following the Supreme Court decision from the 7th of August.
+
+Starting with collecting a variety of sources from my daily reading routine from Greek and international news, scholarly writings, previous analysis material. Formulating a detailed outline, followed by the use of Anthropic's Claude, v. Opus 5 for structuring the material and outline into a research report. From there, a rigorous check of sources, figures and factual claims, supported by Google Notebook, and a rewriting into an outline of this article, followed by a thorough proofreading and edit of the text.
+
+Illustrations was made subsequently in Power Point, supported by Claude and with a final manual editing.
+
+I find the content useful, and I have confidence in the QA that have been used during the writing process. That makes me want to share the article for others to have access to the same information, now available. At the same time, I am looking into a dilemma about the use of AI in knowledge work that is becoming more pressing all the time now. AI as a disruptive technology or more, a potential risk to humanity, another keg in the churning wheel of tech capitalism. A danger that is evolving too fast to rein in and to make available and useful for everyone, also on a global scale.
+
+I could boycott any use of AI. Stick to the classic virtues and skills of academic and journalistic research. Spend a manifold of time and effort to produce an article or a piece of insight like this. And yet having to recognize that the existence of these tools and technology are still out there and will be evolving and utilized no matter. Or I can adopt a useful part of it, and yet speak out against the dangers for mankind.
+
+The discussion about AI needs to be accentuated. A critical approach must go hand in hand with any use. The widespread shaming of individual users is in my opinion counterproductive and does not address the underlying structural issues. But that does not mean that it is not something that we as researchers and writers should ignore. It is only going to be more important by the day.

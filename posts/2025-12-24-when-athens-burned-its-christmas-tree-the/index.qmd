@@ -1,0 +1,217 @@
+---
+title: "When Athens burned its Christmas tree. The December 2008 uprising"
+description: "A flashback to the Christmas protests in Athens in 2008"
+date: 2025-12-24
+categories: [Political economy, History]
+series: [memory]
+place: [athens]
+image: opening.jpg
+image-alt: "A burning Christmas tree on Syntagma Square with people around it."
+linkedin: "https://www.linkedin.com/pulse/when-athens-burned-its-christmas-tree-december-2008-h%C3%B8jgaard-dualc/"
+---
+
+![Frontpage, Ta Nea, 09. December 2008 (Source: Researchgate)](opening.jpg){fig-alt="A burning Christmas tree on Syntagma Square with people around it."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/when-athens-burned-its-christmas-tree-december-2008-h%C3%B8jgaard-dualc/) on 24 December 2025.
+:::
+
+On the night of December 8, 2008, protesters set fire to the massive Christmas tree on Syntagma Square in front of the Greek Parliament, transforming Athens' central symbol of holiday celebration into a blazing emblem of revolt. This act, during which demonstrators sang the Greek version of "Oh Christmas Tree" while watching the flames, became one of the most iconic images of what Greek newspaper *Kathimerini* called "the worst civil unrest since the restoration of democracy in 1974." The Christmas tree burning crystallized a week of nationwide rioting triggered by the police killing of 15-year-old Alexandros Grigoropoulos on December 6, revealing profound fractures in Greek society: youth alienation, institutional corruption, and economic precarity that would soon explode into the full-blown debt crisis of 2010. Far from a single night of vandalism, the December uprising represented what protesters proclaimed in graffiti across Athens: "We are an image from the future."
+
+![(We are an Image from the Future. Photo by Athens Indymedia)](picture-1.png){width=460 fig-alt="Graffiti in Greek: we are an image from the future."}
+
+## The killing that ignited an uprising
+
+On Saturday, December 6, 2008, shortly after 9:00 PM, two police Special Guards, Epaminondas Korkoneas and Vassilis Saraliotis, confronted a group of teenagers on Tzavella Street in Exarcheia, Athens' renowned anarchist neighborhood. Despite orders from the police operations center to disengage, the officers returned on foot to confront the youth. Korkoneas fired his weapon, and forensic evidence later proved that the bullet was aimed directly at the group, not into the air as it was initially claimed by the police. The shot struck Alexandros Grigoropoulos in the chest, killing him.
+
+The victim was a 15-year-old student from the affluent suburb of Palaio Psychiko who attended the private Moraitis School. He was with his close friend Nikos Romanos, who would later become a prominent figure in Greek anarchist community, when the fatal shot was fired. Amateur video footage captured the incident, contradicting official police narratives within hours.
+
+![(A plaque in memory of Alexandros Grigoropoulos on the place of the killing in Exarcheia. Photo by Louisa Gouliamaki/AFP/Getty Images)](picture-2.jpg){fig-alt="The memorial plaque for Alexandros Grigoropoulos on a wall covered in graffiti."}
+
+The location was critical to the explosion that followed. Exarcheia had been the territorial heart of Greek anarchism since the 1973 Polytechnic Uprising against the military junta, when tanks rolled onto the campus of the adjacent National Technical University, killing dozens of students. The post-dictatorship Academic Asylum Law that barred police from universities created protected spaces for organizing, and the neighborhood evolved into what scholars has described as the core territory of the anti-authoritarianism. Grigoropoulos's killing was read by the residents of Exarcheia as a murderous attack against the entire neighbourhood.
+
+![(Aris Messinis/AFP)](picture-3.jpg){fig-alt="A burning Christmas tree on a dark square with people running."}
+
+## Three days of rage: from shooting to Christmas tree burning
+
+The sequence from the shooting to the tree burning unfolded with remarkable speed:
+
+**Saturday, December 6**: Within an hour of the shooting, protests erupted in Exarcheia and spread to other Greek cities. Clashes between demonstrators and riot police continued through the night.
+
+**Sunday, December 7**: Education Minister Evripidis Stilianidis declared a day of mourning. Interior Minister Prokopis Pavlopoulos offered his resignation, which Prime Minister Karamanlis rejected. International solidarity protests occurred in Cyprus, London, Berlin, New York, and Istanbul. Symbolic protests emerged, students lay naked on police headquarters steps and offered flowers to officers.
+
+**Monday, December 8**: The first school day after the killing proved explosive. Thousands of high school students walked out across Greece and marched on local police stations. By evening, massive demonstrations confronted riot police using tear gas outside Parliament. Over 200 arson attacks occurred across Athens in a single day. Eleven public buildings around Syntagma Square were set ablaze.
+
+This night, the Christmas tree and Santa's grotto on Syntagma Square were engulfed in flames.
+
+[Video from Athens on the third night of unrest](https://www.youtube.com/watch?v=Bj4HuPMez2c)
+
+The tree burning was documented by photojournalists including Thanassis Stavrakis (Associated Press) and Aris Messinis (AFP), whose images of the burning tree with Parliament visible behind became defining photographs of the uprising. Reuters footage captured riot police arriving, protesters throwing stones, firefighters on cranes battling blazes, and damaged storefronts including the Hard Rock Cafe.
+
+![(Thanassis Stavrakis/Associated Press)](picture-4.jpg){.tall width=600 fig-alt="The burnt-out Christmas tree with small fires on the ground."}
+
+## The burning tree and its contested successors
+
+The sequence of events around the tree reveals the symbolic battle for public space. On December 8, demonstrators set fire to what was described as the city's "massive" decorative Christmas tree, the symbol of holiday celebration for all of Athens. Some protesters posed for photographs in front of the flames; others sang "Oh Christmas Tree" in ironic celebration. Santa's grotto burned alongside it. The fire brigade was overwhelmed. An Athens officer told Reuters: "We are not counting any more... The incidents cannot be counted."
+
+Authorities replaced the tree, but attacks continued. On December 18, more than 12,000 protesters crowded streets near Parliament; petrol bombs were thrown at the new tree before police intervened and firefighters extinguished the flames. On December 20, approximately 150 youth attacked the tree at 4:00 PM, hanging trash bags from its branches before clashing with riot police. At least three news photographers were injured by police batons. This tree survived. By New Year's Eve, a new Christmas tree stood on Syntagma Square, protected by riot police, as the mayor announced celebrations.
+
+The graffiti that appeared across Athens captured the protesters' intent: "Christmas Postponed, We Have Insurrection." Academic analysis emphasized that protesters did not merely torch a plastic tree, but the symbol of Christmas for the entire city of Athens, an attack on consumerism, normality, and the state's control over public meaning.
+
+![("Christmas postponed, we have an insurrection)](picture-5.jpg){fig-alt="Graffiti in Greek: Christmas is postponed, we have an uprising."}
+
+## Who participated and why they revolted
+
+The December uprising defied easy categorization. Participants included anarchist collectives from Exarcheia, high school and university students from more than 120 high schools and 15 universities that were occupied nationally, young precarious workers, second-generation immigrants, particularly Albanians, unemployed youth, and even football hooligans. An estimated 10,000 people participated in street fighting in Athens alone.
+
+What distinguished December 2008 was what one scholar called its "radical heterogeneity", that the dividing lines among youth disappeared momentarily, uniting people across social classes and political backgrounds. A *Kathimerini* survey found that 60% of respondents considered the events part of a wider social uprising rather than mere hooliganism. Archbishop Ieronymos II acknowledged that "the youths are not enraged for no reason."
+
+The motivations were several. The immediate trigger, the police impunity and violence, was the spark for deeper structural grievances. The "Generation 700 Euros" faced precarious employment at approximately €700/month while only 30% of those under 24 had full-time jobs. Tax evasion by the elites in Greece was rampant, political scandals plagued the government, and young Greeks confronted the first decline in living standards since the post-dictatorship era. As the Greek daily *Ta Nea* wrote in an editorial: "The death of the student was only the catalyst... Many young people live with the unbearable knowledge that there is no future, that the future is a bricked-up window."
+
+## Government response and immediate political fallout
+
+Prime Minister Kostas Karamanlis's government was already deeply unpopular before December 6. His center-right Nea Demokratia party held only a one-seat parliamentary majority, and corruption scandals had already forced three ministers to resign. His October 2008 claim that Greece was shielded from the global financial crisis was widely ridiculed.
+
+Karamanlis responded to the uprising with personal condolences to the family and pledges that the state would see to it that such a tragedy would not happen again. He ordered compensation for businesses damaged by riots and announced seven governmental measures supporting affected enterprises. In a notable acknowledgment on December 16, he admitted the existence of "long-unresolved problems, such as the lack of meritocracy, corruption in everyday life and a sense of social injustice disappoint young people."
+
+The security response was severe. By December 13, 258 people had been detained, 176 arrested, 24 imprisoned, and 32 convicted. Police exhausted their tear gas supplies, over 4,600 canisters were used (!), and issued an emergency appeal for more. The government deployed special anti-terrorist forces and reportedly made limited preparations for potential army intervention.
+
+The police officer and killer Epaminondas Korkoneas was charged with intentional homicide. The trial was moved to Amfissa to prevent riots, and in October 2010, he was sentenced to life imprisonment plus 15 months, while his partner Vassilis Saraliotis received 10 years. Controversially, Korkoneas's sentence was reduced on appeal in 2019 and he was released, reigniting public anger. Also Vassilis Saraliotis had an earlier release, citing reasons of him having to supporting his family.
+
+![(John Kolesidis/Reuters)](picture-6.jpg){fig-alt="A burning Christmas tree at night in front of street lamps."}
+
+## Electoral collapse and the road to economic crisis
+
+The December uprising proved politically fatal for Nea Demokratia. When Karamanlis called for early elections for October 4, 2009, two years before his term would expire, some ministers called the decision a political suicide, and they were correct. Nea Demokratia received 33.48% of the vote, its worst result since the party's founding in 1974, losing 61 seats. PASOK under George Papandreou won a commanding majority with 160 seats.
+
+Political analyst Dyonisis Nassopoulos summarized the damage: "After the various politico-financial scandals, the riots in December and the collapse of public finance, the government's results are damning." Academic analysis concluded that the victory of PASOK was not so much the outcome of its own electoral popularity as a result of the sudden fall of Nea Demokratia.
+
+The timing proved devastating for Greece as a whole. Within weeks of taking office, George Papandreou and the PASOK government revealed that Greece's budget deficit was actually 15.1% of GDP, not the 6-8% that Nea Demokratia had claimed. Greek bond spreads had already widened to 230 basis points over German bonds during December 2008, the highest since entering the Eurozone. The economic crisis that December protesters anticipated had been brewing beneath the surface, and by May 2010, Greece would require its first international bailout. As one scholar noted, December 2008 marked the beginning of the end of the years of affluence in Greece - or for some Greeks, at least.
+
+[![](picture-7.jpg){fig-alt="Timeline: the uprising in 2008, political collapse in 2009, economic collapse in 2010 and the people's square in 2011."}](picture-7.jpg)
+
+## The symbolic weight of Syntagma and the Christmas tree
+
+The choice of target for the fire was loaded with meaning. Syntagma Square, or Constitution Square, was named after the 1843 uprising that forced King Otto to grant Greece's first constitution. The Parliament building overlooking it was formerly the Royal Palace. The square was the site of the December 1944 Dekemvriana massacre when police shot communist demonstrators, triggering the Greek Civil War. Massive election rallies since the 1970s made the square synonymous with democratic participation.
+
+Burning the Christmas tree directly in front of Parliament represented what has been described academically as "a parallel struggle not only for territorial dominance but also for the control over meanings produced by the city space." The tree itself carried in itself another layered symbolism. Christmas trees were actually a relatively recent Greek tradition, introduced in 1833 by Bavarian Prince Otto. Traditionally, Greeks decorated small boats reflecting their maritime heritage. The tree thus represented both the commercialized Western Christmas and the state's claim over public celebration.
+
+In Orthodox Christian theology, the evergreen tree symbolizes the Tree of Life and Christ as the source of immortality. Burning it during the Christmas season inverted the festive meaning, and the joyful atmosphere was set on fire together with the Christmas tree. The act rejected not merely a holiday decoration but the entire consumerist social contract that the tree and the square represented.
+
+## "Generation 700 Euros" and the youth precariat
+
+The December uprising emerged from specific generational conditions. By 2008, Greek youth faced a structural alienation unprecedented in the post-dictatorship era. When their parents entered the job market after 1981, the unemployment for ages 25-34 was just 4.2%. By the time the December protesters graduated, youth unemployment was 22%, and it would peak at 57.5% during the subsequent debt crisis.
+
+A 2007 protest group coined the term "Generation 700 Euros" to describe young workers earning approximately €700/month in precarious jobs without any benefits, pensions, or job security. Fifty percent of young people worked in the shadow economy. This generation was the first since the reinstatement of democracy to face worse economic prospects than their predecessors. The gap between parental expectations, expressed in the saying "get a little degree, get a little job, get a little family", and the lived reality for most Greeks created a profound disillusionment.
+
+The generational aspect of December 2008 was notable partly for what was absent. There was no really typical generation-gap conflict. Many parents actively supported their children's participation, bringing food to police station protests and checking on detained youth. This parental solidarity reflected how distrust of institutions had spread across generational lines.
+
+[![](picture-8.jpg){fig-alt="The generation of 700 euros: precarious jobs, high youth unemployment and lost faith in institutions, with a drawing of a young man facing a bricked-up window."}](picture-8.jpg)
+
+## Influence on later Greek social movements
+
+December 2008 created an infrastructure, repertoires, and a consciousness that shaped the following decade of Greek activism. The anniversary of December 6 became an annual focal point for protest, drawing thousands to Exarcheia each year. According to police data, over 26,000 demonstrations occurred across Greece between 2008 and 2019, many of these of course following the Memoranda years.
+
+The most direct successor was the 2011 Syntagma Square occupation. On May 25, 2011, inspired by Spain's Indignados movement and provoked by a Spanish slogan "Be quiet, the Greeks are sleeping", Greeks responded with "¡Estamos despiertos!" (We're awake!) and occupied Syntagma Square in successive protest and anti-austerity activities. Approximately 2.5 million Greeks (a quarter of the population) participated in demonstrations, and surveys showed an 87% support for the movement. At peak, 200,000 gathered on June 5, 2011 in one of the largest demonstrations since 1974.
+
+The 2011 occupation bore clear imprints of the events back in December 2008. The lower part of Syntagma Square was organized by activists from SYRIZA, anarchist collectives, and anti-authoritarian groups using direct democratic procedures, while the upper Square attracted broader, often previously apolitical citizens. Egyptian activists appeared carrying signs reading "From Tahrir Square to Syntagma Square," positioning the Greek movement within a transnational chain from **Tunisia → Egypt → Spain → Greece → Occupy Wall Street → Gezi Park.**
+
+Many individuals who was awakened or radicalized in 2008 became core organizers during the anti-austerity campaigns of 2010-2015. New solidarity structures developed after December 2008, social centers, squats, food distribution networks, healthcare cooperatives, proved crucial as the Greek goverment forced by the Troika of creditors implemented punishing austerity measures. SYRIZA's eventual electoral victory in 2015, with Alexis Tsipras, who had supported the 2008 protests, as Prime Minister, built upon activist networks and political consciousness that was forged back in that December.
+
+![(Lesbos, 2017. Photo by Lefteris Margaritis)](picture-9.jpg){fig-alt="Mural of three smiling children under the words: we are an image from the future."}
+
+## International solidarity and comparative context
+
+The December uprising sparked an unprecedented global solidarity. On December 8 alone, 240 protesters occupied the Greek consulate in Berlin. Actions followed in Hamburg (950 protesters), Dublin, Madrid, Barcelona, Paris, Copenhagen (62 arrests), and cities across Italy, Cyprus, Luxembourg, Portugal, and Romania. In Argentina, 50 students gathered at the Greek embassy in Buenos Aires and in Canada, bank windows were smashed in Vancouver. December 20, 2008 was designated a coordinated "Global Day of Resistance."
+
+Compared to other European youth uprisings, December 2008 had some distinctive features. The French banlieue riots of 2005 were spatially confined to suburban housing estates and primarily involved immigrant/minority youth; the Greek uprising spread nationwide and crossed class and ethnic lines. The French riots were characterized as lacking clear political articulation, while the Greek protesters maintained an explicit anti-capitalist messaging.
+
+The UK riots of 2011, that was also triggered by a police killing (Mark Duggan), featured looting and what analysts called "unfocused hostility," while the Greek protesters specifically targeted symbolic and institutional targets: banks, police stations, government buildings, and the Christmas tree. UK student protests of 2010 shared similar grievances about educational policies and diminished opportunities, and UK protesters at the Millbank Tower directly referenced Greece with chants of "Greece! France! Now here too!"
+
+What distinguished the Greek uprising was its deep historical roots in the 1973 Polytechnic tradition, the physical infrastructure of protected spaces created by university asylum laws, and decades of anarchist networks that was concentrated in Exarcheia. Greece possessed what one scholar called "the European metropolis with the most barricades in the first decade of the new millennium."
+
+[![](picture-10.jpg){fig-alt="A Greek uprising in a global context: a comparison of Greece in 2008, the French banlieue riots in 2005 and the UK riots in 2011."}](picture-10.jpg)
+
+## The media war and competing narratives
+
+The December events triggered intense battles over meaning. Initial mainstream media coverage favored police narratives, reporting on "riots in Exarcheia" while minimizing or trivializing Grigoropoulos's death. However, the viral spread of eyewitness video on social media, a precursor of the full social media explosion of 2011, quickly contradicted official accounts. A photographer for the newspaper *Eleftheros Typos* was reportedly fired for capturing images of a policeman targeting protesters with his weapon.
+
+The Greek National Council for Radio and Television cautioned broadcast stations about their coverage. Alternative media, particularly the Athens platform *Indymedia*, established in 2001, provided counter-narratives emphasizing police brutality and systemic grievances. Anarchist communiqués framed events as a "violent proletarian rebellion" against "the brutality and arrogance of power."
+
+Surveys later found 53% of Greeks viewed media coverage of the protests negatively versus 39% positively. The famous slogan spray-painted on an Athens wall, "We are an image from the future", became so iconic precisely because it offered the interpretive frame of the uprising being prophetic, anticipating crises yet to come.
+
+![("We are an Image from the Future")](picture-11.jpg){fig-alt="Stencilled words in Greek on a peeling wall: we are an image from the future."}
+
+## Exarcheia's transformation and lasting legacy
+
+December 2008 transformed Exarcheia from a territorial anarchist enclave into a laboratory for alternative social organization. New social centers opened across Athens and Greece, neighborhood assemblies proliferated and squatted buildings became community resources. The infrastructure from that time later came to house refugees during the migration crisis of 2015-2016, where for example the City Plaza hotel occupation provided housing for thousands.
+
+The corner where Alexandros Grigoropoulos was killed became a permanent memorial site, a deep collective wound, marking a turning point in the country's modern history. December 6 became what one academic called "a sort of traditional day of rioting" alongside the November 17 Polytechnic anniversary, both parts of Greece's annual political calendar.
+
+Yet the legacy remains contested. Some claim that December 2008 was a harbinger of the crisis of the anarchist movement itself, suggesting that after 2008 the movement shifted toward identity politics and emphasis on form and lifestyle rather than on the universal insurrection. Government crackdowns on squats in 2019, intensified after the election of the Nea Demokratia governmen of Kyriakos Mitsotakis, was timed provocatively in connection to the December 6 anniversary, and signaled more ongoing struggles over Exarcheia's character, for example by the construction of a new Metro station at the traditional Exarcheia Square.
+
+## Conclusion: An image realized
+
+The burning of the tree on Syntagma Square was never merely about a Christmas decoration. It represented an inversion of normalcy, a rejection of consumerist celebration during a political rupture, and a territorial claim over Greece's most symbolically charged public space. The protesters who sang carols while watching the flames clearly understood the power of symbolic destruction.
+
+What makes December 2008 historically significant is how accurately its participants perceived their moment. The "image from the future" proved prophetic in that the disastrous economic crisis exploded within two years, where the Syntagma occupation of 2011 directly became an echo of the square's prior symbolic significance, and where the rise of SYRIZA were built on networks forged in December's flames. The Christmas tree burning became an emblem, not of destructive nihilism but of a generation recognizing that the social contract that their parent's generation had promised had already been broken, and with the fire they simply made that rupture visible.
+
+The Greek daily *Ta Nea* captured this on December 8, 2008: "Not violence, but desperation appears to be the origin of our story." Fifteen years later, that desperation had reshaped Greek politics entirely in that the two-party PASOK-Nea Demokratia system that dominated the democracy since 1974 collapsed by 2012, and has been replaced by polarized and often populist alternatives. The Christmas tree burned, the country transformed.
+
+HAPPY CHRISTMAS!
+
+![](picture-12.jpg){fig-alt="Quotation from Ta Nea, 8 December 2008: Not violence, but desperation appears to be the origin of our story."}
+
+## Appendix: Bibliography
+
+## Primary News Sources
+
+AthensLive News (n.d.) 'December 2008: The month when Greece's divided past returned in full force', *Medium*. Available at: <https://medium.com/athenslivegr/december-2008-the-month-when-greeces-divided-past-returned-in-full-force-837df0963fcb> (Accessed: December 2024).
+
+CBC News (2008) 'Greek rioters smash windows, torch buildings, burn huge Christmas tree', *CBC News*, 8 December. Available at: <https://www.cbc.ca/news/world/greek-rioters-smash-windows-torch-buildings-burn-huge-christmas-tree-1.716834> (Accessed: December 2024).
+
+Greek Reporter (2014) 'Alexandros Grigoropoulos: The Killing that Shook Greece', [*GreekReporter.com*](http://greekreporter.com/), 6 December. Available at: <https://greekreporter.com/2014/12/06/alexandros-grigoropoulos-the-killing-that-shook-greece/> (Accessed: December 2024).
+
+Greek Reporter (2025) 'Why the Death of 15-Year-Old Alexandros Grigoropoulos Still Echoes in Greek Society', [*GreekReporter.com*](http://greekreporter.com/), 6 December. Available at: <https://greekreporter.com/2025/12/06/killing-alexandros-grigoropoulos-haunts-greece/> (Accessed: December 2024).
+
+The Press Democrat (2008) 'Rioters target Christmas tree in central Athens', 8 December. Available at: <https://www.pressdemocrat.com/article/news/rioters-target-christmas-tree-in-central-athens/> (Accessed: December 2024).
+
+The Press Project (n.d.) 'The Murder of Alexandros Grigoropoulos'. Available at: <https://thepressproject.gr/the-murder-of-alexandros-grigoropoulos/> (Accessed: December 2024).
+
+Reuters (2008) 'GREECE: Christmas tree and Santa's grotto set alight in Greek riots', *Reuters Archive*. Available at: <https://reuters.screenocean.com/record/712266/media_id/705417> (Accessed: December 2024).
+
+## Academic and Analytical Sources
+
+Redalyc (n.d.) '"We are an image from the future': Reading back the Athens 2008 riots"'. Available at: <https://www.redalyc.org/journal/3033/303350428005/html/> (Accessed: December 2024).
+
+ResearchGate (n.d.) 'THE GREEK UPRISING OF DECEMBER 2008'. Available at: <https://www.researchgate.net/publication/336034805_THE_GREEK_UPRISING_OF_DECEMBER_2008> (Accessed: December 2024).
+
+Wilson Center (n.d.) 'The Greek Riots: A Political and Historical Analysis'. Available at: <https://www.wilsoncenter.org/event/the-greek-riots-political-and-historical-analysis> (Accessed: December 2024).
+
+## Alternative and Movement Sources
+
+[libcom.org](http://libcom.org/) (n.d.) 'Greece unrest: Like a winter with a thousand Decembers - TPTG/Blaumachen'. Available at: <https://libcom.org/article/greece-unrest-winter-thousand-decembers-tptgblaumachen> (Accessed: December 2024).
+
+Socialist Worker (2011) 'The struggle in the squares', [*SocialistWorker.org*](http://socialistworker.org/), 22 June. Available at: <https://socialistworker.org/2011/06/22/struggle-of-the-squares> (Accessed: December 2024).
+
+The Anarchist Library (n.d.) 'Greek December 2008 Revolt Revisited', Void Network. Available at: <https://theanarchistlibrary.org/library/void-network-greek-december-2008-revolt-revisited> (Accessed: December 2024).
+
+Truthout (n.d.) 'Greece's Crisis Long in the Making'. Available at: <https://truthout.org/articles/greeces-crisis-long-in-the-making/> (Accessed: December 2024).
+
+World Socialist Web Site (2008) 'Protests and riots in Greece precipitate political crisis', 10 December. Available at: <https://www.wsws.org/en/articles/2008/12/gree-d10.html> (Accessed: December 2024).
+
+## Reference Works
+
+Wikipedia (2024) '2008 Greek riots'. Available at: <https://en.wikipedia.org/wiki/2008_Greek_riots> (Accessed: December 2024).
+
+Wikipedia (2024) 'Exarcheia'. Available at: <https://en.wikipedia.org/wiki/Exarchia> (Accessed: December 2024).
+
+Wikipedia (2024) 'Murder of Alexandros Grigoropoulos'. Available at: <https://en.wikipedia.org/wiki/Murder_of_Alexandros_Grigoropoulos> (Accessed: December 2024).
+
+## Photographic Sources
+
+Alamy (2008) 'Athens Christmas tree, seen on fire in central Syntagma Square, Monday, Dec. 8, 2008', photograph by Thanassis Stavrakis/AP. Available at: <https://www.alamy.com/athens-christmas-tree-seen-on-fire-in-central-syntagma-square-monday-dec-8-2008-gangs-of-youths-are-smashing-their-way-through-central-athens-and-thessaloniki-torching-stores-and-buildings-after-the-fatal-police-shooting-of-a-teenager-in-the-worst-rioting-greece-has-seen-in-decades-rioters-have-torched-the-capitals-massive-christmas-tree-in-central-syntagma-square-some-protesters-posed-for-photos-in-front-of-the-blaze-others-sang-the-greek-version-of-oh-christmas-tree-ap-photothanassis-stavrakis-image539322887.html> (Accessed: December 2024).
+
+## Declaration on the use of AI
+
+As a part of the process of brainstorming and research for the article, Anthopic Claude Sonnet 4.5 has been used. Google NotebookLM for quality assessments and for illustrations. Text by me.

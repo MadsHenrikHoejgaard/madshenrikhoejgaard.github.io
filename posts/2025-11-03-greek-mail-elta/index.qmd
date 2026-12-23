@@ -1,0 +1,151 @@
+---
+title: "ΕΛΤΑ - Greek Mail - What is Ahead?"
+description: "Background, Present Status and Performance of Hellenic Post (ELTA)"
+date: 2025-11-03
+categories: [Society, Political economy]
+image: opening.jpg
+image-alt: "Two workers on a ladder taking down an ELTA post office sign."
+linkedin: "https://www.linkedin.com/pulse/%CE%B5%CE%BB%CF%84%CE%B1-greek-mail-what-ahead-mads-henrik-h%C3%B8jgaard-fxcaf/"
+---
+
+![](opening.jpg){fig-alt="Two workers on a ladder taking down an ELTA post office sign."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/%CE%B5%CE%BB%CF%84%CE%B1-greek-mail-what-ahead-mads-henrik-h%C3%B8jgaard-fxcaf/) on 3 November 2025.
+:::
+
+## Background, Present Status and Performance of Hellenic Post (ELTA)
+
+The Hellenic Post (ELTA) Group currently operates under a significant structural dichotomy. Its statutory function mandates its role as the nation's Universal Service Provider (USP), which is a legal requirement for postal services to provide affordable and consistent mail delivery to all citizens (USO), until December 31, 2028, requiring it to maintain an extensive, high-cost network across Greece’s challenging geography. Simultaneously, since December 2020, ELTA has by a political decision been 100% owned by the Hellenic Corporation of Assets and Participations S.A. (HCAP) (<https://growthfund.gr/en/>), which demands aggressive restructuring to achieve economic viability. HCAP’s mandate focuses on promoting reforms for State-Owned Enterprises (SOEs) with a private-sector orientation.
+
+During the Greek financial crisis from around 2010, the country was under intense pressure to implement fiscal austerity and structural reforms. While this led to some cost-cutting in the postal service (including wage reductions at ELTA), the focus on stability and maintaining the public service in a challenging economic environment may have slowed the push for full, disruptive liberalization.
+
+High USO Cost Vulnerability in the unique Geography of Greece, with its concentrated population centers and numerous islands, means that the cost for the obligation to deliver mail to all citizens at uniform prices is naturally high and complex. Analysts have noted that the national post operators of countries with high USO costs (including Greece) are particularly vulnerable to cream skimming by new private competitors who only target the profitable, dense urban routes. This makes governments more hesitant to quickly open the market.
+
+![](picture-1.jpg){fig-alt="A red ELTA Courier van on a road."}
+
+**Financial and Operational Snapshot (2022-2023):**
+
+- **Group Revenue Decline:** The Group’s overall consolidated turnover from continuing activities slightly fell by 3% in 2023, decreasing from €249.765 million in 2022 to €243.285 million in 2023. This erosion is largely structural, stemming from the parent company, ELTA S.A., whose turnover dropped by 5%. ELTA S.A. continued to operate at a loss, reporting a **€27.9 million loss in 2022** and a **€15 million loss** in the previous fiscal year.
+- **The Profitability Engine:** In contrast, the subsidiary **ELTA Courier S.A.** achieved a critical financial turnaround. Its turnover increased by 7% (from €58.879 million in 2022 to €62.977 million in 2023). The subsidiary shifted from a substantial **net loss of €-3.083 million in 2022 to a net profit of €1.923 million in 2023**.
+- **Competitive Segmentation:** The Greek postal market is expanding dynamically, reaching total revenues of €729 million in 2023. However, ELTA captures only 15% of this total market revenue, despite holding 46% of the total volume of postal items (primarily low-value letters). Commercial competitors (couriers) overwhelmingly dominate the lucrative high-value parcel segment, commanding 83% of total industry revenue.
+- **Restructuring:** HCAP’s management initiated deep structural reforms, leading to the **closure of 143 stores nationwide in 2023**. The latest, contentious overhaul, becoming effective from November 2025 sees the sudden **suspension of operations at an additional 204 branches**.
+
+![](picture-2.jpg){fig-alt="Yellow sorting robots on the floor of a parcel centre."}
+
+## A Sudden Silence in Towns and Villages
+
+In a move that has sparked widespread public outrage across Greece, the Hellenic Post (ELTA) recently communicated the closing of 204 of its branches overnight, representing an 18.5% reduction in its national network. This sudden closure affects nearly one-fifth of ELTA's total physical service locations.
+
+The impact has fallen heaviest on rural areas, older residents, low-income households, and people lacking digital literacy. In remote mainland regions and on islands, residents may now be forced to travel up to 50 kilometers to reach the nearest operating post office. Even parts of metropolitan Athens have been affected, with districts such as Alimos, Dafni, Metamorfosi, Kaisariani, Nikaia, and Marathon losing their local branches. Local communities have described the move as abandonment.
+
+The overhaul has ignited a fierce debate, challenging the official narrative of necessary modernization against the stark reality of its severe social consequences. Mayors warn that stripping essential public services from the countryside will accelerate migration to major cities.
+
+![](picture-3.jpg){.tall fig-alt="A white arcaded post office building."}
+
+------------------------------------------------------------------------
+
+## The Official Rationale: Modernization Through "Difficult Decisions"
+
+The government and ELTA management frame the closures as a painful but unavoidable step necessary to ensure the organization's survival and long-term viability. The restructuring is part of a 2.5-year strategic plan aimed at modernization after what the CEO described as "30 years of inertia". Finance Minister Kyriakos Pierrakakis has publicly acknowledged the public discontent but insisted that "difficult decisions must be made".
+
+## 1. Financial Imperative
+
+ELTA leadership stresses that the company is deeply loss-making. The 204 closed branches have been identified as a significant drain on resources.
+
+- These branches accounted for **50% of total operational costs**.
+- Critically, they generated **only 10% of ELTA's total turnover (tzíros)**, which was €250 million.
+- Management calculated that the average daily transaction value for each closing branch was a mere **€5**.
+
+This stark financial disparity has been used to demonstrate the unsustainability of the physical network in its present configuration. The goal of the restructuring is to achieve sustainability and profitability by 2026.
+
+![](picture-4.jpg){fig-alt="A propeller aircraft with yellow mail carts on the runway."}
+
+## 2. A New Service Model
+
+In place of physical branches, ELTA is promoting a new operational model intended to maintain service continuity, even in remote areas. This strategy involves:
+
+- **Expanded Distribution:** Reliance on an increased number of postal carriers, mobile units, and partnerships with **500 local shops**.
+- **The Remaining Network:** The remaining network consists of over **800 directly operated service points**.
+- **Home Service:** Citizens can schedule home service appointments via a dedicated hotline (212.0000.700).
+- **Digital Carriers:** The post carriers themselves have been equipped with **digital tools and terminals** (referred to as "digital postmen"). This allows them to bring the "service counter to the customer's door" for tasks like pension payments and handling objects.
+
+Officials emphasise that the work of the postal service, including pension delivery, will continue uninterrupted, as the service is not strictly linked to the function of the physical stores.
+
+![](picture-5.jpg){.tall fig-alt="An orange parcel locker marked Skroutz Point."}
+
+## 3. Declining Demand & Strategic Shift
+
+The overhaul is presented as a necessary adaptation to market realities. ELTA's CEO noted the dramatic **90% decline in letter mail** over the past decade. This steep fall in traditional postal work confirms that a large, high-cost physical branch network is no longer viable in the age of digital communication. Since 2008, ELTA has operated in a regime of free competition, relying on its own generated revenue rather than state budgets.
+
+![](picture-6.jpg){fig-alt="A woman in a yellow jacket at two yellow letter boxes."}
+
+------------------------------------------------------------------------
+
+## The Human Cost: A Story of Digital Divides and Abandonment
+
+For critics and affected citizens, the official rationale of efficiency rings hollow, pointing instead to immediate and severe consequences for the most vulnerable Greeks.
+
+## 1. Echoes of the Banking Crisis
+
+The ELTA closures are eerily reminiscent of the mass shuttering of Greek bank branches over the past decade. Between 2015 and 2024, the number of bank branches in Greece shrank by nearly 44%, falling from over 2,400 to roughly 1,350 and resulting in the loss of some 17,000 jobs. This rapid shift toward digital banking created service deserts in rural areas and came at a high social cost for citizens unable to adapt. Analysts and local leaders fear that history is repeating itself with the postal network closures.
+
+## 2. Stranded Citizens
+
+The real-world impact is being felt most acutely by the elderly and those in rural areas. For many older residents, the closures threaten their access to essential services such as pension and benefit payments. Residents in certain regions now face traveling up to 50 kilometers to reach the nearest post office. Affected locals have voiced their distress, stating: “We don’t have internet or cars to go elsewhere,” underscoring the everyday challenges posed by this sudden transition. The loss of the physical branches is expected to lead to long lines at the few remaining locations and rising dependence on private courier services, which are typically more expensive.
+
+## 3. The Digital Divide
+
+The push towards a digital-first model deepens existing social inequalities. According to Greece’s 2024 survey on digital readiness, a large share of older citizens lack the skills needed to handle basic online services. The data reveal a stark challenge: more than eight in ten elderly citizens who do attempt online transactions require outside help. For this significant portion of the population, the closure of physical service points is not merely an inconvenience but risks becoming a complete barrier to access.
+
+![](picture-7.jpg){fig-alt="A Greek post office with a blue sign behind a hedge."}
+
+------------------------------------------------------------------------
+
+## Following the Money: Allegations of Cronyism and Subsidized Privatization
+
+Critical reporting has focused on the financial arrangements behind ELTA's restructuring, raising serious questions about the model of "subsidized privatization". One example is this article from EFSYN:
+
+<https://www.efsyn.gr/oikonomia/elliniki-oikonomia/452787_elta-idiotikopoiisi-apo-tis-tsepes-ton-politon>
+
+The narrative begins in 2020, when the government injected €280 million of public money (taxpayer funds) into ELTA for its "sanitation" and modernization. A significant portion of this capital was used to fund the voluntary retirement of 1,500 employees.
+
+Critics argue this public injection paved the way for the benefit of private interests. At the center of the controversy is a €120 million deal, awarded largely through direct assignments and non-competitive contracts to ONEX, a shipbuilding company, to take over ELTA's mail transport operations. The resulting system is one where a private entity profits from public capital, while the state-owned enterprise, ELTA, continues to register heavy losses.
+
+The controversy is amplified by alleged political connections. ELTA's current CEO, Grigoris Sklikas, is a chosen appointee and protégé of government minister Kostis Hatzidakis. Furthermore, ONEX CEO Panos Xenokostas is reported to have political connections, having previously been a suitor for Neorion Shipyards backed by the opposition SYRIZA party and maintaining connections with the ruling New Democracy party.
+
+![](picture-8.jpg){fig-alt="A stone post office with a blue sign, beside a cafe."}
+
+------------------------------------------------------------------------
+
+## What Lies Ahead for the Hellenic Post?
+
+Two starkly different visions for the future of ELTA have emerged from this conflict.
+
+## 1. The Official Outlook
+
+Management's stated goal is to achieve sustainability and long-term viability by transforming ELTA into a modern, competitive enterprise capable of operating without state subsidy. The CEO has projected that, as a result of these difficult decisions and successful restructuring, the company will **return to profitability by 2026**. The official view is that ELTA will be able to provide high-quality services to all customers across the country.
+
+## 2. The Critical View
+
+From the perspective of critics, the future looks far different. They see ELTA continuing on a path of de facto privatization that prioritizes the profits of select private interests over the organization's universal service obligation to the public. In this view, **the most vulnerable citizens and the taxpayer will ultimately bear the cost of the company's losses** and its shrinking public footprint.
+
+------------------------------------------------------------------------
+
+## Conclusion: The Price of Progress
+
+The overhaul of the Hellenic Post encapsulates a fundamental tension facing modern states: the drive for financial efficiency versus the social contract with its citizens. While the need for modernization is rarely disputed, the method and its consequences are at the center of the current storm.
+
+The closures raise profound questions about what the steady erosion of public service infrastructure means for the social fabric of a country, particularly when such a rapid overhaul proceeds without clear parallels or comparable successful models from countries with similar challenges elsewhere in the European Union.
+
+The European Union mandated a gradual liberalization of the postal market, which means opening it to competition, culminating in full market opening for most member states by 2013. However, EU directives do not mandate privatization (selling the state-owned operator to private investors).
+
+The situation demands a detailed socioeconomic impact assessment, particularly considering past EU scrutiny of ELTA's financing mechanisms (which found the compensation fund structure for 2015-2020 to be potential anti-competitive State Aid).
+
+The critical challenge for ELTA going forward is navigating the USO-Commercial Paradox: While the commercial subsidiary, ELTA Courier, is proving profitable and essential, the statutory obligation requires maintaining a high-cost network, creating inherent conflict during necessary network rationalization efforts. The question for Greece is whether this "progress" is a necessary modernization or simply a transfer of public assets and obligations, leaving the most vulnerable citizens to pay the price for a shrinking state.
+
+The attempt to streamline the post office system mirrors trying to upgrade a massive, aging central hub network (ELTA S.A.) to function like a nimble express courier (ELTA Courier), all while still being legally required to deliver letters to every remote corner, regardless of cost. This shift, while financially urgent, risks leaving those who rely solely on the physical presence, the non-digital, non-mobile population, functionally stranded, much like ships that find the local port closed and the nearest alternative dock 50 kilometers away.
+
+![](picture-9.jpg){fig-alt="Two motorbikes with red ELTA Courier boxes."}
+
+\

@@ -1,0 +1,74 @@
+---
+title: "Real Lives, not Forecasts. Pessimism Is Not the Word"
+description: "On Monday, Greece's central bank governor said pessimism about the economy is not justified. On Tuesday, Eurostat counted how many people in Greece struggle to make ends meet. Two in three."
+date: 2026-12-09
+categories: [Double Economy, Society]
+series: [double-economy]
+image: opening.jpg
+image-alt: "Kyriakos Mitsotakis and Yannis Stournaras in conversation in an office."
+linkedin: "https://www.linkedin.com/pulse/real-lives-forecasts-pessimism-word-mads-henrik-h%C3%B8jgaard-nebhf/"
+---
+
+![Greek Prime Minister Kyriakos Mitsotakis meets with central bank Governor Yannis Stournaras at the Maximos Mansion in Athens, Greece, April 15, 2026.](opening.jpg){fig-alt="Kyriakos Mitsotakis and Yannis Stournaras in conversation in an office."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/real-lives-forecasts-pessimism-word-mads-henrik-h%C3%B8jgaard-nebhf/) on 9 December 2026.
+:::
+
+*On Monday, Greece's central bank governor said pessimism about the economy is not justified. On Tuesday, Eurostat counted how many people in Greece struggle to make ends meet. Two in three.*
+
+Every year, the EU's survey of living conditions asks households one plain question. How easily do you make ends meet? In Greece, 67.2% of people live in households that answer with difficulty or with great difficulty. Across the EU the figure is 17.6%. Bulgaria, the next worst, stands at 36.1%.
+
+[![Source\> Eurostat](picture-1.jpg){fig-alt="Eurostat bar chart of people considered to be subjectively poor in 2025. Greece is highest at 67.2 per cent, the EU average is 17.6 and the lowest is 7.1."}](picture-1.jpg)
+
+More than a third of Greeks live in households that chose the hardest answer, with great difficulty. That one group, 35.0% of the population, is twice the size of the EU's entire total.
+
+Eurostat published these figures on Tuesday 8 December 2026. The day before, at a conference in Athens hosted by To Vima, Bank of Greece Governor Yannis Stournaras told his audience that pessimism about the Greek economy is not justified.
+
+## Not the poor. The majority.
+
+*We tend to assume that hardship belongs to the poor. In Greece it does not. Among Greeks living above the official poverty line, 60.0% report difficulty making ends meet.* Among Europeans living below it, the share is 38.5%. A Greek who is not poor is more likely to struggle than a European who is.
+
+Seven in ten Greeks who report difficulty are not poor by the official count. The strain reaches every kind of household. Four in five people over 65 who live alone report it, as do 83.4% of single parents. So do six in ten employees and nearly half of all university graduates. Even working-age couples without children, the least affected household type, stand at 59.5%.
+
+The official poverty rate, 19.6%, does not see most of them. It counts incomes below 60% of the national median, so it measures who is poorer than other Greeks. It does not measure who can pay the rent, the power bill and the supermarket. When a whole society is squeezed, the line sinks with it.
+
+## Two Greeces
+
+This is the Double Economy seen from the kitchen table. One Greece is measured in investment, surpluses and credit ratings. The other is measured in the last ten days of every month.
+
+**The first Greece is doing well**. Investment has risen from 11% of GDP in 2019 to 18% in 2025. Public debt is falling so fast that Greece is expected to lose its place as the EU's most indebted country this year. It is by all macroeconomic measures a success story.
+
+**The second Greece is not**. Real household income per head fell by more than a third between 2008 and 2013, and in 2025 it was still 14.5% below its 2008 level. The share of people struggling to make ends meet peaked at 78.3% in 2013. It now stands at 67.2%, higher than in 2007, before the crisis, when it was already 52.4%. The hardship is older than the crisis, and the recovery has not even brought it back to its pre-crisis level.
+
+[![Source: Eurostat - Graphic my own](picture-2.png){fig-alt="Line chart of people who make ends meet with difficulty, 2003 to 2025. Greece peaks at 78.3 per cent in 2013 and stands at 67.2 in 2025, against 17.6 in the EU."}](picture-2.png)
+
+## The view from the podium
+
+[![From the Agenda. 3rd Athens Policy Dialogues, December 7 & 8, 2026](picture-3.png){fig-alt="Excerpt from a conference programme: Greece 2030, From Scapegoat to Role Model of Economic Growth, with Yannis Stournaras."}](picture-3.png)
+
+Stournaras is no bystander to this story. He was finance minister in the Nea Demokratia/PASOK government from mid-2012 to mid-2014, at the depth of the crisis, and has been governor of the Greek central bank ever since. His speech on Monday was built from the first Greece. He spoke of growth of about 2% a year until 2028 and of investment at 19% of GDP (Eurostat's latest figure is 18%). He cited foreign investment at two or three times its old level and crisis loans worth 150% of GDP.
+
+He knows the second Greece exists. He told his audience that the country lost 36% of its real disposable income in the crisis, and that such losses cannot be made good overnight. Three weeks earlier, in Buenos Aires, he said incomes were still below their pre-crisis level.
+
+(Read more about the Buenos Aires event and Stournaras' speech here: <https://lnkd.in/p/dpcSn8cW>)
+
+Yet the conclusion he drew was about mood. Pessimism, he said, is not justified. The word turns a measured condition into an attitude.
+
+*The households in Eurostat's survey were not voicing an attitude. They were reporting whether their money lasts.*
+
+This is the distance between Greece's governing class and the people it governs. It is not ignorance. The numbers are known, and sometimes even quoted from the podium. The distance lies in which numbers are allowed to count as the state of the country, and which are treated as a feeling to be discussed and argued about.
+
+## Their month
+
+The governor's answer to the lost income is time. Greek households have had twelve years of it since the trough of 2013. In 2025 two in three still struggled, more than before the crisis began. A forecast cannot settle whether the recovery has reached people. Only their own answer based on their lived experience can, and two in three have given it.
+
+***Pessimism is the wrong word. Two in three people in Greece were not forecasting anything. They were describing their life, their month.***
+
+------------------------------------------------------------------------
+
+**Sources.** Eurostat, [subjective poverty release](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261208-2), 8 December 2026, with datasets ilc_sbjp01–05 and ilc_mdes09 for the breakdowns. Eurostat national accounts (nama_10_gdp) and household income series (tepsr_wc310). Stournaras's remarks as reported by the [Athens-Macedonian News Agency](https://www.amna.gr/en/article/1045216/BoG-governor-Stournaras-No-justification-for-pessimism-concerning-Greeces-economy) on 7 December 2026; no transcript has been published. His Buenos Aires remarks as reported by [Proto Thema](https://en.protothema.gr/2026/11/17/stournaras-greece-is-recovering-but-incomes-have-yet-to-return-to-pre-crisis-levels/), 17 November 2026. His years as finance minister in his own words ([BIS](https://www.bis.org/review/r251112m.htm)). Debt outlook from the European Commission's autumn 2026 forecast ([Greek City Times](https://greekcitytimes.com/2026/11/18/greece-no-longer-has-european-unions-highest-public-debt/)).
+
+## A note on AI use
+
+The article and was drafted through a manually made outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.

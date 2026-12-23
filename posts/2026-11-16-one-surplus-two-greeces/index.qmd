@@ -1,0 +1,141 @@
+---
+title: "One Surplus, Two Greeces"
+description: "You Cannot See the Rent and the Supermarket Bill From the Acropolis: A discussion of the Double Economy based on an article from WSJ"
+date: 2026-11-16
+categories: [Double Economy, Inequality]
+series: [double-economy]
+image: opening.png
+image-alt: "Drawing of a row of broken Greek columns that grow taller towards a whole one."
+linkedin: "https://www.linkedin.com/pulse/one-surplus-two-greeces-mads-henrik-h%C3%B8jgaard-pnwoe/"
+---
+
+![Graphics: David Criado for WSJ, istock](opening.png){width=613 fig-alt="Drawing of a row of broken Greek columns that grow taller towards a whole one."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/one-surplus-two-greeces-mads-henrik-h%C3%B8jgaard-pnwoe/) on 16 November 2026.
+:::
+
+The photograph runs across most of a page. The Acropolis holds its rock in pale winter light. Below it the city falls away in ochre and cream, and in the foreground Monastiraki square is full of figures too small to have faces. From up there, Athens looks Orderly. Neat. Solvent.
+
+Lower the camera to street level and the picture does not so much change as split. Same square, same light. A lockbox on the doorframe of a flat that used to have a tenant. A pensioner counting coins at the bakery counter. Somewhere out of frame, a couple running the sums of rent against two salaries and coming up short.
+
+Both pictures are true. That is what makes the Wall Street Journal's new long read on Greece worth reading closely, and worth arguing with.
+
+![Photo: WSJ Stock](picture-1.jpg){fig-alt="View over Monastiraki square and the old town of Athens."}
+
+## The story the WSJ tells
+
+On 14 November the Wall Street Journal ran a feature by Margherita Stancati and Yannis Palaiologos whose headline would have read as satire in 2012. Greece, it says, learned something from going broke that the rest of Europe still hasn't. The subheading calls Greece the most fiscally responsible country in Europe, and the one you would least expect.
+
+The argument is clean. The bailouts were brutal, but the treatment worked. Greece now runs primary surpluses, collects more of the tax it is owed, repays its European lenders ahead of schedule and borrows more cheaply than France. The crisis also changed the culture. Greeks, the authors write, "have learned to expect less from the state", and politicians of left and right now speak the language of budget rules. Europe, ageing and indebted, should take note before slow decline turns into sudden crisis.
+
+None of this is invented, and the numbers are real. The question is what they describe, and for whom.
+
+## Two accurate pictures
+
+For the past year I have worked with a simple description of Greece that I call the Double Economy. The country produces two accurate and irreconcilable pictures of itself. One is the rated economy: credit ratings, bond spreads, tourism receipts, foreign investment and asset prices. The other is the wage economy: labour income, household savings and rent.
+
+They are not separate countries. They share the same streets and sometimes the same household. But they are read off different instruments, and for years those instruments have pointed in different directions. The rated economy recovers fast and photographs well from above. The wage economy moves slowly and is best seen at street level.
+
+The WSJ piece is close to a perfect specimen of the rated economy describing itself. It does mention the other Greece, honestly and with real figures. But it treats that part of Greece as the price already paid for the turnaround, not as part of the model that produced it. That is where the argument starts.
+
+## Who pays for the surplus
+
+Start with the headline number. In 2025 Greece ran a primary surplus of 4.9% of GDP, about €12.1bn, according to ELSTAT's April fiscal notification. The government's own budget plan had targeted 3.6%. The National Bank of Greece notes that it was the largest primary surplus in the EU that year.
+
+Then ask where it came from. The European Commission's Annual Report on Taxation 2026 shows that consumption taxes, VAT plus excise duties, made up 37.8% of Greek tax revenue in 2024, against an EU average of 26.8%. Between 2014 and 2024 VAT's share of the Greek tax take rose by 3.1 points, the largest increase in the Union. That rise ran against the European trend. Across the EU, consumption taxes, of which VAT is the largest part, slipped from 28.3% to 26.8% of tax revenue over the same decade. Greece was one of only three member states where their share did not fall. The same report puts the Greek implicit tax rate on labour at the highest in the EU.
+
+That mix matters because consumption taxes weigh hardest on households that spend most of what they earn. A pensioner pays the same 24% VAT on a heater as a shipowner does. The Commission's own country fiche finds that the Greek tax and benefit system reduced income inequality by 4.5 points in 2023, against 7.7 points across the EU.
+
+So the surplus is real, but it is collected disproportionately from the wage economy, at the till and on the payslip. The WSJ calls this discipline. It is also a choice about who carries the load.
+
+Discipline is not a neutral word, and the WSJ's vocabulary does much of its arguing. Austerity is "the treatment", which "eventually worked", so a political choice becomes a cure. The crisis brought "a cultural reckoning", and Greeks are now "more fluent in the language of public finances", as if they had passed an exam. In spending its windfall the government has been "disciplined, and a dash populist", and the populist dash turns out to be fuel subsidies, pay and pension rises and a yearly rent refund for households. Dissent is described rather than answered. Yiannis Varoufakis is a "leather-jacket-clad celebrity economist" who "continues to rage". The cost to households gets a three-word hedge, "for better or worse". In this language restraint reads as maturity and redistribution as a lapse, so the question of who carries the load is settled before a single figure appears.
+
+## Why Greece borrows cheaply
+
+The claim that Greece borrows more cheaply than France is true for new ten-year bonds. In mid-September Euronews put the Greek ten-year yield at about 4.28%, against roughly 4.50% for France. But that describes a margin of Greek debt, not its bulk.
+
+Most of what Greece owes was never priced by the bond market at all. At the end of March 2026, €292.2bn of a €400.5bn central government debt consisted of bilateral and bailout-era loans, according to the Public Debt Management Agency. The debt as a whole carries an average annual interest cost of about 1.4%, is fully fixed after swaps and has a weighted average maturity of just over 18 years. Scope Ratings puts the cash buffer at around 17% of GDP, enough to cover several years of debt service. That matters because Greece could stay out of the bond market for years if conditions turned against it. Investors know this, and they price that safety into the low yields the WSJ reads as a reward for discipline.
+
+That structure is the result of the restructurings and of European lenders' decisions to stretch maturities and hold rates down. Discipline helps, and markets reward it at the margin. But the bedrock of Greek debt sustainability was negotiated, not earned in the bond market. France has no such cushion, which is why its spreads jump with every budget crisis. Comparing the two as if they faced the same test flatters Greece and misreads France.
+
+## The economy at street level
+
+![Athens, Syntagma metro station. Personal photo](picture-2.jpg){fig-alt="People queuing and sitting at the ticket machines in the Syntagma metro station."}
+
+The WSJ is candid that the recovery has not restored what was lost. It puts GDP at 20% below its pre-crisis level. The European Commission's 2026 country report is a little kinder, putting real GDP almost 14% below its 2008 peak and income per head at 68.4% of the EU average. Either way, Eurostat's 2025 estimates leave Greece tied with Bulgaria for the lowest GDP per capita in the EU in purchasing power terms.
+
+At household level the gap is sharper. Eurostat's 2025 living conditions data put median disposable income in Greece at 13,612 purchasing power standards, against 22,630 across the EU. A purchasing power standard is Eurostat's common unit that strips out differences in price levels between countries, so it compares what incomes can actually buy. In plain terms, the typical Greek income buys about 60% of what the typical EU income does. The trend is worse than the level. In Eurostat's figures, the Greek median income was 22.3% lower in real terms in 2025 than in 2010, while the EU median rose by 25.4%. Greece and France were the only EU countries where it fell, and in France the fall was 0.6%. Nearly nine in ten Greeks (87.1%) report at least some difficulty making ends meet, the highest share in the Union. Over a quarter (26.4%) live in households where housing takes 40% or more of disposable income, more than three times the EU average of 7.7%. Almost one in five (18.1%) cannot afford to keep their home adequately warm.
+
+Mitsotakis does not dispute this. In his own interview with the WSJ he said the macroeconomy "is doing great" but has not yet turned into a better life for ordinary citizens. "Are we there yet? The honest answer is no," he said. A lot of the wage gains since 2019, he added, have been "essentially negated" by rising prices.
+
+This is the wage economy, and here is what the WSJ misses. These are not just the scars of 2012. Part of the strain is produced by the recovery itself. The tourism and property boom that the rated economy counts as success also pushes up rents, as short-term lets take flats off the long-term rental market. Rising prices then feed the surplus, because VAT is charged on prices, so more expensive food, fuel and services lift receipts automatically. The success and the strain are not two stories told side by side. They are one mechanism seen from two ends.
+
+## Have voters stopped believing promises?
+
+The WSJ's evidence that Greek voters now distrust unfunded promises rests on one wine shop owner in Plaka. Its claim that Greeks know more about budgets than the average American stands on similar ground. In the interview transcript published by the prime minister's office, it is the interviewer's own impression from conversations with Greeks, which he put to Mitsotakis and Mitsotakis endorsed. The polls tell a more complicated story.
+
+Voters are sceptical, but of everyone. In an Alco poll for Alpha TV in September, only 13% thought the government's new measures would really help their household finances, against 48% who did not. Asked which leader was most likely to deliver on promises, 27% named Mitsotakis, 14.5% Tsipras and 12.5% Androulakis. By far the largest group, 40%, chose none of the three. Asked who will keep their word, the most common answer is nobody, a measure of distrust that reaches well beyond the government.
+
+What voters have not done is lower their expectations of the state. A Metron Analysis survey this autumn found that 76% believe politics can make a positive difference to their lives, while only 18% can afford to save. A nationwide survey from April 2026, reported by To Vima, makes the point more sharply. More than 90% want education, healthcare and water kept under public control. 61.9% back higher taxes on high incomes and large fortunes to strengthen public services, and 82.2% say government policy mainly favours big business.
+
+That is not the reformed and disciplined electorate of the WSJ story. It is an electorate that has learned not to trust promises while still needing the state to do more. Parties have adapted by costing their offers, not by shrinking them. Tsipras' ELAS puts the gross cost of its programme for 2027–2030 at about €7.4bn and has sent the programme to the Hellenic Fiscal Council. The government's own Thessaloniki package is framed as a programme running to 2031. Fiscal language is now what every party must speak to be taken seriously. It has changed how promises are packaged, not how much voters ask for.
+
+## Why now?
+
+The piece in the WSJ appears about six months before the election Mitsotakis has promised for spring 2027. According to To Vima, government circles are working towards early May. Nea Demokratia is campaigning for an outright majority after its polling stalled in September, and Greece takes over the EU Council presidency on 1 July 2027.
+
+There is no evidence that the timing of the publishing was arranged, and the piece should not be read as though it were. Its effect is another matter. Within a day, Greek outlets from Protothema to Skai had turned it into headlines about Greece as Europe's model. For a government whose core claim is fiscal credibility, an endorsement from the WSJ is worth more than any campaign advert.
+
+The piece also does something quieter, and it does it through language. Tsipras is praised for converting, and Varoufakis is dismissed by his vote share rather than his arguments. Restraint is "disciplined", and money returned to households is "populist". Mitsotakis draws the same line in his own interview, recalling the 2015 government as populists who promised "magical solutions" and casting 2027 as "realistic hope versus experimentation". Those words draw the boundary of respectable debate before the campaign has begun. Inside it, parties compete over who manages the surplus best. Outside it sits the question of who pays for the surplus, and anyone who raises it can be called a populist before the argument is even heard.
+
+## What the model leaves out
+
+Mitsotakis's message to the WSJ is coherent. Greeks remember the pain, so they accept discipline. Fiscal credibility is now settled, and the task ahead is faster growth, because without it no social contract holds. In the interview he puts a number on it, proposing to voters a new contract built on growth at least twice as fast as the rest of the eurozone. Europe's real danger, in his telling, is a slow decline that tempts governments to wait.
+
+On growth he is right, and on Europe he may be. But the Greek lesson is not only that crises force action. It is that the cost of that action can be shared out in very different ways, and Greece chose a path that rebuilt the rated economy faster than the wage economy. A surplus built on consumption taxes, a debt made bearable by negotiated terms, and a recovery that pushes up rents are not a template to copy without reading the small print.
+
+Mitsotakis presents the path as having no alternative. His advice to France is to cut the deficit "not because the European Union is asking for it" but because "the markets are ruthless", and to take the painful measures early in a mandate. None of this follows from a law of economics. Consider how large the surplus should be, whether it is raised through VAT or through taxes on high incomes and wealth, whether spare cash goes to early debt repayment or to housing. Each of these was decided by governments and could have been decided differently. Even the EU fiscal rules that now cap Greek spending are agreements between governments, not facts of nature. The WSJ tells the story as a lesson learned, as if Greece had discovered a truth about public finance. It is better read as a series of political choices, made first under creditor pressure and now defended as common sense, with clear winners and losers.
+
+The rest of Europe can surely learn from Greece. It should learn from both pictures. The view from above the square is real. So is the street.
+
+## The interview in full
+
+![Photo: WSJ/Prime Ministers Office, Athens](picture-3.jpg){fig-alt="Two men in suits in conversation in a panelled office."}
+
+The quotes from Mitsotakis above come from Gordon Fairclough's interview with him for the WSJ, published on 14 November alongside the feature. It stands on its own as the prime minister's case for the model this article questions, and it is worth watching in full. The [video is on the WSJ site](https://www.wsj.com/video/greeces-prime-minister-has-some-advice-for-the-rest-of-europe/146FE4C2-E1D5-433B-85FC-C018BCAF6D7E), and the prime minister's office has published an [English transcript](https://www.primeminister.gr/en/2026/11/14/39747).
+
+## Sources
+
+Several figures were first found in news reports. Every figure was checked on 15 November 2026 against the sources below, using the original release wherever one exists. Source check lists each figure and where it was confirmed.
+
+- [Wall Street Journal: What Greece Learned From Going Broke, Margherita Stancati and Yannis Palaiologos, 14 November 2026](https://www.wsj.com/world/europe/greece-debt-today-aaffcb16)
+- [WSJ video: interview with Kyriakos Mitsotakis by Gordon Fairclough, 14 November 2026](https://www.wsj.com/video/greeces-prime-minister-has-some-advice-for-the-rest-of-europe/146FE4C2-E1D5-433B-85FC-C018BCAF6D7E)
+- [Prime Minister's Office: transcript of the WSJ interview with Gordon Fairclough, 14 November 2026](https://www.primeminister.gr/en/2026/11/14/39747)
+- [ELSTAT: Fiscal data 2022–2025, 22 April 2026](https://www.statistics.gr/documents/20181/57cea13d-32f3-71d2-c250-236b2e68e2a6)
+- [Hellenic Fiscal Council: Assessment on the Annual Progress Report 2026, 29 April 2026](https://www.hfisc.gr/sites/default/files/hfisc_2026_04_29_assessment_apr_2026_2_1.pdf)
+- [National Bank of Greece: Special Focus Report, Identifying the Drivers of Fiscal Overperformance, July 2026](https://www.nbg.gr/-/jssmedia/Files/Group/meletes-oikonomikes-analuseis/elliniki-oikonomia-nea/eidika-themata/NBG-SpecialFocusReport-FiscalOverperformance-July26-fnl.pdf)
+- [European Commission: Annual Report on Taxation 2026, 10 July 2026](https://taxation-customs.ec.europa.eu/taxation/economic-analysis/annual-report-taxation_en)
+- [To Vima on the Annual Report on Taxation 2026, 14 July 2026](https://www.tovima.com/finance/greece-bucks-eu-trend-leaning-ever-harder-on-vat/)
+- [Naftemporiki on the Annual Report on Taxation 2026, 14 July 2026](https://www.naftemporiki.gr/english/2137347/greece-records-eus-highest-labour-tax-rate-in-2024-commission-report-shows/)
+- [European Commission: Mind the Gap report, Greece, SWD(2025) 421, 11 December 2025](https://data.consilium.europa.eu/doc/document/ST-16801-2025-ADD-12/en/pdf)
+- [Euronews: How did Greece end up borrowing more cheaply than France?, 15 September 2026](https://www.euronews.com/2026/09/15/how-did-greece-end-up-borrowing-more-cheaply-than-france)
+- [Parapolitika on Public Debt Management Agency data for the first quarter of 2026, 20 May 2026](https://en.parapolitika.gr/?p=213814)
+- [Public Debt Management Agency: general government debt parameters](https://www.pdma.gr/en/public-debt-strategy/general-goverrnment-debt-parameters)
+- [Scope Ratings: Hellenic Republic rating report, 20 March 2026](https://scoperatings-web-backend.scoperatings.com/api/document/5c63785e-116b-4bca-8422-cd1bf126a71c)
+- [European Commission: 2026 Country Report, Greece, SWD(2026) 208, 3 June 2026](https://economy-finance.ec.europa.eu/document/download/4ab92883-36dd-43a9-a2aa-8791c0302d4e_en?filename=EL_SWD_2026_208_1_EN_autre_document_travail_service_part1_v3.pdf)
+- [Euronews on Eurostat GDP per capita in purchasing power standards, 2025, 7 April 2026](https://euronews.com/business/2026/04/07/gdp-per-capita-in-purchasing-power-which-were-europes-richest-and-poorest-countries-in-202)
+- [Eurostat: Key figures on European living conditions, 2026 edition, 17 September 2026](https://ec.europa.eu/eurostat/web/products-key-figures/w/ks-01-26-036)
+- [iefimerida on the Alco poll for Alpha TV, 22 September 2026](https://www.iefimerida.gr/english/poll-shows-new-democracys-lead-widens-10-points-67-want-change-government)
+- [To Vima on the Metron Analysis poll for MEGA, 13 October 2026](https://www.tovima.com/politics/metron-analysis-poll-only-18-of-greeks-can-afford-to-save-money/amp/)
+- [To Vima on a nationwide survey of April 2026 (public services, taxing the wealthy)](https://www.tovima.com/society/8-in-10-greeks-see-country-as-europes-most-unfair/)
+- [To Vima on the costing of the ELAS programme, 2 September 2026](https://www.tovima.com/politics/tsipras-set-to-unveil-e7-4b-economic-plan-in-thessaloniki/)
+- [EUalive on the Thessaloniki package, 7 September 2026](https://eualive.net/mitsotakis-sets-out-e2-2-billion-package-as-he-eyes-third-term/)
+- [To Vima: Why Mitsotakis is campaigning like elections are imminent, 12 October 2026](https://www.tovima.com/politics/why-mitsotakis-is-campaigning-like-elections-are-imminent/)
+- [iefimerida: Mitsotakis locks in spring 2027 election date, 7 September 2026](https://www.iefimerida.gr/english/mitsotakis-rules-out-reshuffle-locks-spring-2027-election-date)
+- [To Vima: Mitsotakis lays out his case for a third term in power, 12 June 2026](https://www.tovima.com/politics/mitsotakis-lays-out-his-case-for-a-third-term-in-power/)
+- Greek coverage of the WSJ piece: [Skai, 14 November 2026](https://www.skai.gr/news/finance/wall-street-journal-pos-i-ellada-egine-paradeigma-dimosionomikis-ypeythynotitas-stin-eyrop) and [Protothema, 15 November 2026](https://en.protothema.gr/2026/11/15/wall-street-journal-greece-is-now-europes-most-fiscally-responsible-country-after-debt-crisis/)
+
+## A note on AI use
+
+The article and was drafted through a non-AI written outline and a subsequent sparring and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the article are disclosed in full.

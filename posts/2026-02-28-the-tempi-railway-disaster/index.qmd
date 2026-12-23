@@ -1,0 +1,283 @@
+---
+title: "The Tempi Railway Disaster - Three Years of Grief, Investigation, and the Struggle for Accountability"
+description: "A tribute to the victims and their families on the occasion of the third anniversary of the Tempi railway disaster"
+date: 2026-02-28
+categories: [Society, Justice]
+series: [accountability]
+place: [tempi]
+image: opening.jpg
+image-alt: "Hands holding a poster with the names and ages of the victims and the words: we do not forget you."
+linkedin: "https://www.linkedin.com/pulse/tempi-railway-disaster-three-years-grief-struggle-h%C3%B8jgaard-cb0of/"
+---
+
+![](opening.jpg){fig-alt="Hands holding a poster with the names and ages of the victims and the words: we do not forget you."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/tempi-railway-disaster-three-years-grief-struggle-h%C3%B8jgaard-cb0of/) on 28 February 2026.
+:::
+
+***A tribute to the victims and their near and dear ones on the occasion of the third anniversary***
+
+![](picture-1.jpg){fig-alt="A man sitting on the ground beside candles, flowers and portraits of victims."}
+
+## 1. A head-on collision that shattered a nation
+
+At **23:20** on the night of 28 February 2023, InterCity 62, a passenger train carrying approximately 350 people from Athens to Thessaloniki, collided head-on with freight train 63593 near the village of Evangelismos in the Tempi valley, Thessaly. The passenger train, travelling at roughly 150 km/h, met the freight train, travelling at 90 km/h, on the same single track. For twelve minutes and across eighteen kilometres, the two trains had hurtled toward one another. No automated system stopped them. Fifty-seven people were killed, eighty-one were seriously injured, and ninety-nine suffered lighter injuries. It remains the deadliest railway disaster in Greek history and the worst in Europe since the 2013 Santiago de Compostela derailment.
+
+The immediate cause was a routing error by the Larissa stationmaster, Vassilis Samaras, a 59-year-old who had been on the job for barely forty days. After successfully setting one set of points for the passenger train's northward departure from Larissa, he failed to reset the next two, leaving them in the diverted position from an earlier suburban service. IC 62 was sent onto the southbound track. The stationmaster instructed the driver to disregard the red signal, claiming it was permanently out of order. The driver noticed he was on the wrong track and requested confirmation; the instruction was repeated. Two senior dispatchers who were supposed to supervise the stationmaster had left their shift early.
+
+What followed the collision compounded the horror. Contact with traction current pylons produced two massive electric arcs, igniting liquid fuel and creating an 80-metre-diameter fireball that lasted approximately six seconds. Temperatures in the canteen carriage reached 1,300°C. Many of the dead were university students returning to Thessaloniki after Carnival celebrations. Thirty-two of the fifty-seven victims could only be identified through DNA testing. The body of one victim, 23-year-old Erietta, was never recovered.
+
+Within hours, the disaster became a defining political event. The government declared three days of national mourning. Transport Minister Kostas Karamanlis resigned, calling his departure "a minimum sign of respect," though he would stand for re-election with New Democracy just months later and win his seat back. Prime Minister Kyriakos Mitsotakis initially characterised the disaster as "tragic human error", a framing that would fuel public fury for years to come. Protests erupted across Greece within twenty-four hours, growing into what many analysts consider the largest sustained protest movement in the country's modern history, with cumulative participation estimated at over 2.5 million people across 2023–2025.
+
+![](picture-2.jpg){fig-alt="A crowd with a banner about having no oxygen, in front of the Parliament."}
+
+## 2. A three-year investigation marked by delays and doubt
+
+[![](picture-3.png){fig-alt="Investigation timeline in nine steps, from March 2023 to February 2026."}](picture-3.png)
+
+The judicial investigation that followed the disaster has been shaped by institutional complexity, staffing constraints, political sensitivity, and, according to victims' families and international observers, deliberate obstruction.
+
+**March 2023** saw the immediate arrest of stationmaster Vassilis Samaras, who was charged with multiple counts of manslaughter through negligence. However, it quickly became clear that the disaster's causes extended far beyond one man's error. The crash site was controversially cleared within days, and a prosecutorial investigation was opened under Larissa Public Prosecutor Stamatis Daskalopoulos, with appellate investigator Sotiris Bakaimis overseeing the judicial inquiry.
+
+**May 2023**: Relatives of the victims filed criminal lawsuits against Prime Minister Mitsotakis and other government officials, initiating a parallel track of legal action that has continued through to 2026.
+
+**November 2023**: The black box of the passenger train was finally recovered from the wreckage — nine months after the crash. The government's parliamentary majority blocked the formation of an investigative committee and archived the case file, frustrating both domestic and European investigators.
+
+**December 2023**: The European Public Prosecutor's Office (EPPO) charged twenty-three suspects, including eighteen public officials, for crimes related to the execution of railway modernisation contracts, specifically Contract 717, the €41 million EU-funded signalling project whose incompletion directly contributed to the conditions that made the crash possible.
+
+**March 2024**: Allegations surfaced, reported by the newspaper To Vima, that audio recordings of conversations between the stationmaster and the train driver had been edited in the hours after the crash. A no-confidence motion against the government was defeated 159–141 on 28 March 2024.
+
+**January 2025**: Leaked audio from the emergency 112 calls, in which victims trapped in the burning wreckage could be heard pleading for help, was published in Greek media. The final words of 23-year-old victim Frantzeska Beza, "I have no oxygen" ("**Δεν έχω οξυγόνο**"), became the central rallying cry of the movement. Mass protests on 26 January 2025 took place in 110 cities across Greece and 16 abroad.
+
+**February 2025**: Deputy Minister Christos Triantopoulos resigned on 6 February amid evidence-tampering allegations. The EODASAAM/HARSIA independent investigation authority released its 178-page report on 27 February, one day before the second anniversary, acknowledging systemic infrastructure failures and the possible presence of approximately 2.5 tonnes of unknown volatile liquid fuel that may have caused the fireball. The second-anniversary protests on 28 February 2025 drew an estimated 430,000 people in Athens alone, with rallies in over 346 municipalities, among the largest demonstrations in Greece's post-war history.
+
+**September 2025**: Deputy Appeals Prosecutor Lambros Tsogas issued the formal prosecutorial recommendation (designated 1/2025), proposing charges for thirty-six non-political defendants. This recommendation itself became intensely controversial (discussed below).
+
+**October 2025**: The trial date was set for 23 March 2026 at the Three-Member Court of Appeal for Criminal Cases in Larissa.
+
+## 3. Five controversies that corroded public trust
+
+[![](picture-4.png){fig-alt="The five controversies: the landfilling, the fireball and illegal cargo, the Ghent and Pisa chapter, the missing prosecutor's son and the seven-day review."}](picture-4.png)
+
+### The landfilling scandal
+
+Perhaps no single aspect of the aftermath has generated more outrage than the rapid clearance of the crash site. Beginning as early as 1 March 2023, just the day after the collision, the site was subjected to comprehensive clearance: engines and carriages were removed, at least 750 cubic metres of soil were excavated and dumped in a remote area, and the site was covered with quarry gravel and concrete. This occurred before any forensic team had documented the crash scene.
+
+Victims' remains were, according to Human Rights Watch, "discarded together with tons of dirt." The EODASAAM report confirmed in February 2025 that "pressure from coordinators to restore the accident scene resulted in the loss of evidentiary material." Officials allegedly involved in coordinating the clearance include Deputy Minister Christos Triantopoulos (who resigned in February 2025 and faces a parliamentary preliminary inquiry), Secretary General of Transport Ioannis Xifaras, and Thessaly Regional Governor Kostas Agorastos, who has been charged with tampering with the accident scene. The government initially denied wrongdoing, arguing the swift removal was necessary to stabilise the area and resume railway operations. PM Mitsotakis eventually acknowledged the site had been disturbed.
+
+### The fireball and the question of illegal cargo
+
+The cause of the catastrophic fireball remains one of the most bitterly contested aspects of the case. The official position of Hellenic Train and some forensic investigators attributes the fire to silicone cooling oil from locomotive transformers, ignited by electrical arcing. However, independent investigators commissioned by the families, particularly Vassilis Kokotsakis, concluded that approximately thirty of the fifty-seven victims initially survived the crash but were killed by the subsequent fire, and that the fire's characteristics (temperatures, fireball diameter, duration) are consistent with aromatic hydrocarbons such as xylene and toluene rather than silicone oil.
+
+Analysis by the General State Chemical Laboratory found xylene at elevated levels in soil samples from the crash site, with concentrations ranging from 35 to 1,116 mg/kg in later samples from inside a partially incinerated carriage. These reports have been described as unsigned and incomplete, raising questions about their evidentiary weight. The EODASAAM report acknowledged computational fluid dynamics modelling suggesting "the possible presence of an unknown flammable liquid" of approximately 2.5 tonnes. The significance of this finding is explosive: xylene and similar solvents are central to Greece's fuel adulteration trade, estimated at €1 billion annually in lost state revenue.
+
+If the freight train was carrying undeclared, illegal flammable cargo, and the chemical evidence strongly suggests this, the negligence extends far beyond railway mismanagement to a dimension of state-corporate criminality. The rapid landfilling of the crash site has been interpreted by victims' families as a desperate attempt to destroy evidence of this illegal cargo before thorough chemical swabbing could be conducted.
+
+### The EODASAAM report and the Ghent-Pisa controversy
+
+In April 2025, the credibility of the EODASAAM report was severely damaged when both Ghent University (Belgium) and the University of Pisa (Italy) publicly denied authorising the use of their names in the report's fireball chapter. Georgios Maragkos of Ghent stated the university had "never conducted any substantial research through simulation or experiment into the cause of the fireball." Professor Gabriele Landucci of Pisa wrote that the chapter "had not been reviewed or authorised by Pisa University." EODASAAM Deputy President Christos Papadimitriou disclosed that the contested chapter had been written by two officials from the EU Agency for Railways (ERA), not by EODASAAM itself. He resigned on 8 April 2025, citing "personal and family reasons" but also reporting death threats "from foreign actors." The Supreme Court Prosecutor, Georgia Adeilini, subsequently ordered an investigation into the report for "undue influence on judicial officers." This series of events suggests a concerted effort at forensic obfuscation intended to downplay the presence of illegal flammable materials.
+
+### The removal of Prosecutor Apostolaki
+
+Sofia Apostolaki, Director of the Larissa Appellate Prosecutor's Office and a key figure in the prosecutorial oversight of the case, saw her role diminish under circumstances that remain deeply suspicious. Her son, Vassilis Kalogirou (aged 39), went missing on 30 December 2024; his badly decomposed remains were found on 17 February 2025 in a remote riverside area near Tyrnavos. Apostolaki publicly alleged criminal foul play. She resigned shortly after. Deputy Appeals Prosecutor Lambros Tsogas subsequently assumed responsibility for the formal prosecutorial recommendation. Opposition politicians raised questions in Parliament about possible connections between the death and the Tempi investigation.
+
+### The seven-day review
+
+Tsogas's prosecutorial recommendation, designated 1/2025, triggered fierce criticism on procedural grounds. The case file comprised approximately 60,000 pages accumulated over more than two years of investigation. Critics, led by Maria Karystianou and the victims' families, alleged that Tsogas reviewed this file in approximately seven days (reported as 8–15 September 2025), producing a 996-page recommendation. The mathematical implication, that he would have needed to read and assess roughly 8,500 pages per day, was cited as proof of inadequate review. The Judges and Prosecutors Association of Greece defended the process, noting Tsogas had overseen the original inquiry and was already familiar with the material. Families filed petitions to both the Supreme Court and the Larissa Appeals Court demanding the investigation be reopened; the Supreme Court informed their lawyers that it lacked jurisdiction to do so.
+
+## 4. Three years later, the architecture of impunity
+
+The question of accountability three years after Tempi remains largely unanswered. The criminal trial scheduled for March 2026 will feature thirty-six non-political defendants facing charges ranging from misdemeanor manslaughter to felony disruption of fixed-rail transport with possible intent. Thirty-three face felony charges carrying potential life imprisonment.
+
+The defendants include the Larissa stationmaster, eleven OSE officials, sixteen ERGOSE executives (related to Contract 717), the CEO and technical director of Hellenic Train, senior transport ministry officials, and the president of the Railway Regulatory Authority. No active or former politicians will face trial.
+
+Former Transport Minister Kostas Karamanlis, who resigned and was re-elected, was referred by Parliament to the Judicial Council in July 2025 over alleged "breach of duty," but only on misdemeanor charges, which opposition parties condemned as a whitewash. The vote was 157 in favour, with virtually all opposition abstaining in protest.
+
+[![](picture-5.png){fig-alt="The architecture of impunity in two lists: who is on trial among 36 defendants, and who is shielded."}](picture-5.png)
+
+### The GSM-R failure and the misdemeanor gap
+
+The GSM-R (Global System for Mobile Communications – Railway) failure is among the most structurally significant — and under-charged — elements of the case. GSM-R provides encrypted, direct communication between train drivers and control systems, and in modern implementations enables automatic train stopping. At the time of the crash, the GSM-R network on the Athens-Thessaloniki corridor was non-functional. The CEO and head of safety of Hellenic Train face only misdemeanor charges for the systemic GSM-R failure, despite its direct relevance to the crash. Victims' families and their lawyers have requested that these charges be upgraded to felonies, consistent with how most other defendants in the case are charged. This request was rejected. The decision to treat a systemically non-functional safety communication network as a misdemeanor-level failure is a primary source of the "institutional impunity" narrative championed by the Association of Tempi Victims 2023. The charge gap underscores a pattern in which operational failures of private operators (Hellenic Train/Ferrovie dello Stato) are treated more leniently than failures of state entities.
+
+### The constitutional shield
+
+The deeper structural issue is Article 86 of the Greek Constitution, which reserves the investigation and prosecution of serving or former ministers exclusively to the Hellenic Parliament. In practice, this means the governing parliamentary majority can block investigations of its own members, which is precisely what happened when the EPPO forwarded files alleging criminal offences by former ministers to Parliament, and the New Democracy majority archived the case in November 2023.
+
+EU Chief Prosecutor Laura Kövesi publicly criticised this outcome, stating it "contravenes the regulation of the European Public Prosecutor's Office." Constitutional scholar Evangelos Venizelos accused the government of using Article 86 as a "shield." Law professor Spyridon Vlachopoulos stated plainly: "Parliament is a political institution... These are things that should be decided by judges, not politicians."
+
+Prime Minister Kyriakos Mitsotakis launched a constitutional revision process on 2 February 2026, proposing amendments to approximately seventy articles, including Article 86. Critics immediately identified a "constitutional barter" in which the popular demand for ministerial accountability reform was packaged with the government's ideological priority of amending Article 16 to permit private universities. Constitutional revision requires two successive parliaments, meaning any changes adopted now would only take effect after the next election, and would therefore have no bearing on the current Tempi proceedings. Packaging accountability reform with deeply contested educational policy suggests the state is using the Tempi tragedy as political leverage rather than addressing it as a fundamental rule-of-law crisis. Multiple constitutional scholars and EU observers have identified this bundling as a bad-faith approach to judicial reform.
+
+### The Speaker who became President
+
+Kostas Tasoulas, Speaker of Parliament from 2019 to 2025, is accused by the victims' families of keeping Tempi case files "in his drawer" for approximately six months instead of promptly introducing them to Parliament as required. The EPPO case was sent to Tasoulas on 29 June 2023; the Larissa Prosecutor also forwarded files naming political figures. Despite these accusations, Mitsotakis nominated Tasoulas for President of the Republic. He was elected on 12 February 2025 with 160 votes and sworn in on 13 March 2025. On the day of his inauguration, relatives of Tempi victims filed a lawsuit against him.
+
+### Two defeated no-confidence motions
+
+The government survived two no-confidence votes: 159–141 on 28 March 2024 (following the audio-editing allegations) and 157–136 on 7 March 2025 (following the second-anniversary protests). Both outcomes were predetermined by New Democracy's parliamentary majority. Former PM Antonis Samaras, who was expelled from New Democracy in November 2024, abstained from the March 2025 vote but delivered a sharp speech criticising the government's handling of the case.
+
+## 5. The human dimension: families who refused to be silenced
+
+![](picture-6.jpg){.tall fig-alt="Names of the victims written on the ground in front of the Parliament at night, with candles."}
+
+### Panos Routsis's hunger strike
+
+On 15 September 2025, Panos Routsis, the father of 22-year-old Denis Routsi, killed in the crash, began a hunger and water strike at Syntagma Square, directly in front of the Greek Parliament. His demands were specific. An exhumation of his son's remains for proper identification and, critically, toxicological and biochemical tests to determine whether victims died from the initial collision or from exposure to the chemicals in the subsequent fire.
+
+The state's refusal to authorise toxicology tests had been a source of fury for families since 2023. Forensic experts had allegedly bypassed standard mass-fatality protocols, banning toxicology tests despite strong chemical odours and burn injuries, conducting rushed autopsies, and failing to list causes of death. During the investigation phase, three exhumation requests were submitted; all were rejected. The investigating judge allegedly ordered the destruction of biological material within forty days.
+
+Routsis endured twenty-three days of hunger strike. Mass solidarity rallies were held at Syntagma Square and in Thessaloniki, Kalamata, and Chania. On 7 October 2025, the Larissa Appeals Prosecutor finally accepted requests from Routsis and other families for both exhumation and toxicological tests. Routsis declared: "Today is a day of joy, of victory. We won a battle, but the struggle continues."
+
+Yet even this victory proved partial. By February 2026, the exhumation process was mired in obstacles. Greek laboratories lacked the specialised capacity to perform the required forensic analyses, and no steps were taken to send samples to foreign laboratories despite an eighty-page memorandum from families identifying suitable institutions. On 13 February 2026, Maria Karystianou served formal legal notice on the Larissa Prosecutor's Office for inaction.
+
+### The families of foreign victims: a two-tiered justice
+
+The investigative record and public advocacy have focused overwhelmingly on Greek and Greek-Cypriot victims. The legal and practical hurdles faced by families of the six Albanian nationals, one Romanian, one Bangladeshi, and one Syrian victim are significantly more acute and have received markedly less attention. The Syrian victim's name remains withheld from public release. Authorities have struggled to locate relatives of several foreign victims to obtain consent for the exhumations now underway. This creates a two-tiered structure of justice: Greek and Greek-Cypriot families benefit from sustained public advocacy and legal representation, while migrant families, already disadvantaged by language barriers, distance, and lack of institutional access, remain largely invisible in the public discourse.
+
+### Antonis Samaras and personal loss
+
+Former PM Antonis Samaras, expelled from New Democracy in November 2024 for criticising the government on unrelated matters, publicly backed the families' exhumation demands. His own daughter, Lena Samaras, died on 7 August 2025 at age 34 from cardiac arrest following epileptic seizures. Her death is unrelated to the train crash but deeply personal. During the Routsis hunger strike, Samaras called the granting of exhumation permission "a fundamental human right."
+
+![](picture-7.jpg){.tall fig-alt="A person holding a sign in Greek: Marthi, I love you."}
+
+## 6. The Association that became a national conscience
+
+![](picture-8.jpg){fig-alt="A woman with a sign on a stage in front of a banner with birds and the word justice."}
+
+The Association of Relatives of Tempi Victims 2023 was founded in the summer of 2023 by survivors, parents, and relatives of the fifty-seven victims. With over 240,000 social media followers and 1.3 million petition signatures collected demanding the abolition of ministerial immunity, the Association has functioned as the primary vehicle for keeping the case in public attention.
+
+Maria Karystianou, a 53-year-old paediatrician from Thessaloniki whose 19-year-old daughter Marthi was killed in the crash, served as the Association's president and became arguably the most prominent public figure in Greece's contemporary civic landscape. Opinion polls showed her popularity at 33% - ahead of PM Mitsotakis at 26%. She delivered testimony to the European Parliament's Committee on Petitions describing "a lawless state" and used the phrase "state omertà" to characterise the coordinated suppression of evidence.
+
+In January 2026, Karystianou announced plans to form a new political party, positioned as neither left nor right, centred on accountability, meritocracy, and the rule of law. This triggered an internal crisis: five of seven board members demanded her resignation, accusing her of politicising the Association. She resigned as president on 14 January 2026, but maintained that the board had obstructed her efforts. The internal rupture threatened to derail the families' advocacy at the very moment the trial was set to begin.
+
+### The third anniversary
+
+On 28 February 2026, the third anniversary is being marked by nationwide mobilisation. ADEDY (the civil servants' federation) has called a 24-hour general strike; the Pan-Hellenic Seamen's Federation has grounded ferries; Hellenic Train has suspended all intercity services. Rallies are planned at Syntagma Square in Athens, at the Venizelos statue in Thessaloniki, and in dozens of other cities. Fifteen diaspora events are confirmed across London, Melbourne, Edinburgh, and other cities. Twenty-nine students from nine European countries gathered at the crash site on 25 February to tend the fifty-seven olive trees planted in memory of the victims.
+
+## 7. Europe investigated what Greece would not
+
+[![](picture-9.png){fig-alt="The European dimension in three columns: the European Public Prosecutor's Office, the EU Commission and the EU Parliament."}](picture-9.png)
+
+### The EPPO investigation
+
+The European Public Prosecutor's Office opened its investigation on 28 November 2022, three months before the crash, into potential misuse of EU funds connected to railway safety projects, including Contract 717. This contract, signed in 2014 for completion by 2016, was supposed to restore remote traffic control and signalling on the Athens-Thessaloniki-Promachonas corridor. The EU contribution was 85% of the total cost.
+
+The EPPO found that the consortium contractor (TOMI/Alstom) had secretly split the project via a private agreement, subcontracted technical studies to an unqualified third company lacking the expertise required for signalling systems, attempted to build an entirely new system rather than restoring the existing one, and benefited from seven unlawful contract extensions. Financial damage to EU and Greek state interests was estimated at over €15.6 million.
+
+In December 2023, EPPO charged twenty-three suspects, including eighteen public officials. In May 2025, sixteen additional suspects were charged, including executives from AKTOR, INTRAKAT, and Alstom Greece, with potential sentences of up to ten years. EU Chief Prosecutor Kövesi stated that the accident "would never have happened if the projects had been implemented" and that EPPO had been "literally blocked" in its investigations by Greek constitutional provisions shielding former ministers.
+
+Had Contract 717 been completed on schedule, the remote traffic control and signalling systems on the Athens-Thessaloniki corridor would have been operational, and the stationmaster's manual routing error would almost certainly have been caught by automated safety interlocks before the two trains could reach one another.
+
+### EU Commission action
+
+On 16 December 2024, the European Commission launched infringement proceedings against Greece for failing to comply with the Railway Safety Directive (EU) 2016/798, identifying "longstanding shortcomings" described as "systemic" and stemming from "a lack of safety culture." A detailed twenty-page warning letter accuses Greece of violating two EU directives and five EU regulations. The letter was signed by Apostolos Tzitzikostas, the newly elected Greek Transport Commissioner, raising conflict-of-interest questions.
+
+Since 2014, the EU has provided Greece €700 million to modernise its railway system. In the 2014–2020 programming period, €57.3 million allocated specifically to railway signalling was never declared for payment by Greece.
+
+### European Parliament
+
+In February 2024, the European Parliament adopted a resolution (330–254) expressing "grave concerns about very serious threats to democracy, the rule of law and fundamental rights" in Greece, specifically addressing the Tempi crash. MEPs were "deeply concerned" by Parliament's refusal to investigate former ministers as requested by EPPO. The resolution called for assessment under the Rule of Law Conditionality Regulation, which could theoretically lead to suspension of EU funds.
+
+## 8. How austerity and privatisation built the infrastructure of disaster
+
+[![](picture-10.png){fig-alt="Austerity and privatisation as root causes, with five figures, among them an 83 per cent cut in railway staff and no automated train protection."}](picture-10.png)
+
+The Tempi crash did not occur in a vacuum. It was the culmination of a decade of systematic degradation of Greek railway infrastructure driven by three reinforcing forces: austerity, privatisation, and institutional hollowing.
+
+### The austerity-era collapse
+
+During Greece's financial crisis and the bailout programmes imposed by the Troika (IMF, ECB, European Commission) from 2010 to 2018, railway infrastructure was devastated. OSE staffing collapsed from approximately 6,000 employees in 2010 to fewer than 1,000 by 2021, an 83% reduction. Of those remaining, only about 200 were allocated to critical traffic control functions, against a minimum requirement of 2,000. OSE's annual budget was just €45 million before the crash.
+
+Greece has never had a national automatic train protection system. The European Train Control System (ETCS) was supposed to be operational on the Athens-Thessaloniki line by 2020 at the latest. The signalling system reportedly worked rudimentarily until 2014, when it was abandoned following the effects of austerity memoranda. Safety systems stopped working entirely from 2018, five years before the crash. At the time of the crash, the Larissa stationmaster was handling operations for three stations simultaneously. On the Athens-Thessaloniki line, traffic lights worked on only about 30 kilometres out of 1,000. The rest of the network relied on an obsolete system of verbal "line clear" orders from stationmasters. A system with zero margin for human error.
+
+### Privatisation without oversight
+
+The privatisation of TrainOSE was a direct condition of Greece's bailout agreements. In September 2017, 100% of TrainOSE was sold to Italy's Ferrovie dello Stato Italiane for €45 million, down from an initial asking price of €300 million. The sale created a structural accountability gap: Hellenic Train (as TrainOSE was rebranded in 2022) operated trains on infrastructure maintained by the underfunded state entity OSE. Neither had full responsibility for end-to-end safety.
+
+After privatisation, the Italian parent company cut further jobs, weakening safety in a system that still relied on manual operations. A key safety role, a train inspector responsible for traffic safety, was eliminated. The private operator increased speeds to 160 km/h for passenger services and 110 km/h for freight despite infrastructure not designed for such speeds. The stationmaster who made the fatal error was a political appointee, hired through an irregular fast-track process, given curtailed training, and assigned to one of Greece's busiest stations with barely a month of experience.
+
+### Contract 717 as emblem
+
+Contract 717 encapsulates the entire pathology. Signed in 2014 with EU co-financing at 85%, due for completion by 2016, it remained incomplete more than eleven years later at the time of the crash. It was corrupted by contractor fraud, unlawful scope changes, seven unlawful extensions, subcontracting to unqualified firms, and the institutional incapacity of a gutted ERGOSE to exercise oversight. HARSIA President Papadimitriou stated: "All those who delayed the implementation of 717 have decisively contributed to the deaths of these children."
+
+In August 2025, Greece created a new unified body, "Hellenic Railways" (Σιδηρόδρομοι Ελλάδος), merging OSE, ERGOSE, and GAIAOSE, effectively reversing the structural fragmentation of the austerity years. ETCS finally became operational on the Athens-Thessaloniki line in March 2024, over a year after the crash.
+
+![](picture-11.jpg){fig-alt="A crane and rescue workers at the wrecked train carriages."}
+
+## 9. A pattern of failure: from railways to air traffic to wildfires
+
+The Tempi disaster is not an isolated event. A series of infrastructure failures across Greece in 2023–2026 have revealed a common pattern of chronic underinvestment, obsolete equipment, understaffing, privatisation without adequate oversight, and political interference in regulatory functions.
+
+### Athens air traffic control collapse (January 2026)
+
+On 4 January 2026, on one of the busiest travel days of the year, Greece's air traffic control communications suffered a total collapse. Both primary and backup radio frequency systems failed simultaneously, leaving controllers unable to communicate with pilots for nearly eight hours. Greek airspace was effectively closed; approximately 90 flights were affected at Athens airport, 75 at Thessaloniki, with dozens diverted to Rome, Tirana, and other airports. No accident occurred, credited to controllers' professionalism and regional cooperation.
+
+The Greek Air Traffic Controllers Association described the incident as having clear systemic characteristics, blaming long-standing inertia and misguided management choices and equipment that was "virtually ancient" and "should have been replaced many years ago." The investigation mirrored the Tempi findings exactly in that a €4.7 million modernisation project had missed its 2021 deadline and remained unfinished due to legal disputes and administrative inertia. A second incident followed on 19 February 2026. A total disruption of radar data links, with a critical spare part having been "under evaluation" since May 2024 without acquisition. The European Commission separately referred Greece to the Court of Justice for failure to comply with air traffic management regulations. The resignation of HCAA Governor Giorgos Saounatsos underscored the administrative chaos that had allowed critical infrastructure to decay.
+
+### The Platy sabotage incident (February 2026)
+
+The fragility of the railway network was highlighted again on 26 February 2026, when remote-control signalling cables at Platy, Imathia, were severed. Perpetrators used specialised tools to break concrete casings and cut fibre-optic and signalling lines at three locations. Deputy Minister Konstantinos Kyranakis characterised this as "clear sabotage" by actors who "wanted deaths" on the eve of the Tempi anniversary. While additional fail-safes prevented a disaster, the event demonstrated that even newly installed systems (such as those placed after the 2023 crash) remain vulnerable to physical interference. The investigation into the Platy cable sabotage was assigned to the newly formed Northern Greece branch of the Organised Crime Division, colloquially known as the "Hellenic FBI." This is a significant institutional signal that the Greek state is increasingly treating railway safety failures through the lens of national security and organised crime, rather than purely as maintenance or operational failures. This shift in framing could materially affect the legal strategy of the 2026 trial, particularly regarding the testimony of ERGOSE and OSE officials, and may indicate state awareness of links between organised criminal networks (such as those involved in the fuel adulteration trade) and the freight train's cargo on the night of the crash.
+
+### The cascading disasters of 2023
+
+The same systemic failures were visible in other 2023 catastrophes. The Evros wildfires (August–September 2023) burned 93,000 hectares, the largest single wildfire ever recorded in the EU, killing 20 people and destroying 58% of Dadia National Park. Storm Daniel (September 2023) struck Thessaly with record rainfall (759mm in 24 hours), killing 17 people and causing over €2 billion in damage. Railway signalling systems in Thessaly south of Larissa were washed away, and some remained unrepaired.
+
+### Systemic failure comparison
+
+The following table synthesises the major infrastructure failures of 2023–2026. The pattern is consistent: critical infrastructure left to decay through austerity-era cuts, regulatory bodies hollowed out, privatisation conducted without effective oversight mechanisms, and political interference in appointments and investigations.
+
+[![](picture-12.png){fig-alt="A pattern of failure across sectors: railways, wildfires, flooding and air traffic."}](picture-12.png)
+
+## 10. Where the trial stands as the anniversary arrives
+
+The criminal trial is scheduled to begin on 23 March 2026 at the Three-Member Court of Appeal for Criminal Cases in Larissa, in a specially prepared courtroom. A 1,267-page indictment is being served to all thirty-six defendants. The case file exceeds 60,000 pages. 230 parents and relatives of victims have declared their participation supporting the prosecution, and 122 witnesses are being summoned.
+
+Among the defendants: the Larissa stationmaster, two colleagues who left their shift early, eleven OSE officials, sixteen ERGOSE executives over Contract 717, the CEO and technical director of Hellenic Train, the General Director of Transport, and the president of the Railway Regulatory Authority. Thirty-three face felony charges; three face misdemeanors. On 5 February 2026, the Supreme Court rejected a request from families to move the trial from Larissa to Athens or Thessaloniki.
+
+Key evidentiary issues remain contested. Eleven minutes of audio recordings between the stationmaster and the passenger train driver disappeared from official logs. CCTV footage from forty cameras in fifteen locations filming the freight train vanished, only to partially resurface in a computer's recycle bin two years later. The fireball's cause remains disputed. The exhumation and toxicology process that could provide definitive answers remains stalled by institutional incapacity. The trial is expected to be protracted. No verdict is anticipated before 2027 at the earliest.
+
+## 11. What Tempi reveals about Greece, Europe, and the price of impunity
+
+![](picture-13.jpg){fig-alt="Memorial by the railway line with portraits, small shrines and banners."}
+
+Three years after fifty-seven people died on a train that should never have been allowed onto the wrong track, the Tempi disaster stands as a comprehensive indictment of multiple overlapping failures and of the systems designed to prevent and punish them.
+
+**On the Greek judicial system:** The investigation has demonstrated the vulnerability of Greek prosecutorial independence to political influence. The removal of a key prosecutor under suspicious circumstances, the rushed review of a massive case file, the exclusion of corporate manslaughter charges, and the failure to summon senior ministry officials all point to a system in which the pursuit of justice is constrained by the same political forces that enabled the disaster.
+
+**On austerity and public safety:** Tempi is the most dramatic illustration to date of the human cost of fiscal austerity applied to critical infrastructure. The Troika-imposed cuts that hollowed out OSE's workforce, defunded maintenance, and forced a fire-sale privatisation that created the conditions in which a single stationmaster's error could kill fifty-seven people.
+
+**On ministerial accountability:** Article 86 of the Greek Constitution, as currently applied, creates a de facto system of political impunity. When the governing parliamentary majority can archive criminal files forwarded by the European Public Prosecutor's Office, elect the official accused of concealing those files to the Presidency, and package accountability reform with unrelated constitutional amendments, the constitutional framework functions not as a safeguard, but as a shield.
+
+**On the rule of law in the EU periphery:** The European Parliament's February 2024 resolution, the Commission's infringement proceedings, and EPPO's frustrated investigations collectively reveal the limitations of EU oversight when a member state's domestic institutions are unwilling to hold themselves accountable. The Tempi case has been explicitly linked by Human Rights Watch and the European Parliament to broader rule-of-law concerns in Greece.
+
+**On civil society:** The Association of Tempi Victims 2023 represents an unprecedented phenomenon in Greek public life. When state institutions failed, civil society filled the void. But the Association's internal crisis in January 2026 also demonstrates the fragility of such movements when their leaders move toward party politics.
+
+**On European oversight:** EPPO's investigation was substantive and well-directed, but was structurally blocked by constitutional provisions the EU regulation was not designed to override. The gap between European rhetorical commitment to rule of law and the actual tools available to enforce it is starkly visible in the Tempi case.
+
+The trial beginning on 23 March 2026 will test whether the Greek judicial system can deliver accountability where the political system has not. For the families of the fifty-seven, and for a Greek public that has demonstrated extraordinary civic engagement, the stakes could not be higher.
+
+## 12. The fifty-seven victims
+
+![](picture-14.jpg){.tall fig-alt="A banner with portraits of the victims and the words: the souls of the train."}
+
+The following list of the fifty-seven victims is compiled from Greek-language newspaper reports and cross-referenced with the forensic identification record. Fifty-six victims were identified; the body of one victim, Erietta, was never recovered. The list is presented in order of age as of 28 February 2023.
+
+[![](picture-15.png){fig-alt="In memoriam: the names and ages of the 57 victims of the Tempi railway disaster, 28 February 2023."}](picture-15.png)
+
+*\* Age notation: Frantzeska Beza is listed as 20 years of age based on the forensic identification record used throughout this report. Some first-anniversary journalistic sources cite her age as 23. This discrepancy has not been resolved in the primary source record and requires reconciliation. See Appendix A for details.*
+
+![](picture-16.jpg){fig-alt="Candles, flowers and portraits of victims on black suitcases."}
+
+## Note
+
+The article aims to provide an overview and a thorough status on the three-years-day of the Tempi Railway disaster.
+
+I generated the data and the information for my own use, and I used articles, images and personal notes from my archives and have been using Anthopic's Claude to brainstorm and synthesise the material.
+
+The images for illustration art partly my own, partly taken from mainstream media like Balkan Insight, Kathimerini, To Vima and Guardian.
+
+It is my hope that the article might be informative and provide a structure on the many aspects of the disaster and the aftermath.
+
+First and last, it is dedicated to the 57 humans who lost their lives on that night three years ago - and to their near and dear ones, families and friends.
+
+May they Rest In Peace and eternal Power
