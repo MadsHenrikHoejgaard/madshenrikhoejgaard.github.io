@@ -9,7 +9,7 @@ image-alt: "Black and white photograph of a woman with long fair hair sitting by
 linkedin: "https://www.linkedin.com/pulse/paola-revenioti-19582026-mads-henrik-h%C3%B8jgaard-0gg7e/"
 ---
 
-![](opening.jpg){fig-alt="Black and white photograph of a woman with long fair hair sitting by the water."}
+![Paola Revenioti. (Source: enikos.gr)](opening.jpg){fig-alt="Black and white photograph of a woman with long fair hair sitting by the water."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/paola-revenioti-19582026-mads-henrik-h%C3%B8jgaard-0gg7e/) on 10 July 2026.

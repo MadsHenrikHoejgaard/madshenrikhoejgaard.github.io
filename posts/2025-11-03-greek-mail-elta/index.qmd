@@ -31,7 +31,7 @@ High USO Cost Vulnerability in the unique Geography of Greece, with its concentr
 - **Competitive Segmentation:** The Greek postal market is expanding dynamically, reaching total revenues of €729 million in 2023. However, ELTA captures only 15% of this total market revenue, despite holding 46% of the total volume of postal items (primarily low-value letters). Commercial competitors (couriers) overwhelmingly dominate the lucrative high-value parcel segment, commanding 83% of total industry revenue.
 - **Restructuring:** HCAP’s management initiated deep structural reforms, leading to the **closure of 143 stores nationwide in 2023**. The latest, contentious overhaul, becoming effective from November 2025 sees the sudden **suspension of operations at an additional 204 branches**.
 
-![](picture-2.jpg){fig-alt="Yellow sorting robots on the floor of a parcel centre."}
+![Sorting robots at ELTA Courier. (Source: Mad.gr, 2 September 2021)](picture-2.jpg){fig-alt="Yellow sorting robots on the floor of a parcel centre."}
 
 ## A Sudden Silence in Towns and Villages
 
@@ -41,7 +41,7 @@ The impact has fallen heaviest on rural areas, older residents, low-income house
 
 The overhaul has ignited a fierce debate, challenging the official narrative of necessary modernization against the stark reality of its severe social consequences. Mayors warn that stripping essential public services from the countryside will accelerate migration to major cities.
 
-![](picture-3.jpg){.tall fig-alt="A white arcaded post office building."}
+![The post office in Skala, Patmos, 2007. (Photo: [Dantadd/Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Post_office_in_Skala_Patmos.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/))](picture-3.jpg){.tall fig-alt="A white arcaded post office building."}
 
 ------------------------------------------------------------------------
 
