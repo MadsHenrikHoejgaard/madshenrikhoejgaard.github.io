@@ -9,7 +9,7 @@ image-alt: "Road signs in Athens pointing to Piraeus, Syntagma, Plaka and the Ac
 linkedin: "https://www.linkedin.com/pulse/political-turmoil-greece-rifts-syriza-nea-demokratia-h%C3%B8jgaard-ubblf/"
 ---
 
-![](opening.jpg){fig-alt="Road signs in Athens pointing to Piraeus, Syntagma, Plaka and the Acropolis."}
+![Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="Road signs in Athens pointing to Piraeus, Syntagma, Plaka and the Acropolis."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/political-turmoil-greece-rifts-syriza-nea-demokratia-h%C3%B8jgaard-ubblf/) on 25 November 2024.
@@ -55,6 +55,6 @@ Overall, the current political climate in Greece is characterized by uncertainty
 
 \
 
-![Athens. Personal photo](picture-1.jpg){fig-alt="The Acropolis walls above the rooftops under crossing tram wires."}
+![Athens. Photo: Mads Henrik Højgaard](picture-1.jpg){fig-alt="The Acropolis walls above the rooftops under crossing tram wires."}
 
 \

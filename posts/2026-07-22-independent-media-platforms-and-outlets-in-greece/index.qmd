@@ -9,7 +9,7 @@ image-alt: "Greek newspapers hung side by side at a kiosk, held down by stones."
 linkedin: "https://www.linkedin.com/pulse/independent-media-platforms-outlets-greece-working-list-h%C3%B8jgaard-rsm5e/"
 ---
 
-![(Athens. Exarcheia. Personal photo)](opening.jpg){fig-alt="Greek newspapers hung side by side at a kiosk, held down by stones."}
+![(Athens. Exarcheia. Photo: Mads Henrik Højgaard)](opening.jpg){fig-alt="Greek newspapers hung side by side at a kiosk, held down by stones."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/independent-media-platforms-outlets-greece-working-list-h%C3%B8jgaard-rsm5e/) on 22 July 2026.
@@ -149,6 +149,6 @@ The order used for the list is not a prioritization.
 
 **Always be most welcome to contact me with new inspiration, additional information and knowledge. Consider the list above as a work in progress, aiming to be inclusive and based on my personal curiosity and experience.**
 
-![(Athens. Ambelokipi. Personal photo)](picture-1.jpg){fig-alt="A man looking at second-hand books at a street stall in Athens."}
+![(Athens. Ambelokipi. Photo: Mads Henrik Højgaard)](picture-1.jpg){fig-alt="A man looking at second-hand books at a street stall in Athens."}
 
 \

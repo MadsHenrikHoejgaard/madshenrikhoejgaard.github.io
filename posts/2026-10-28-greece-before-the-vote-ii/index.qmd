@@ -9,7 +9,7 @@ image-alt: "Steps and a palm tree in Athens, with graffiti reading: Don't be a s
 linkedin: "https://www.linkedin.com/pulse/greece-before-vote-ii-different-settlement-mads-henrik-h%C3%B8jgaard-fcsse/"
 ---
 
-![Athens. Personal photo](opening.jpg){fig-alt="Steps and a palm tree in Athens, with graffiti reading: Don't be a slave to the system."}
+![Athens. Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="Steps and a palm tree in Athens, with graffiti reading: Don't be a slave to the system."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/greece-before-vote-ii-different-settlement-mads-henrik-h%C3%B8jgaard-fcsse/) on 28 October 2026.

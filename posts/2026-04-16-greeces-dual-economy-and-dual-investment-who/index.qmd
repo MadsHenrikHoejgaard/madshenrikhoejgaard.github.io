@@ -9,7 +9,7 @@ image-alt: "Rooftops of Athens apartment blocks with water tanks and aerials und
 linkedin: "https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e/"
 ---
 
-![Athens. Personal photo](opening.jpg){fig-alt="Rooftops of Athens apartment blocks with water tanks and aerials under a cloudy sky."}
+![Athens. Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="Rooftops of Athens apartment blocks with water tanks and aerials under a cloudy sky."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e/) on 16 April 2026.
@@ -130,7 +130,7 @@ Fixing this does not require rejecting growth or foreign investment. It requires
 
 The numbers are good. For some people. The question worth asking, insistently, is which people, and at whose cost.
 
-![Athens. Personal photo.](picture-7.jpg){fig-alt="View over the dense city of Athens, with the marble Panathenaic Stadium in the foreground."}
+![Athens. Photo: Mads Henrik Højgaard.](picture-7.jpg){fig-alt="View over the dense city of Athens, with the marble Panathenaic Stadium in the foreground."}
 
 ------------------------------------------------------------------------
 

@@ -9,7 +9,7 @@ image-alt: "Older men around a table with a board game under trees in a park."
 linkedin: "https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f/"
 ---
 
-![A community of seniors meeting for a game of Tavli in Exarcheia, Athens. Personal photo.](opening.jpg){fig-alt="Older men around a table with a board game under trees in a park."}
+![A community of seniors meeting for a game of Tavli in Exarcheia, Athens. Photo: Mads Henrik Højgaard.](opening.jpg){fig-alt="Older men around a table with a board game under trees in a park."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f/) on 11 June 2026.
@@ -265,6 +265,6 @@ World Bank (2025) *Worldwide Governance Indicators: Rule of Law, Greece*. Washin
 
 Vettas, N., Danchev, S., Gatopoulos, G., Kalavrezou, N., Mavropoulos, A. and Pavlou, G. (2026) *Inequality in Greece: 2004–2021*. Country Studies: Inequalities in Europe and North America, a parallel study to the IFS Deaton Review. London: Institute for Fiscal Studies.
 
-![Street Vendor. Below the Acropolis Museum, Makriyianni, Athens. Personal photo.](picture-11.jpg){fig-alt="A street vendor behind a green cart below the Acropolis Museum."}
+![Street Vendor. Below the Acropolis Museum, Makriyianni, Athens. Photo: Mads Henrik Højgaard.](picture-11.jpg){fig-alt="A street vendor behind a green cart below the Acropolis Museum."}
 
 \

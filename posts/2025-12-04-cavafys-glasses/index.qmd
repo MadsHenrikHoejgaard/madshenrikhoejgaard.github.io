@@ -9,7 +9,7 @@ image-alt: "Drawn portrait of Cavafy with round glasses, with handwritten Greek 
 linkedin: "https://www.linkedin.com/pulse/cavafys-glasses-self-lens-journey-mads-henrik-h%C3%B8jgaard-mvtmf/"
 ---
 
-![Portrait of Constantine Cavafy by Giorgos Ioannou (Γιώργος Ιωάννου). Cavafy Archive, Athens. Personal photo](opening.jpg){fig-alt="Drawn portrait of Cavafy with round glasses, with handwritten Greek verse around his head."}
+![Portrait of Constantine Cavafy by Giorgos Ioannou (Γιώργος Ιωάννου). Cavafy Archive, Athens. Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="Drawn portrait of Cavafy with round glasses, with handwritten Greek verse around his head."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/cavafys-glasses-self-lens-journey-mads-henrik-h%C3%B8jgaard-mvtmf/) on 4 December 2025.
@@ -37,7 +37,7 @@ As you set out for Ithaka hope your road is a long one, full of adventure, full 
 
 The poem is about the journey towards Ithaka. Not about the self being located there - "She has nothing left to give you now" - but about that development from noone to someone along the travel, about letting the self mature and emerge.
 
-![Woodcut portrait of Constantine Cavafy by A Tassos (Anastasios Alevizos). Cavafy Archive, Athens. Personal photo](picture-1.jpg){.tall fig-alt="Black and white woodcut portrait of Cavafy in glasses and scarf."}
+![Woodcut portrait of Constantine Cavafy by A Tassos (Anastasios Alevizos). Cavafy Archive, Athens. Photo: Mads Henrik Højgaard](picture-1.jpg){.tall fig-alt="Black and white woodcut portrait of Cavafy in glasses and scarf."}
 
 In 1910, a year before writing Ithaka, Cavafy had written another poem, "The City", that at a distance seems to be about a much different theme:
 
@@ -45,7 +45,7 @@ You said: “I’ll go to another country, go to another shore, find another cit
 
 In this wiev, the self is portrayed as a static, inescapable burden. Here, travelling is futile because the self is not changed or bound by geography, but by its own history. The place where you must seek the self is not on your travel to some place far away, but right where you stand. If the narrator would ever try to go search for himself somewhere, he would be bound to take exactly himself to that place. In "Ithaka", high spirits and thoughts ensures that "things like that \[monsters\]" will not be found on your way. You realise that you are the source of both your monsters and your treasures. In "The City", a ruined spirit ensures that you will "always end up in this city" regardless of where you travel. In both the poems though, the external world is a projection of the internal spirit.
 
-![Constantine Cavafy's glasses. Cavafy Archive, Athens. Personal photo](picture-2.jpg){fig-alt="Round tortoiseshell glasses on a black background."}
+![Constantine Cavafy's glasses. Cavafy Archive, Athens. Photo: Mads Henrik Højgaard](picture-2.jpg){fig-alt="Round tortoiseshell glasses on a black background."}
 
 At a display at the Cavafy Archive in Athens, Cavafy's characteristic glasses are exhibited. And the glasses becomes in itself an image of how to approach the search for the self. The self in Cavafy’s poetry is like a pair of glasses that can not be removed. In "The City," the lenses are cracked and dark; no matter how beautiful the new landscape you travel to is, it will look broken because the glass itself is broken. The self is an entrapment. In "Ithaka," you are taught that polishing those lenses through learning and sensory experience is the only way to see the world clearly, realizing eventually that the clarity came from the care you took with the glasses, not the destination you were looking at. The self becomes an expansion. Our experience of our self and of the world is determined not by the destination, but by the inner condition that we are carrying with us. We do not create a reality, but we are carrying it within us.
 
@@ -53,7 +53,7 @@ In more everyday terms, it means that we can still take time out of our everyday
 
 To let Robert Penn Warren have some of the final words, the self might well be the result of “a thousand actions, large and small", but actions that might be performed anywhere, in our everyday life, at a retreat far away, with our close ones at home - or hiking a mountain at the other end of the world. It is all about the way we see, experience and take in.
 
-![The Self at life's end. Death mask of Constantine Cavafy. Cavafy Archive, Athens. Personal photo.](picture-3.jpg){.tall fig-alt="White plaster death mask of Cavafy on a black background."}
+![The Self at life's end. Death mask of Constantine Cavafy. Cavafy Archive, Athens. Photo: Mads Henrik Højgaard.](picture-3.jpg){.tall fig-alt="White plaster death mask of Cavafy on a black background."}
 
 ## Further reading
 

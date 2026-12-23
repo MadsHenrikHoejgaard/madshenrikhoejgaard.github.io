@@ -10,7 +10,7 @@ image-alt: "A Greek flag and a drone in the sky, seen through a hole in a banner
 linkedin: "https://www.linkedin.com/pulse/panos-routsis-hunger-strike-mads-henrik-h%C3%B8jgaard-2thnf/"
 ---
 
-![Drone seen above the Greek Parliament in Athens through a hole in the banner at the day of the solidarity demonstration.](opening.jpg){fig-alt="A Greek flag and a drone in the sky, seen through a hole in a banner."}
+![Drone seen above the Greek Parliament in Athens through a hole in the banner at the day of the solidarity demonstration. Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="A Greek flag and a drone in the sky, seen through a hole in a banner."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/panos-routsis-hunger-strike-mads-henrik-h%C3%B8jgaard-2thnf/) on 9 October 2025.
@@ -20,7 +20,7 @@ First published [on LinkedIn](https://www.linkedin.com/pulse/panos-routsis-hunge
 
 **A Personal Vigil in the Heart of Athens**
 
-!["Justice will not come on its own. It has no feet. We will lift it on our shoulders, and we will bring it" (Nikos Kazantzakis)](picture-1.jpg){fig-alt="A tent by Syntagma Square with a handwritten quotation by Kazantzakis."}
+!["Justice will not come on its own. It has no feet. We will lift it on our shoulders, and we will bring it" (Nikos Kazantzakis). Photo: Mads Henrik Højgaard](picture-1.jpg){fig-alt="A tent by Syntagma Square with a handwritten quotation by Kazantzakis."}
 
 I have followed the story of Panos Routsis from the beginning, but following it on a screen is one thing; witnessing it is another. For the last weeks, I have been standing on and passing Syntagma Square, the pulsating heart of Athens, watching the quiet, determined hunger strike he held just outside the Greek Parliament. Right besides the Tomb of the Unknown Soldier and the ever-present Evzones, the presidential guard and at the same time a strong symbol of the state.
 
@@ -28,7 +28,7 @@ This case for me has become deeply personal, encapsulating so many of the issues
 
 **The Unthinkable Demand: "I Don't Even Know What I've Buried"**
 
-![Outside the vigil in front of the Parliament](picture-2.jpg){fig-alt="A banner reading I have no oxygen, with a drawn train and portraits of the victims."}
+![Outside the vigil in front of the Parliament. Photo: Mads Henrik Højgaard](picture-2.jpg){fig-alt="A banner reading I have no oxygen, with a drawn train and portraits of the victims."}
 
 At the center of this national drama is Panos Routsis, father of 22-year-old Denis, who was killed in the catastrophic Tempi rail disaster. His demand was as simple as it was harrowing, the exhumation of his son's body. He sought not only to verify the identity of the remains but, crucially, to conduct toxicological tests to determine the exact cause of death. This request stemmed from a deep suspicion shared by many families, that the victims did not die from the impact of the crash, but from the massive fire that followed, raising urgent questions about the cargo the train was carrying.
 
@@ -38,7 +38,7 @@ This was not a political maneuver; it was the plea of a grieving parent to know 
 
 **The Wall of Indifference and the government Propaganda Machine**
 
-![From the solidarity demonstration at Syntagma](picture-3.jpg){fig-alt="Silhouettes of a crowd in front of the lit Parliament at night."}
+![From the solidarity demonstration at Syntagma. Photo: Mads Henrik Højgaard](picture-3.jpg){fig-alt="Silhouettes of a crowd in front of the lit Parliament at night."}
 
 The initial response from the government and the judiciary was a wall of bureaucratic indifference. Authorities denied the requests of four families with a series of contradictory excuses, claiming that Routsis "'did not submit a request' or that 'requests were submitted to non-competent authorities' or 'exhumation was not possible' or that such a request was unacceptable." The government spokesman, Pavlos Marinakis, while offering words of sympathy, insisted the matter lay "solely with the judiciary."
 
@@ -48,7 +48,7 @@ As Panos Routsis began his hunger strike and his vigil drew national attention, 
 
 **Society's Conscience Awakens**
 
-![Solidarity demonstration at Syntagma.](picture-4.jpg){.tall fig-alt="A poster on a lamp post about the hunger strike, with the Parliament behind."}
+![Solidarity demonstration at Syntagma. Photo: Mads Henrik Højgaard](picture-4.jpg){.tall fig-alt="A poster on a lamp post about the hunger strike, with the Parliament behind."}
 
 Against this official narrative of denial and defamation, a strong wave of public solidarity arose. The conscience of society, watching a father starve himself for a basic truth, was awakened. The acts of support were diverse, spontaneous, and deeply moving.
 
@@ -58,7 +58,7 @@ In this moment, a painful classical parallel came to mind. In Homer's *Iliad*, K
 
 **The System Cracks From Within**
 
-![The Greek police protecting the people against themselves at the Parliament in Athens](picture-5.jpg){fig-alt="Police officers standing between the columns of the Parliament."}
+![The Greek police protecting the people against themselves at the Parliament in Athens. Photo: Mads Henrik Højgaard](picture-5.jpg){fig-alt="Police officers standing between the columns of the Parliament."}
 
 The turning point came when the official wall of silence began to crumble, not from external pressure alone, but from within the ruling Nea Demokratia party itself. As public outrage grew, senior politicians broke ranks to publicly support Routsis' demand, exposing deep rifts and rivalries within the government.
 
@@ -76,7 +76,7 @@ This outcome was far more than a personal victory for one family. It was a power
 
 **Conclusion: The Unanswered Question**
 
-![The names of the dead at the Tempi railway crash.](picture-6.jpg){.tall width=398 fig-alt="A long list of the names of the dead."}
+![The names of the dead at the Tempi railway crash. Photo: Mads Henrik Højgaard](picture-6.jpg){.tall width=398 fig-alt="A long list of the names of the dead."}
 
 The solitary vigil of Panos Routsis began as an act of profound personal grief and was transformed into a national symbol of the fight for truth and accountability. His victory was not just that he received an order for an exhumation, but that he reminded an entire nation of its power and its conscience.
 
@@ -84,6 +84,6 @@ The state did not grant this right out of compassion; it was shamed into it. The
 
 I feel relieved on behalf of Panos Routsis who might well have lost his life from the hunger strike. And taking part in the support and the demonstrations at the site of the vigil at Syntagma has been a profoundly moving personal experience. Yet it is still painfully clear that the investigation into the causes and the responsibility for the tragedy at Tempi still has way to go, and for me with a deep-seated doubt about whether the full picture will ever become clear and whether the grieving families will ever get justice.
 
-!["Justice for all who lost their children so unfairly" Childrens' drawing a the Syntagma vigil.](picture-7.jpg){fig-alt="A child's drawing of hearts as balloons above small figures, with a text in Greek."}
+!["Justice for all who lost their children so unfairly" Children's drawing at the Syntagma vigil. Photo: Mads Henrik Højgaard](picture-7.jpg){fig-alt="A child's drawing of hearts as balloons above small figures, with a text in Greek."}
 
 \

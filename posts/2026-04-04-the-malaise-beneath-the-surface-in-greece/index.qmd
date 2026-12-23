@@ -9,7 +9,7 @@ image-alt: "The Greek flag above the lit pediment of the Parliament at night."
 linkedin: "https://www.linkedin.com/pulse/malaise-beneath-surface-greece-convergence-crises-h%C3%B8jgaard-upwfe/"
 ---
 
-![](opening.jpg){fig-alt="The Greek flag above the lit pediment of the Parliament at night."}
+![Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="The Greek flag above the lit pediment of the Parliament at night."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/malaise-beneath-surface-greece-convergence-crises-h%C3%B8jgaard-upwfe/) on 4 April 2026.
@@ -25,7 +25,7 @@ The Mitsotakis government faces its most severe period of political exposure sin
 
 ## The Tempi trial opens amid unresolved forensic questions
 
-![](picture-2.jpg){fig-alt="A banner reading I have no oxygen, with a drawn train and portraits of the victims."}
+![Photo: Mads Henrik Højgaard](picture-2.jpg){fig-alt="A banner reading I have no oxygen, with a drawn train and portraits of the victims."}
 
 The criminal trial for Greece's deadliest rail disaster, a head-on collision on February 28, 2023, that killed 57 people, mostly university students, began on March 23, 2026, at a converted conference center at the University of Thessaly in Larissa. It immediately adjourned amid chaotic conditions. Overcrowding, non-functioning microphones, flickering lights, and families unable to find seats. The trial resumed on April 1 under enhanced security with separate entrances for defendants and victims' families. The next session was scheduled for after the Orthodox Easter.
 
@@ -181,7 +181,7 @@ The novel dimension is the simultaneity and European entanglement of these crise
 
 The critical variable for the months ahead is whether these external accountability mechanisms, in particular the EPPO's continuing investigation, can compensate for the weaknesses in Greece's domestic institutional safeguards, or whether the structural advantages of a fragmented opposition and constitutional protections for ministers will continue to insulate and protect the governing party from the full consequences of what amounts to the most concentrated period of institutional scandal in Greece's post-dictatorship history.
 
-![](picture-11.jpg){.tall width=692 fig-alt="Mural of praying hands, upside down, on the side of a building."}
+![Photo: Mads Henrik Højgaard](picture-11.jpg){.tall width=692 fig-alt="Mural of praying hands, upside down, on the side of a building."}
 
 ## Abbrevations
 

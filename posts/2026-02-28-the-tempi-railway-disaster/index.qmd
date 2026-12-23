@@ -10,7 +10,7 @@ image-alt: "Hands holding a poster with the names and ages of the victims and th
 linkedin: "https://www.linkedin.com/pulse/tempi-railway-disaster-three-years-grief-struggle-h%C3%B8jgaard-cb0of/"
 ---
 
-![](opening.jpg){fig-alt="Hands holding a poster with the names and ages of the victims and the words: we do not forget you."}
+![Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="Hands holding a poster with the names and ages of the victims and the words: we do not forget you."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/tempi-railway-disaster-three-years-grief-struggle-h%C3%B8jgaard-cb0of/) on 28 February 2026.
@@ -18,7 +18,7 @@ First published [on LinkedIn](https://www.linkedin.com/pulse/tempi-railway-disas
 
 ***A tribute to the victims and their near and dear ones on the occasion of the third anniversary***
 
-![](picture-1.jpg){fig-alt="A man sitting on the ground beside candles, flowers and portraits of victims."}
+![Photo: Mads Henrik Højgaard](picture-1.jpg){fig-alt="A man sitting on the ground beside candles, flowers and portraits of victims."}
 
 ## 1. A head-on collision that shattered a nation
 
@@ -30,7 +30,7 @@ What followed the collision compounded the horror. Contact with traction current
 
 Within hours, the disaster became a defining political event. The government declared three days of national mourning. Transport Minister Kostas Karamanlis resigned, calling his departure "a minimum sign of respect," though he would stand for re-election with Nea Demokratia just months later and win his seat back. Prime Minister Kyriakos Mitsotakis initially characterised the disaster as "tragic human error", a framing that would fuel public fury for years to come. Protests erupted across Greece within twenty-four hours, growing into what many analysts consider the largest sustained protest movement in the country's modern history, with cumulative participation estimated at over 2.5 million people across 2023–2025.
 
-![](picture-2.jpg){fig-alt="A crowd with a banner about having no oxygen, in front of the Parliament."}
+![Photo: Mads Henrik Højgaard](picture-2.jpg){fig-alt="A crowd with a banner about having no oxygen, in front of the Parliament."}
 
 ## 2. A three-year investigation marked by delays and doubt
 
@@ -118,7 +118,7 @@ The government survived two no-confidence votes: 159–141 on 28 March 2024 (fol
 
 ## 5. The human dimension: families who refused to be silenced
 
-![](picture-6.jpg){.tall fig-alt="Names of the victims written on the ground in front of the Parliament at night, with candles."}
+![Photo: Mads Henrik Højgaard](picture-6.jpg){.tall fig-alt="Names of the victims written on the ground in front of the Parliament at night, with candles."}
 
 ### Panos Routsis's hunger strike
 
@@ -138,7 +138,7 @@ The investigative record and public advocacy have focused overwhelmingly on Gree
 
 Former PM Antonis Samaras, expelled from Nea Demokratia in November 2024 for criticising the government on unrelated matters, publicly backed the families' exhumation demands. His own daughter, Lena Samaras, died on 7 August 2025 at age 34 from cardiac arrest following epileptic seizures. Her death is unrelated to the train crash but deeply personal. During the Routsis hunger strike, Samaras called the granting of exhumation permission "a fundamental human right."
 
-![](picture-7.jpg){.tall fig-alt="A person holding a sign in Greek: Marthi, I love you."}
+![Photo: Mads Henrik Højgaard](picture-7.jpg){.tall fig-alt="A person holding a sign in Greek: Marthi, I love you."}
 
 ## 6. The Association that became a national conscience
 
@@ -238,7 +238,7 @@ Key evidentiary issues remain contested. Eleven minutes of audio recordings betw
 
 ## 11. What Tempi reveals about Greece, Europe, and the price of impunity
 
-![](picture-13.jpg){fig-alt="Memorial by the railway line with portraits, small shrines and banners."}
+![Photo: Mads Henrik Højgaard](picture-13.jpg){fig-alt="Memorial by the railway line with portraits, small shrines and banners."}
 
 Three years after fifty-seven people died on a train that should never have been allowed onto the wrong track, the Tempi disaster stands as a comprehensive indictment of multiple overlapping failures and of the systems designed to prevent and punish them.
 

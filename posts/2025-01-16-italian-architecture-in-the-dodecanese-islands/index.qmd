@@ -10,7 +10,7 @@ image-alt: "Rounded yellow cinema building in Lakki against dark clouds."
 linkedin: "https://www.linkedin.com/pulse/italian-architecture-dodecanese-islands-1912-1947-h%C3%B8jgaard-hodof/"
 ---
 
-![The Cinema. Lakki, Leros](opening.jpg){fig-alt="Rounded yellow cinema building in Lakki against dark clouds."}
+![The Cinema. Lakki, Leros. Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="Rounded yellow cinema building in Lakki against dark clouds."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/italian-architecture-dodecanese-islands-1912-1947-h%C3%B8jgaard-hodof/) on 16 January 2025.
@@ -20,7 +20,7 @@ The Dodecanese islands, an archipelago of twelve major islands and numerous smal
 
 \
 
-![Kos. Municipal School](picture-1.jpg){.tall fig-alt="White school building in Kos with blue arched doors and three pointed gables."}
+![Kos. Municipal School. Photo: Mads Henrik Højgaard](picture-1.jpg){.tall fig-alt="White school building in Kos with blue arched doors and three pointed gables."}
 
 ## The Dodecanese Islands: A Historical Overview
 
@@ -32,7 +32,7 @@ The Italian occupation lasted until the end of World War II, a period marked by 
 
 \
 
-![Kos. Agnus Dei Catholic Church](picture-2.jpg){fig-alt="Rounded church front in Kos with a stone portal and cross."}
+![Kos. Agnus Dei Catholic Church. Photo: Mads Henrik Højgaard](picture-2.jpg){fig-alt="Rounded church front in Kos with a stone portal and cross."}
 
 ### Italian Architectural Styles of the Early 20th Century
 
@@ -44,7 +44,7 @@ Alongside these modernist trends, Neoclassicism continued to hold sway, drawing 
 
 \
 
-![Kalymnos](picture-3.jpg){fig-alt="Harbour in Kalymnos with boats and two domed buildings."}
+![Kalymnos. Photo: Mads Henrik Højgaard](picture-3.jpg){fig-alt="Harbour in Kalymnos with boats and two domed buildings."}
 
 ## Italian Architectural Influences in the Dodecanese
 
@@ -63,7 +63,7 @@ This eclectic mix of styles resulted in a unique architectural vocabulary that d
 
 \
 
-![Albergo Gelsomino, Kos](picture-4.jpg){fig-alt="White former hotel in Kos with three pointed gables."}
+![Albergo Gelsomino, Kos. Photo: Mads Henrik Højgaard](picture-4.jpg){fig-alt="White former hotel in Kos with three pointed gables."}
 
 ## Urban Planning during the Italian Occupation
 
@@ -87,7 +87,7 @@ However, the Italian urban planning legacy is also intertwined with the complexi
 
 \
 
-![Leros. The old Psychiatric Hospital](picture-7.jpg){fig-alt="The long, derelict front of the old psychiatric hospital in Leros."}
+![Leros. The old Psychiatric Hospital. Photo: Mads Henrik Højgaard](picture-7.jpg){fig-alt="The long, derelict front of the old psychiatric hospital in Leros."}
 
 ### Notable Buildings and Structures
 
@@ -99,7 +99,7 @@ These are just a few examples of the diverse range of buildings and structures e
 
 \
 
-![Kos. Government House](picture-9.jpg){fig-alt="The Government House in Kos with battlements and a clock tower."}
+![Kos. Government House. Photo: Mads Henrik Højgaard](picture-9.jpg){fig-alt="The Government House in Kos with battlements and a clock tower."}
 
 \
 
@@ -113,7 +113,7 @@ The Italian occupation also saw the arrival of Italian colonists to the Dodecane
 
 \
 
-![Kos. Italian cemetery, Agnus Dei Catholic Church](picture-10.jpg){fig-alt="Old gravestones and crosses against a white wall in Kos."}
+![Kos. Italian cemetery, Agnus Dei Catholic Church. Photo: Mads Henrik Højgaard](picture-10.jpg){fig-alt="Old gravestones and crosses against a white wall in Kos."}
 
 ## Impact of Italian Architecture
 
@@ -125,7 +125,7 @@ The Italian interventions marked a significant departure from the traditional ve
 
 \
 
-![Kos. The Egli Building (1935)](picture-11.jpg){fig-alt="Square stone clock tower of the Egli building in Kos."}
+![Kos. The Egli Building (1935). Photo: Mads Henrik Højgaard](picture-11.jpg){fig-alt="Square stone clock tower of the Egli building in Kos."}
 
 ### Preservation and Current State
 
@@ -137,7 +137,7 @@ Restoration and preservation efforts have been undertaken, particularly in Lakki
 
 \
 
-![Leros, Lakki. The Circular market hall](picture-12.jpg){fig-alt="The low, curved market hall in Lakki."}
+![Leros, Lakki. The Circular market hall. Photo: Mads Henrik Højgaard](picture-12.jpg){fig-alt="The low, curved market hall in Lakki."}
 
 ## Architectural Guide to Kos and Leros
 
@@ -152,15 +152,15 @@ For those interested in exploring the Italian architectural heritage of the Dode
 
 \
 
-![Kos. Town Hall](picture-13.jpg){fig-alt="The Town Hall in Kos with battlements and flags."}
+![Kos. Town Hall. Photo: Mads Henrik Højgaard](picture-13.jpg){fig-alt="The Town Hall in Kos with battlements and flags."}
 
 \
 
-![Kos. Archaeological Museum](picture-14.jpg){fig-alt="The Archaeological Museum in Kos with a columned balcony and Greek flag."}
+![Kos. Archaeological Museum. Photo: Mads Henrik Højgaard](picture-14.jpg){fig-alt="The Archaeological Museum in Kos with a columned balcony and Greek flag."}
 
 \
 
-![Kos. Orfeas Cinema. The Egli Building](picture-15.jpg){fig-alt="Rounded balcony above the sign of the Orfeas cinema in Kos."}
+![Kos. Orfeas Cinema. The Egli Building. Photo: Mads Henrik Højgaard](picture-15.jpg){fig-alt="Rounded balcony above the sign of the Orfeas cinema in Kos."}
 
 ### Leros:
 
@@ -171,11 +171,11 @@ For those interested in exploring the Italian architectural heritage of the Dode
 
 \
 
-![Leros, Lakki. Elementary School](picture-16.jpg){.tall fig-alt="Row of arches at the elementary school in Lakki."}
+![Leros, Lakki. Elementary School. Photo: Mads Henrik Højgaard](picture-16.jpg){.tall fig-alt="Row of arches at the elementary school in Lakki."}
 
 \
 
-![Leros, Lakki. Church of Saint Nicholas](picture-17.jpg){.tall fig-alt="The church of Saint Nicholas in Lakki with a tall open bell tower."}
+![Leros, Lakki. Church of Saint Nicholas. Photo: Mads Henrik Højgaard](picture-17.jpg){.tall fig-alt="The church of Saint Nicholas in Lakki with a tall open bell tower."}
 
 When exploring these sites, pay attention to the following characteristic details of Italian architecture in the Dodecanese:
 
@@ -189,7 +189,7 @@ By exploring these sites and observing these details, one can gain a deeper appr
 
 \
 
-![Leros, Lakki. Clock Tower](picture-18.jpg){.tall fig-alt="The clock tower in Lakki beside the market hall."}
+![Leros, Lakki. Clock Tower. Photo: Mads Henrik Højgaard](picture-18.jpg){.tall fig-alt="The clock tower in Lakki beside the market hall."}
 
 ## Conclusion
 
@@ -201,7 +201,7 @@ Ongoing efforts to preserve and restore these significant structures ensure that
 
 \
 
-![Kos](picture-19.jpg){fig-alt="Yellow wall in Kos with a round barred window and a cat in a small round hole."}
+![Kos. Photo: Mads Henrik Højgaard](picture-19.jpg){fig-alt="Yellow wall in Kos with a round barred window and a cat in a small round hole."}
 
 \
 

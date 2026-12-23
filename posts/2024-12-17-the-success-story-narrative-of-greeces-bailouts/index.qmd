@@ -9,7 +9,7 @@ image-alt: "A small green three-wheeled truck loaded with scrap metal in an Athe
 linkedin: "https://www.linkedin.com/pulse/success-story-narrative-greeces-bailouts-discrepancy-between-1r68f/"
 ---
 
-![Athens. Personal photo](opening.jpg){fig-alt="A small green three-wheeled truck loaded with scrap metal in an Athens street."}
+![Athens. Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="A small green three-wheeled truck loaded with scrap metal in an Athens street."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/success-story-narrative-greeces-bailouts-discrepancy-between-1r68f/) on 17 December 2024.
@@ -59,6 +59,6 @@ In a landscape marked by splits and conflicts across the political spectrum, it 
 
 \
 
-![Athens. Personal photo](picture-2.jpg){fig-alt="A small truck full of cardboard in front of an old theatre in Athens."}
+![Athens. Photo: Mads Henrik Højgaard](picture-2.jpg){fig-alt="A small truck full of cardboard in front of an old theatre in Athens."}
 
 \

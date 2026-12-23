@@ -9,7 +9,7 @@ image-alt: "Greek newspapers hanging on a kiosk in Piraeus."
 linkedin: "https://www.linkedin.com/pulse/greece-before-winter-vote-situation-stands-mads-henrik-h%C3%B8jgaard-lo7oe/"
 ---
 
-![Piraeus. Personal photo](opening.jpg){fig-alt="Greek newspapers hanging on a kiosk in Piraeus."}
+![Piraeus. Photo: Mads Henrik Højgaard](opening.jpg){fig-alt="Greek newspapers hanging on a kiosk in Piraeus."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/greece-before-winter-vote-situation-stands-mads-henrik-h%C3%B8jgaard-lo7oe/) on 21 October 2026.

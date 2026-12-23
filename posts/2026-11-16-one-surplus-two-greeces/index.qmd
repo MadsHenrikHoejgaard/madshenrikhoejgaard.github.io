@@ -61,7 +61,7 @@ That structure is the result of the restructurings and of European lenders' deci
 
 ## The economy at street level
 
-![Athens, Syntagma metro station. Personal photo](picture-2.jpg){fig-alt="People queuing and sitting at the ticket machines in the Syntagma metro station."}
+![Athens, Syntagma metro station. Photo: Mads Henrik Højgaard](picture-2.jpg){fig-alt="People queuing and sitting at the ticket machines in the Syntagma metro station."}
 
 The WSJ is candid that the recovery has not restored what was lost. It puts GDP at 20% below its pre-crisis level. The European Commission's 2026 country report is a little kinder, putting real GDP almost 14% below its 2008 peak and income per head at 68.4% of the EU average. Either way, Eurostat's 2025 estimates leave Greece tied with Bulgaria for the lowest GDP per capita in the EU in purchasing power terms.
 

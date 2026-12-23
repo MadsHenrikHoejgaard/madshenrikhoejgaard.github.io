@@ -51,7 +51,7 @@ This is, in macroeconomic terms, a notable turnaround. But beneath these surface
 
 ------------------------------------------------------------------------
 
-![(Athens. Personal photo)](picture-1.jpg){fig-alt="People queuing at the ticket office of an Athens metro station."}
+![(Athens. Photo: Mads Henrik Højgaard)](picture-1.jpg){fig-alt="People queuing at the ticket office of an Athens metro station."}
 
 ## Living Standards: The Metrics Tell a Different Story
 
@@ -69,7 +69,7 @@ In other words, Greece’s fiscal figures are healing, but the social tissue is 
 
 ------------------------------------------------------------------------
 
-![(Athens. Personal photo)](picture-2.jpg){fig-alt="Bookshop shelves marked economics in Greek and English."}
+![(Athens. Photo: Mads Henrik Højgaard)](picture-2.jpg){fig-alt="Bookshop shelves marked economics in Greek and English."}
 
 ## The Wage-Cost Asymmetry: Statistical Breakdown
 
@@ -95,7 +95,7 @@ These figures and the structural distortion was illustrated to the point in a re
 
 ------------------------------------------------------------------------
 
-![(Athens. Bank of Greece. Personal photo)](picture-3.jpg){fig-alt="The Bank of Greece at night, with one person sitting alone by the entrance."}
+![(Athens. Bank of Greece. Photo: Mads Henrik Højgaard)](picture-3.jpg){fig-alt="The Bank of Greece at night, with one person sitting alone by the entrance."}
 
 ## Investment and Growth: A Dual Reality
 
@@ -115,7 +115,7 @@ OECD confirms: **"Greece’s investment profile remains asset-focused, not innov
 
 ------------------------------------------------------------------------
 
-![(Athens. Syntagma Metro. Personal photo)](picture-4.jpg){.tall fig-alt="Ticket gates and passengers in the Syntagma metro station, seen from above."}
+![(Athens. Syntagma Metro. Photo: Mads Henrik Højgaard)](picture-4.jpg){.tall fig-alt="Ticket gates and passengers in the Syntagma metro station, seen from above."}
 
 ## Labour Market: Quantity Over Quality
 
@@ -189,7 +189,7 @@ The Greek state may be solvent again. But society, for many, is still under stre
 
 ------------------------------------------------------------------------
 
-![(Athens. Personal photo)](picture-7.jpg){fig-alt="A dense sea of apartment blocks in Athens."}
+![(Athens. Photo: Mads Henrik Højgaard)](picture-7.jpg){fig-alt="A dense sea of apartment blocks in Athens."}
 
 **Mads Henrik Højgaard** *Project and change management. European & global affairs. Socioeconomic critique. MSc, Cand.soc.*
 
