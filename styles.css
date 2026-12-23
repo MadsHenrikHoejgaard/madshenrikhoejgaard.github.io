@@ -710,3 +710,6 @@ body.home header#title-block-header { display: none; }
 
 /* Long web addresses wrap instead of widening the page on a phone. */
 main p, main li, main td { overflow-wrap: anywhere; }
+
+/* Upright pictures do not fill the whole column on a computer. */
+main img.tall { max-width: min(100%, 34rem); height: auto; }
