@@ -1,0 +1,70 @@
+---
+title: "Cavafy’s Glasses: The Self is in the Lens, Not the Journey"
+description: "Literary essay on the Greek author Constantine Cavafy"
+date: 2025-12-04
+categories: [History, Literature]
+series: [portraits]
+image: opening.jpg
+image-alt: "Drawn portrait of Cavafy with round glasses, with handwritten Greek verse around his head."
+linkedin: "https://www.linkedin.com/pulse/cavafys-glasses-self-lens-journey-mads-henrik-h%C3%B8jgaard-mvtmf/"
+---
+
+![Portrait of Constantine Cavafy by Giorgos Ioannou (Γιώργος Ιωάννου). Cavafy Archive, Athens. Personal photo](opening.jpg){fig-alt="Drawn portrait of Cavafy with round glasses, with handwritten Greek verse around his head."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/cavafys-glasses-self-lens-journey-mads-henrik-h%C3%B8jgaard-mvtmf/) on 4 December 2025.
+:::
+
+An interesting article here in LinkedIn sparked my interest the other day:
+
+<https://www.linkedin.com/posts/kresten-schultz-jorgensen-3045145_odysseusvenderhjem-activity-7401132696929861634-NCpJ>
+
+Quoting the American poet Robert Penn Warren, the author argues that our selves are the result of our living, not found as a result of a travel for some magic location, where it might emerge or show itself in some lucky strike, but that the self is an entity inside us that is forged and evolving through our daily work facing our reality, the conflicts, the repetitions, in our errors, our accepts, our "yes" and "no"s.
+
+"As we live from day to day, our sense of personal identity seems to require no explanation. We simply “live” our selfhood. But the concept of the self, once scrutinized, is, as I am at least partially aware, enormously problematical."
+
+Digging deeper into the inspiration of Penn Warren, he claims that **poetry** can serve as a tool and as a help to gain a stronger clarity of that self:
+
+"Each of us must live his own life, assess his own world, and discover his own satisfactions — and dissatisfactions.
+
+... In the end, in the face of increasingly disintegrative forces in our society, poetry may affirm and reinforce the notion of the self. Though I hasten to say that the end of poetry is to be poetry, and that only insofar as it fulfills that end may it properly serve either diagnostic or therapeutic ends." (*Robert Penn Warren. From Democracy and Poetry, 1975*)
+
+In the LinkedIn article, the author is citing Homer's Odysseus as an example of a figure who starts out as a nobody, but through the struggles, losses and detours becomes a man, a human, a someone. And from Penn Warren, poetry and Odysseus, my mind jumped to another of my favourite poets, the Greek author Constantine Cavafy (Κωνσταντίνος Καβάφης) (1863-1933).
+
+Cavafy was like Penn Warren concerned with the concept of the Self, and he was making Odysseus a main figure in one of his best known poems, Ithaka, from 1911:
+
+As you set out for Ithaka hope your road is a long one, full of adventure, full of discovery. Laistrygonians, Cyclops, angry Poseidon—don’t be afraid of them: you’ll never find things like that on your way as long as you keep your thoughts raised high, as long as a rare excitement stirs your spirit and your body. Laistrygonians, Cyclops, wild Poseidon—you won’t encounter them unless you bring them along inside your soul, unless your soul sets them up in front of you. Hope your road is a long one. May there be many summer mornings when, with what pleasure, what joy, you enter harbors you’re seeing for the first time; may you stop at Phoenician trading stations to buy fine things, mother of pearl and coral, amber and ebony, sensual perfume of every kind— as many sensual perfumes as you can; and may you visit many Egyptian cities to learn and go on learning from their scholars. Keep Ithaka always in your mind. Arriving there is what you’re destined for. But don’t hurry the journey at all. Better if it lasts for years, so you’re old by the time you reach the island, wealthy with all you’ve gained on the way, not expecting Ithaka to make you rich. Ithaka gave you the marvelous journey. Without her you wouldn't have set out. She has nothing left to give you now. And if you find her poor, Ithaka won’t have fooled you. Wise as you will have become, so full of experience, you’ll have understood by then what these Ithakas mean. (*From C.P. Cavafy: Collected Poems. 1975. Translated by Edmund Keeley and Philip Sherrard.*)
+
+The poem is about the journey towards Ithaka. Not about the self being located there - "She has nothing left to give you now" - but about that development from noone to someone along the travel, about letting the self mature and emerge.
+
+![Woodcut portrait of Constantine Cavafy by A Tassos (Anastasios Alevizos). Cavafy Archive, Athens. Personal photo](picture-1.jpg){.tall fig-alt="Black and white woodcut portrait of Cavafy in glasses and scarf."}
+
+In 1910, a year before writing Ithaka, Cavafy had written another poem, "The City", that at a distance seems to be about a much different theme:
+
+You said: “I’ll go to another country, go to another shore, find another city better than this one. Whatever I try to do is fated to turn out wrong and my heart lies buried like something dead. How long can I let my mind moulder in this place? Wherever I turn, wherever I look, I see the black ruins of my life, here, where I’ve spent so many years, wasted them, destroyed them totally.” You won’t find a new country, won’t find another shore. This city will always pursue you. You’ll walk the same streets, grow old in the same neighborhoods, turn gray in these same houses. You’ll always end up in this city. Don’t hope for things elsewhere: there’s no ship for you, there’s no road. Now that you’ve wasted your life here, in this small corner, you’ve destroyed it everywhere in the world. (From C.P. Cavafy: Collected Poems. 1975. Translated by Edmund Keeley and Philip Sherrard.)
+
+In this wiev, the self is portrayed as a static, inescapable burden. Here, travelling is futile because the self is not changed or bound by geography, but by its own history. The place where you must seek the self is not on your travel to some place far away, but right where you stand. If the narrator would ever try to go search for himself somewhere, he would be bound to take exactly himself to that place. In "Ithaka", high spirits and thoughts ensures that "things like that \[monsters\]" will not be found on your way. You realise that you are the source of both your monsters and your treasures. In "The City", a ruined spirit ensures that you will "always end up in this city" regardless of where you travel. In both the poems though, the external world is a projection of the internal spirit.
+
+![Constantine Cavafy's glasses. Cavafy Archive, Athens. Personal photo](picture-2.jpg){fig-alt="Round tortoiseshell glasses on a black background."}
+
+At a display at the Cavafy Archive in Athens, Cavafy's characteristic glasses are exhibited. And the glasses becomes in itself an image of how to approach the search for the self. The self in Cavafy’s poetry is like a pair of glasses that can not be removed. In "The City," the lenses are cracked and dark; no matter how beautiful the new landscape you travel to is, it will look broken because the glass itself is broken. The self is an entrapment. In "Ithaka," you are taught that polishing those lenses through learning and sensory experience is the only way to see the world clearly, realizing eventually that the clarity came from the care you took with the glasses, not the destination you were looking at. The self becomes an expansion. Our experience of our self and of the world is determined not by the destination, but by the inner condition that we are carrying with us. We do not create a reality, but we are carrying it within us.
+
+In more everyday terms, it means that we can still take time out of our everyday life to go for spiritual searches, for other forms of community or meaning, or for expanding our experience of life - and self.
+
+To let Robert Penn Warren have some of the final words, the self might well be the result of “a thousand actions, large and small", but actions that might be performed anywhere, in our everyday life, at a retreat far away, with our close ones at home - or hiking a mountain at the other end of the world. It is all about the way we see, experience and take in.
+
+![The Self at life's end. Death mask of Constantine Cavafy. Cavafy Archive, Athens. Personal photo.](picture-3.jpg){.tall fig-alt="White plaster death mask of Cavafy on a black background."}
+
+## Further reading
+
+Forty-two poems by Cavafy, text in English and Greek, translated by Kostas Wootis:
+
+<http://www.cavafypoems.com/>
+
+Cavafy Archive, Athens. Website in English and Greek:
+
+<https://www.onassis.org/initiatives/cavafy-archive>
+
+Man with a Past. Article about Cavafy from The New Yorker, 2009:
+
+<https://www.newyorker.com/magazine/2009/03/23/man-with-a-past>

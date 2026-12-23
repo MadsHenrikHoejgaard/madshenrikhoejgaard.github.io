@@ -1,0 +1,204 @@
+---
+title: "Forever Imminent: The Greek News Stories That Never Die"
+description: "A story about Seaplanes, Periptera and Marbles in the Greek Media"
+date: 2026-12-06
+categories: [History, Society, Media]
+image: opening.jpg
+image-alt: "A white seaplane of Hellenic Seaplanes on the water in a harbour."
+linkedin: "https://www.linkedin.com/pulse/forever-imminent-greek-news-stories-never-die-mads-henrik-h%C3%B8jgaard-ngh3f/"
+---
+
+![Photo: Ta Nea](opening.jpg){fig-alt="A white seaplane of Hellenic Seaplanes on the water in a harbour."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/forever-imminent-greek-news-stories-never-die-mads-henrik-h%C3%B8jgaard-ngh3f/) on 6 December 2026.
+:::
+
+## Stories that refuse to end
+
+Every spring, for as long as I have followed Greek news, the seaplanes have been about to take off. A license has been granted, a water aerodrome approved, a company has announced its first routes, and the island mayors are delighted. Then autumn comes, the bays are still empty, and the following spring the same story lands again, as fresh as if nobody had written it before.
+
+The periptero has the opposite problem. The little kiosk on the street corner has been dying in the Greek press for years, yet it is still there, a little thinner each time it is buried. And the return of the Parthenon Marbles is reported as close at fairly regular intervals, each time without a single block leaving the British Museum.
+
+These stories are among the most covered in the country, so neglect is not why they never resolve. They come back because something in the way news is made, and politics announced, keeps them alive. This article looks at that machinery with both a friendly and a critical eye. It sorts the undying stories into families and explains the Greek expressions for them. It separates the harmless repeats from the serious ones, where a promise renewed every year stands in for a decision never taken and real people pay for the gap. And it asks what the press does with it all.
+
+## Why some stories never die
+
+Some stories come back because the thing never arrives, like the seaplane. Others come back because the thing never quite dies, like the periptero, whose slow decline offers a fresh news peg with every new count. A third group comes back because the calendar does. Lamb prices at Easter, the August exodus from Athens and the September hunt for missing teachers are news in roughly the way the tides are news.
+
+The question to ask is where the repetition lives. Wildfires return because they happen. The Marbles return because diplomacy moves slowly and every small move is reported as a large one. Seaplanes return because press releases happen. When the repetition originates from the newsroom rather than in the world, a reader is entitled to ask who gains from hearing the story one more time, what the purpose is.
+
+## The bridge of Arta
+
+Greek already has a phrase for the first family. *Το γεφύρι της Άρτας*, the bridge of Arta, comes from a folk ballad about a stone bridge over the Arachthos river in Epirus. Forty-five master builders and sixty apprentices work on it all day, and every night it collapses. The curse lifts only when the master builder walls his own wife into the foundations, which is rather more commitment than most ministries are prepared to show. The phrase now is used for describing a project forever under construction.
+
+The seaplanes are its modern patron saints, and theirs is a story of a return rather than an arrival. AirSea Lines did fly in the Ionian from 2004 until 2008, when bureaucracy and departing investors grounded it. The rules, first laid down in 2005, were rewritten in 2013, 2018 and 2020, and a fifth version was drafted in 2025. Flights were announced for 2015, 2016 and 2019, hoped for in 2020, promised by another operator for September 2021, and scheduled for 2023 and then 2024. In summer 2025 the start slipped from June to July while no tickets could be bought. In August 2026 the operator was still waiting for its operating certificate, and electric seaplanes are already promised for 2028. Ta Nea, in August 2025, called the whole saga a modern bridge of Arta.
+
+Greek journalism calls such a saga a *σίριαλ*, a serial, in which every episode ends on the promise of the next. Its favourite set piece is the *θεμέλιος λίθος*, the foundation stone, laid at a ceremony with a priest, a minister, a ribbon and above all a camera. It marks the start of works and the moment political credit is collected. A project can be announced, tendered, signed, blessed and declared under way, and each stage makes its own news. In July 2020 the prime minister opened construction at the old airport at Hellinikon, and after his speech bulldozers began pulling down one of more than 200 abandoned buildings. The bulldozer is the foundation stone's modern cousin. Both say that something is happening, and look who made it happen.
+
+To be fair, bridges do sometimes stand. The Thessaloniki metro, conceived more than a century ago and long the city's favourite punchline, opened on 30 November 2024, its delays partly caused by the Roman and Byzantine city it kept uncovering. Endings are rare enough to be news in themselves, and the opening speech usually comes with the next promise.
+
+![Prime minister Kyriakos Mitsotakis testing the Thessaloniki Metro. Photo: Protothema](picture-1.jpg){fig-alt="Officials and photographers behind the front window of a Thessaloniki metro train."}
+
+## Obituaries in instalments
+
+The second family runs the other way, an obituary that never reaches the funeral. The periptero, the street kiosk that sells cigarettes, newspapers, bus tickets, ice cream and, in a pinch, directions, has been vanishing in Greek headlines for as long as I have been reading them.
+
+The numbers are real. The president of the kiosk tenants' federation said in 2025 that Greece had about 9,000 kiosks in 2010 and about 4,000 now. In Athens the count fell from around 1,200 to about 450, in Thessaloniki from 3,000 to no more than 700. Every new count is a fresh peg, and the press duly buries the kiosk again. It may be the only small business in Greece that gets more coverage the fewer of them there are.
+
+What the elegy skips is the cause of death, and the trade's own explanations are prosaic: changed licensing rules, turnover lost in the crisis, the lockdowns, young people who no longer take up the work, and shops everywhere that sell what a kiosk sells. There is a quieter irony too. The periptero was the newspaper's shop window, and every kiosk that closes is one fewer place to buy the paper that is reporting its death.
+
+## The Marbles and τα ξένα ΜΜΕ
+
+The third case lives abroad. Greece has formally sought the return of the Parthenon sculptures since 1983, and the story has run in a loop ever since. In December 2022 Ta Nea reported that talks between British Museum chair George Osborne and Prime Minister Kyriakos Mitsotakis had reached an "advanced stage". In September 2026 the Daily Telegraph reported that the talks had collapsed over ownership, and three weeks later Osborne was optimistic again about the sculptures alternating between Athens and London. Underneath, nothing has moved. The museum says the British Museum Act 1963 prevents a return, and Athens rejects any loan that would recognise the museum's ownership.
+
+*Τα ξένα ΜΜΕ* means simply "the foreign media", but in Greek news it names a genre, the report on what foreign outlets say about Greece. In it the foreign media either *εκθειάζουν*, rave about, an island or the economy, or they slam the country. The genre's founding trauma is the February 2010 cover of the German weekly Focus, with the Venus de Milo raising her middle finger under the headline "Cheats in the euro family". Its redemption came when The Economist named Greece its country of the year for 2023. This November a Wall Street Journal feature presenting Greece as Europe's most fiscally responsible country was promptly relayed across the Greek press.
+
+The point is not that the foreign coverage is wrong. It is that the Greek story is often a story about the foreign story, so it repeats whenever London, Berlin or New York clears its throat. A Telegraph piece becomes front-page news in Athens, and an Osborne interview is parsed with the care once reserved for the oracle at Delphi.
+
+## Shortlist one: the friendly repeats
+
+Some returning stories do no harm at all, and a summer without them would feel slightly wrong.
+
+1.  **Alexander's tomb has been found.** The 2014 excavation of the Kasta mound at Amphipolis, the largest tumulus ever found in Greece, set off a national guessing game. Experts dismissed the idea that it was Alexander's own tomb, since the historical record points to Alexandria. The hope survives every dismissal.
+2.  **The world's best beach is Greek.** Tripadvisor named Elafonissi in Crete the world's best beach for 2025 and second best for 2026. The 2026 ranking came out in February, and in late August Proto Thema's English edition reported it again, as news. A beach, it seems, can win the same prize twice in one year.
+3.  **The Mykonos bill.** Every summer a visitor photographs a receipt from a beach restaurant on Mykonos and the internet gasps. The same restaurant on Platis Gialos supplied the photograph in 2019, 2022, 2023 and 2025. The seafood is usually the villain.
+4.  **The last frappé.** The instant-coffee frappé, born in Thessaloniki in 1957, has been dying since the freddo espresso appeared in Athens in 1991. By 2026 the freddo varieties were estimated at 70–80 per cent of the cold coffee Greeks drink. Like the periptero, the frappé is permanently terminal and still on the menu.
+
+None of these stories hurts anyone. They are comfort reading, and the press knows it.
+
+## Shortlist two: the repeats that cost
+
+Here each new deadline stands in for a decision that was not taken, and somebody has to live with the consequences. Successive governments have found it useful to announce, re-announce and inaugurate, because the announcement is the part that pays politically. The bill comes later and will have to be paid by others.
+
+1.  **Athens Metro Line 4.** In 2016 the tender was expected "early next year". The contract came in 2021, with completion set for 2029. The contractor then asked for 2034 and the ministry settled on September 2032, while the tunnel-boring machine under Kypseli has stood idle since May 2026, with no restart expected before 2027. The 350,000 people a day the line was meant to carry take the bus, and the residents of Kypseli live on top of a machine that is stuck.
+2.  **Thessaloniki's metro, the sequel.** At the opening in November 2024 the prime minister promised the Kalamaria extension for November 2025. The date became February 2026, then the first quarter of 2026 without any deviation, then spring, then July. It opened on 27 August 2026 to the line "We said it and we did it". For the 63,000 passengers a day it was expected to carry, a firm date was quietly replaced four times. The western extension promised in the same 2024 speech is the next episode.
+3.  **Rail safety.** Contract 717, for signalling and remote control on the main line, was signed in September 2014 with a two-year deadline. It was still unfinished on 28 February 2023, when 57 people died at Tempi. ETCS, the system that brakes a train automatically when its driver does not, was promised for the end of November 2023, then for summer 2026 "without any further delay". In July 2026 the head of Hellenic Railways admitted that it was not working anywhere on the network. Two months earlier Greece had told Brussels that on-board ETCS would be in use only by late 2026, and won an exemption to use an older version until 2040. In September 2026 the rail regulator approved ETCS on two sections, Oinoi to Tithorea and Larissa to Platy, while noting that the design cannot take account of temporary speed limits, detect broken rails or automatically protect track closed for maintenance. Around Domokos, 40 km of signals were still dark and trains were cleared by telephone, with repairs due around spring 2027. Nearly four years after Tempi, passengers on part of the country's busiest line still depend on a phone call.
+4.  **Air traffic control.** The Merenta Hill radar failed in August 2025 and again in February 2026, leaving Athens approach on one radar out of three, and on 4 January 2026 the Athens control centre lost all communications. The budget for a new radar system more than doubled to €160m without technical specifications, and the replacement voice system is now promised for January 2027. In November 2026 the European Commission took Greece to the EU Court of Justice over aircraft identification, its third referral on air navigation since 2022. The August 2025 radar failure alone delayed 12 Ryanair flights and more than 2,000 passengers.
+5.  **Athens water.** In November 2025 the Mornos reservoir held about 40 per cent less water than a year earlier, in Attica's worst shortage in 30 years. The answer was Evrytos, a €535m diversion of two mountain rivers into the Evinos reservoir, to be tendered in 2026 and finished at the end of the decade. Then the rains came, and by March 2026 the head of the water company was already warning against complacency. Evinos was itself the answer to an earlier crisis, designed around 1989. Nearly half of Greece's population depends on the next wet winter not turning Evrytos into another bridge of Arta.
+6.  **The cadastre and the forest maps.** The law founding the Ktimatologio, the national land registry, was published in June 1995. After 13 changes of minister and management, completion was promised for the end of 2025, then for 2026. In June 2026 the deputy prime minister said the project was moving from "perpetual announcement" to completion, while Ta Nea counted more than a million unresolved cases. The forest maps, which decide what may be built, have followed the same path of extended deadlines. Behind every open case is an inheritance that cannot be settled, a sale that cannot close, or a hillside whose legal status is still unclear when the next fire season arrives.
+
+## The newsroom's part
+
+None of this would recur so faithfully without help from the press. A ministry announces a date and it becomes the headline. When it passes, the new date becomes the next one. What the story rarely carries is the one line that would change its meaning, how many times the same thing was promised before. The question "since when?" costs one search.
+
+There are structural reasons for the omission. Newsrooms are thin and fast, and a press release is a cheap copy paste. Greek media also depend on the state to an unusual degree. During the first pandemic lockdown in 2020 the government spread about €19.8m in public-information advertising across 1,232 outlets. The list became known by the government spokesman's name, the Petsas list, and The Press Project calculated that less than one per cent went to outlets opposed to the government. A newsroom that lives partly on state money is unlikely to have much appetite for counting the state's broken deadlines.
+
+The wider picture shows up in the rankings. Greece has been the lowest-ranked EU member state in the RSF World Press Freedom Index every year since 2022, and stood 86th of 180 in 2026. In the Reuters Institute Digital News Report 2026 only 18 per cent of Greeks said they trust the news, second lowest of 48 markets after Hungary. Those numbers have more than one cause, but the endless repeats are surely among them. Each time the seaplanes take off in print and stay in port, readers learn that a headline is a promise nobody will be held to, and their trust in the news wears a little thinner.
+
+## A reader's kit for the next "imminent"
+
+The seaplanes may well fly one day. The periptero will probably outlive several of the news outlets writing its obituaries, and the Marbles will go on being nearly agreed and almost returning. Recurring stories are not proof that nothing works. They are proof that announcing is easier than finishing, and that reporting an announcement is easier than remembering and analysing the last one.
+
+For the next headline that promises something imminent, four questions do most of the work.
+
+1.  Since when has this been promised, and how many deadlines has it already missed?
+2.  Who is announcing it, and what is coming up on their calendar? A budget vote, a trade fair speech or an election is worth noting.
+3.  What has actually changed since the last announcement? A decision, an action, a signed contract, a license or money in the budget counts. A new date is just a new date.
+4.  Who are bearing the costs while we wait?
+
+And of course always ask if the news article is simply a repost of one that was used last year and the year before that - these exist too!
+
+The bridge of Arta did get finished in the end, and it still stands over the Arachthos. The old ballad is clear about the price, and about who paid it. And it was never the master builder.
+
+## Sources
+
+**The bridge of Arta and the seaplanes**
+
+●      Wikipedia: [Bridge of Arta](https://en.wikipedia.org/wiki/Bridge_of_Arta)
+
+●      Naftemporiki, 10 July 2023: [Bureaucracy keeps seaplanes docked for yet another summer](https://www.naftemporiki.gr/english/1492088/bureaucracy-keeps-seaplanes-docked-for-yet-another-summer)
+
+●      Ta Nea, 10 August 2025: [on 21 years of seaplane bureaucracy and the laws of 2005, 2013, 2018 and 2020](https://www.tanea.gr/print/2025/08/10/economy/mia-istoria-21-eton-crme-grafeiokratia-crkai-triklopodies/)
+
+●      Greek Reporter, April 2021: [Grecian Air to Launch Seaplane Service Connecting Islands in Greece](https://greekreporter.com/2021/04/14/grecian-air-seaplane-service-connecting-islands-greece/)
+
+●      Naftemporiki, 31 January 2020: [opinion piece by Deputy Minister Giannis Kefalogiannis on the new water aerodrome law](https://www.naftemporiki.gr/opinion/77420/anagkaies-oi-allages-gia-ta-ydatodromia/)
+
+●      ch-aviation, November 2023: [Greece's Hellenic Seaplanes delays flight ops launch to 2Q24](https://www.ch-aviation.com/news/134065-greeces-hellenic-seaplanes-delays-flight-ops-launch-to-2q24)
+
+●      Euronews (French edition), 17 June 2025: [Grèce : nouveau retard au décollage pour les vols en hydravions](https://fr.euronews.com/2025/06/17/grece-nouveau-retard-au-decollage-pour-les-vols-en-hydravions)
+
+●      GTP: [Hellenic Seaplanes in the news](https://www.gtp.gr/directory/hellenicseaplanes), items from December 2024 to 10 August 2026
+
+●      AP via Greek Herald, July 2020: [Construction begins in Athens of 'largest project in Mediterranean'](https://greekherald.com.au/news/construction-begins-in-athens-of-largest-project-in-mediterranean)
+
+●      AP via ABC News, November 2024: [Ancient meets modern as a new subway in Greece showcases archaeological treasures](https://abcnews.go.com/International/wireStory/ancient-meets-modern-new-subway-greece-showcases-archaeological-116143445)
+
+●      OBC Transeuropa, 15 January 2025: [Thessaloniki, the metro dream has come true](https://www.balcanicaucaso.org/en/cp_article/thessaloniki-the-metro-dream-has-come-true/)
+
+**The periptero**
+
+●      Proto Thema, 19 September 2025: [Over 5,000 kiosks closed in the last 15 years](https://en.protothema.gr/2025/09/19/over-5000-kiosks-closed-in-the-last-15-years-the-causes-of-the-crisis/)
+
+●      Newmoney: [Γιατί «εξαφανίζονται» τα περίπτερα](https://www.newmoney.gr/roh/palmos-oikonomias/epixeiriseis/giati-exafanizonte-ta-periptera-posa-echoun-apomini-se-oli-tin-ellada-pics/)
+
+●      Powergame: [Λουκέτο σε 6.300 περίπτερα σε όλη την Ελλάδα](https://www.powergame.gr/ikonomia/1099684/louketo-se-6-300-periptera-se-oli-tin-ellada/)
+
+●      Proto Thema: [Περίπτερα και πάγκοι εφημερίδων σε κρίση](https://www.protothema.gr/greece/article/1812971/periptera-kai-pagoi-efimeridon-se-krisi-na-haraktiristei-to-epaggelma-mas-diatiriteo-lene-oi-teleutaioi-efimeridopoles/)
+
+**The Marbles and the foreign media**
+
+●      Artforum: [on the formal talks, noting that Greece has sought the sculptures' return since 1983](https://www.artforum.com/news/greece-and-uk-agree-to-discuss-repatriation-of-parthenon-marbles-251829/)
+
+●      IBTimes, 5 December 2022: [UK, Greece in 'secret talks' on Parthenon Marbles: report](https://www.ibtimes.co.uk/uk-greece-secret-talks-parthenon-marbles-report-1709631)
+
+●      To Vima, September 2026: [Telegraph: Parthenon Marbles Talks Collapse](https://www.tovima.com/culture/telegraph-parthenon-marbles-talks-collapse/)
+
+●      The Art Newspaper, 15 October 2026: [British Museum's chair optimistic on possible alternating display of Parthenon Marbles in Athens and London](https://www.theartnewspaper.com/2026/10/15/british-museum-george-osborne-parthenon-marbles-alternating-display-athens-london)
+
+●      Time, 11 February 2010: [Greece's Debt Crisis: Blaming Nazi Germany](https://content.time.com/time/world/article/0,8599,1968381,00.html)
+
+●      GTP, 21 December 2023: [The Economist Names Greece 'Country of the Year' for 2023](https://news.gtp.gr/2023/12/21/the-economist-names-greece-country-of-the-year-for-2023/)
+
+●      Proto Thema, 15 November 2026: [Wall Street Journal: Greece is now Europe's most fiscally responsible country after debt crisis](https://en.protothema.gr/2026/11/15/wall-street-journal-greece-is-now-europes-most-fiscally-responsible-country-after-debt-crisis/)
+
+**The friendly repeats**
+
+●      Wikipedia: [Kasta Tomb](https://en.wikipedia.org/wiki/Kasta_Tomb)
+
+●      Greek Reporter, 18 February 2026: [on Tripadvisor's 2026 beach ranking](https://greekreporter.com/2026/02/18/four-beaches-greece-tripadvisor-global-top-15/)
+
+●      Proto Thema, 24 August 2026: [Elafonisi Beach in Chania among the best in the world](https://en.protothema.gr/2026/08/24/elafonisi-beach-in-chania-among-the-best-in-the-world/)
+
+●      Neos Kosmos: [on the €836.20 calamari bill at Platis Gialos, May 2019](https://neoskosmos.com/en/137588/tourist-trap-on-mykonos-836-20-euro-bill-for-calamari/)
+
+●      The Independent via Yahoo: [Tourists outraged by £700 bill for calamari and beers at 'rip-off' Mykonos restaurant](https://uk.news.yahoo.com/tourists-outraged-700-bill-calamari-084303573.html)
+
+●      Greek City Times, 12 May 2022: [on a €592.92 bill for two cocktails and crab legs on Mykonos](https://greekcitytimes.com/2022/05/12/mykonos-restaurant-78-tip/)
+
+●      The Independent via Yahoo: [Tourists horrified after notorious Mykonos beach restaurant charges them £690 for two drinks](https://sg.news.yahoo.com/tourists-horrified-notorious-mykonos-beach-084310597.html)
+
+●      LADbible, 8 July 2025: [Tourists furious after notorious Mykonos restaurant charges €1,000 for three meals](https://www.ladbible.com/lifestyle/travel/mykonos-restaurant-travel-tourist-brit-food-greece-787061-20250708)
+
+●      Wikipedia: [Frappé coffee](https://en.wikipedia.org/wiki/Frapp%C3%A9_coffee)
+
+●      To Vima, 2026: [The Freddo Espresso: A Modern Greek Cultural Phenomenon](https://www.tovima.com/culture/the-freddo-espresso-a-modern-greek-cultural-phenomenon/)
+
+**The repeats that cost**
+
+●      Line 4. Kathimerini via PressReader, 26 September 2016: [Athens metro Line 4 tender to be issued early next year](https://www.pressreader.com/greece/kathimerini-english/20160926/281535110471618). RE+D, 15 April 2026: [AVAX keeps €41.6M bonus as Metro Line 4 delivery set for 2032](https://ered.gr/en/avax-keeps-e41-6m-bonus-as-metro-line-4-delivery-set-for-2032/). Greek Reporter, 13 October 2026: [Athens Metro Line 4 Faces Further Delays Over Kypseli Tunnel Problems](https://greekreporter.com/2026/10/13/athens-metro-line-4-delays/). To Vima: [on the tunnel-boring machine's restart in 2027](https://www.tovima.com/society/athens-metro-line-4-tunnel-boring-to-resume-in-2027/). To Vima, 4 April 2026: [Μετρό: Η Γραμμή 4 πάει πίσω 3 χρόνια](https://www.tovima.gr/2026/04/04/finance/metro-i-grammi-4-paei-piso-3-xronia/amp/)
+
+●      Kalamaria extension. iefimerida, 30 November 2024: [Τα εγκαίνια του Μετρό Θεσσαλονίκης](https://www.iefimerida.gr/ellada/live-ta-egkainia-toy-metro-thessalonikis). CNN Greece, 15 April 2025: [Θεσσαλονίκη: Τον Φεβρουάριο του 2026 η επέκταση του μετρό προς Καλαμαριά](https://www.cnn.gr/ellada/story/472270/thessaloniki-ton-fevrouario-tou-2026-i-epektasi-tou-metro-pros-kalamaria). Makedonika Nea, 28 August 2025: [the prime minister's Thessaloniki commitments, PDF](https://pilea-hortiatis.gr/wp-content/uploads/2025/08/MAKEDONIKA-NEA_2025_08_28_%CE%9A%CF%85%CF%81%CE%B9%CE%AC%CE%BA%CE%BF%CF%82-%CE%9C%CE%B7%CF%84%CF%83%CE%BF%CF%84%CE%AC%CE%BA%CE%B7%CF%82-%CE%B1%CF%80%CF%8C-%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7_-%CE%9A%CE%B1%CE%BD%CE%AD%CE%BD%CE%B1%CF%82-%CE%B9%CE%B4%CE%B9%CF%8E%CF%84%CE%B7%CF%82-%CF%83%CF%84%CE%B7%CE%BD-%CE%B1%CE%BD%CE%AC%CF%80%CE%BB%CE%B1%CF%83%CE%B7-%CF%84%CE%B7%CF%82-%CE%94%CE%95%CE%98-%CE%A4%CE%BF-%CF%83%CF%87%CE%AD%CE%B4%CE%B9%CE%BF-%CF%84%CE%B7%CF%82-%CE%BA%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7%CF%82.pdf). Naftemporiki: [Μετρό Θεσσαλονίκης: Μέσα στην άνοιξη του 2026 παραδίδεται η επέκταση προς Καλαμαριά](https://www.naftemporiki.gr/society/2073433/metro-thessalonikis-mesa-stin-anoixi-toy-2026-paradidetai-i-epektasi-pros-kalamaria/). Parapolitika, 2026: [on the test runs and a July opening](https://www.parapolitika.gr/ellada/article/1730207/metro-thessalonikis-pros-kalamaria-viral-to-video-apo-ti-dokimastiki-diadromi-pou-anevase-o-dimas-pote-tha-tethei-se-pliri-leitourgia/). Proto Thema, 27 August 2026: [Thessaloniki Metro extension to Kalamaria officially handed over](https://en.protothema.gr/2026/08/27/thessaloniki-metro-extension-to-kalamaria-officially-handed-over-in-ceremony-attended-by-mitsotakis/)
+
+●      Rail safety. SKAI: [Τέμπη: Τι αναφέρει το πόρισμα της Αρχής Διαφάνειας για τη σύμβαση 717](https://www.skai.gr/news/greece/tempi-ti-anaferei-to-porisma-tis-arxis-diafaneias-gia-ti-symvasi-717). Parapolitika: [Τέμπη: Απολογίες 26 προσώπων για τη σύμβαση «717»](https://www.parapolitika.gr/ellada/article/1304590/tebi-apologies-26-prosopon-gia-ti-sumvasi-717/). SKAI, 9 August 2023: [Minister Staikouras on signalling and ETCS](https://www.skai.gr/news/greece/staikouras-proxora-o-eksygxronismos-tis-simatodotisis-kai-tis-tiledioikisis). Proto Thema, 11 December 2025: [on the promise of summer 2026](https://en.protothema.gr/2025/12/11/railways-long-term-maintenance-contracts/). [in.gr](http://in.gr/), 28 July 2026: [Σιδηρόδρομος: Άλλοι έξι μήνες χωρίς σύστημα ασφαλείας](https://www.in.gr/2026/07/28/greece/sidirodromos-alloi-eksi-mines-xoris-systima-asfaleias/amp/). European Commission: [Implementing Decision (EU) 2026/2189 of 24 September 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026D2189). To Vima, 14 September 2026: [on the regulator's ETCS approvals and the dark signals around Domokos](https://www.tovima.com/society/rail-safety-questions-persist-on-main-athens-thessaloniki-line/)
+
+●      Air traffic control. Proto Thema, January 2026: [on the 4 January blackout of Greek airspace](https://en.protothema.gr/?p=733569). To Vima, 26 September 2025: [Grounded in Athens: How Greece's Busiest Airport Buckles Under Air-Traffic Pressure](https://www.tovima.com/travel/grounded-in-athens-how-greeces-busiest-airport-buckles-under-air-traffic-pressure/amp/). The Press Project: [Athens airport left with one radar again as equipment failures mount](https://thepressproject.gr/athens-airport-left-with-one-radar-again-as-equipment-failures-mount/). To Vima: [Radar Outage Disrupts Athens International Airport](https://www.tovima.com/society/radar-outage-disrupts-athens-international-airport/). Keep Talking Greece, 20 November 2026: [on the Commission's referral and the ministry's modernisation plan](https://www.keeptalkinggreece.com/2026/11/20/eu-commission-refers-greece-to-court-over-failureto-implement-modernization-in-civil-aviation/). Lovguiden, 19 November 2026: [summary of the Commission's infringement decision INFR(2024)2237](https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-11-19-greece-referred-to-eu-court-of-justice-over-missing-aircraft-identification). [in.gr](http://in.gr/), 15 July 2022: [Commission takes Greece, Malta and Slovakia to court for non-compliance with data link rules](https://www.in.gr/2022/07/15/english-edition/commission-takes-greece-malta-slovakia-court-non-compliance-data-link-rules/amp/). Agence Europe, December 2025: [European Commission refers Greece to court for incomplete implementation of regulation on aircraft navigation procedures](https://agenceurope.eu/en/bulletin/article/13771/19/european-commission-refers-greece-to-court-for-incomplete-implementation-of-regulation-on-aircraft-navigation-procedures)
+
+●      Athens water. Proto Thema, 1 December 2025: [Drought: Mornos has lost 40% of its water reserves](https://en.protothema.gr/2025/12/01/drought-mornos-has-lost-40-of-its-water-reserves-in-two-years-while-yliki-lost-the-same-amount-in-just-one-the-response-requires-e2-5-billion-in-works/). Proto Thema, 1 November 2025: [From Marathon and Mornos to the 'Evrytos' project](https://en.protothema.gr/2025/11/01/from-marathon-and-mornos-to-the-evrytos-project-the-new-battle-to-prevent-attica-from-going-thirsty/). To Vima, March 2026: [Water Shortage: These Are the New Water Supply Projects for Attica](https://www.tovima.com/society/water-shortage-these-are-the-new-water-supply-projects-for-attica/amp/)
+
+●      Cadastre and forest maps. Ta Nea, 16 April 2025: [on the cadastre's history since 1995](https://www.tanea.gr/2025/04/16/greece/105-kryfes-pagides-lftou-ktimatologiou-online/amp/). Powergame, 23 June 2026: [Κ. Χατζηδάκης: Πλήρης ολοκλήρωση του Κτηματολογίου μέσα στο 2026](https://www.powergame.gr/akinita/1375228/k-chatzidakis-pliris-oloklirosi-tou-ktimatologiou-mesa-sto-2026/). Ta Nea, 8 June 2026: [Οι 5+1 ανοιχτές πληγές του Κτηματολογίου](https://www.tanea.gr/print/2026/06/08/economy/oi-51-anoixtes-pliges-crtou-ktimatologiou/). [in.gr](http://in.gr/), 6 June 2017: [Παράταση έως 27 Ιουλίου για αντιρρήσεις στους δασικούς χάρτες](https://www.in.gr/2017/06/06/greece/paratasi-ews-27-ioylioy-gia-antirriseis-stoys-dasikoys-xartes/). Ta Nea, 28 December 2022: [on the forest maps still blocked after 90 per cent ratification](https://www.tanea.gr/2022/12/28/economy/dasikoi-xartes-entos-ianouariou-i-rythmisi-gia-ta-ekxersomena/amp/)
+
+**The newsroom**
+
+●      Wikipedia: [Petsas list](https://en.wikipedia.org/wiki/Petsas_list), drawing on The Press Project and Efsyn, 2020
+
+●      iMEdD Lab: [RSF Index 2026: press freedom worldwide hits record low](https://lab.imedd.org/en/?p=52888)
+
+●      iMEdD Lab: [on the Reuters Institute Digital News Report 2026](https://lab.imedd.org/en/?p=55704)
+
+## A note on AI use
+
+The article and was drafted through a manually made outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.
+
+\

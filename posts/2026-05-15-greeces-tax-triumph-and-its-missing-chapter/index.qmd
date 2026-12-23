@@ -1,0 +1,123 @@
+---
+title: "Greece's Tax Triumph and Its Missing Chapter: What the IMF Celebrates, and What It Cannot Ask"
+description: "A new IMF report: Tax Administration Reform in Greece"
+date: 2026-05-15
+categories: [Double Economy]
+series: [double-economy]
+image: opening.jpg
+image-alt: "Collage of Santorini, an Athens street below the Acropolis and a cash machine, above two IMF charts on Greek tax revenue."
+linkedin: "https://www.linkedin.com/pulse/greeces-tax-triumph-its-missing-chapter-what-imf-cannot-h%C3%B8jgaard-4dlbe/"
+---
+
+![](opening.jpg){fig-alt="Collage of Santorini, an Athens street below the Acropolis and a cash machine, above two IMF charts on Greek tax revenue."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/greeces-tax-triumph-its-missing-chapter-what-imf-cannot-h%C3%B8jgaard-4dlbe/) on 15 May 2026.
+:::
+*A new IMF report -* Tax Administration Reform in Greece: Outcomes and Lessons (2010–25) - *tells the story of how Greece, between 2010 and 2025, transformed its tax administration into one of the most digitally advanced in Europe. The report is technically accurate, institutionally important, and politically incomplete. This is an attempt to read it both ways at once.*
+
+*The full report can be found here:*
+
+[https://www.imf.org/-/media/files/publications/imf-notes/2026/english/insea2026003.pdf](https://www.imf.org/-/media/files/publications/imf-notes/2026/english/insea2026003.pdf)
+
+------------------------------------------------------------------------
+
+## The Story the IMF Tells
+
+In April 2026, the International Monetary Fund published a note with a deceptively dry title: *Tax Administration Reform in Greece: Outcomes and Lessons (2010–25)*. The note is co-authored by IMF staff and prepared under the guidance of George Pitsilis, the Governor of the Independent Authority for Public Revenue, AADE, who has held that position continuously since the agency was founded in 2017. It is, in effect, a joint history of how the IMF and AADE rebuilt the Greek tax administration from the rubble of the crisis years.
+
+The headline numbers are real and worth taking seriously. The tax-to-GDP ratio in Greece rose from 20.5 percent in 2009 to more than 28 percent in 2025. The VAT compliance gap, which is the difference between what should be collected if everyone obeyed the law and what is actually collected, fell from 30 percent in 2011 to 9 percent in 2024. Electronic filing for VAT reached 100 percent in 2022. Electronic payment adoption climbed from 86.6 percent in 2018 to 99.2 percent in 2023. The closing stock of tax arrears as a share of annual revenue fell by 69 percent between 2020 and 2023.
+
+[![Tax Revenue Change. IMF Report, Figure 3](picture-1.jpg){width=426 fig-alt="IMF line chart of tax revenue as a percentage of GDP, 2009 to 2023. Greece starts near 21 per cent, well below the EU27, and ends above it at about 28 per cent."}](picture-1.jpg)
+
+The institutional architecture behind these numbers is genuinely impressive. The Tax Procedure Code of 2014 consolidated decades of scattered law into a single legal framework. The establishment of AADE in 2017 created an operationally autonomous tax authority insulated, on paper at least, from political interference. The myDATA platform, launched in 2020, made every business invoice in Greece visible to the state in real time. The mandatory linking of point-of-sale terminals to cash registers from 2024 onward turned every retail transaction into a live data feed. The pre-filling of VAT returns, the Appodixi receipt-verification app, the auditLIVEAADE tablets that pull up a taxpayer's full financial profile during a field visit, the Bankapp system that cross-references bank account flows against declared income: this is, by any reasonable technical measure, one of the most digitally invasive tax administrations in the European Union.
+
+The IMF's conclusion is straightforward. Crisis-driven reforms, when sequenced patiently and supported by sustained international assistance, can be turned into durable institutional gains. Greece is offered as a template. The lessons learned are framed as broadly applicable. Other indebted countries should take notes.
+
+So far, so good. Now the chapter the report does not write.
+
+## What the Same Numbers Look Like Read Distributionally
+
+The IMF note includes, almost in passing, a small bar chart called Figure 8. It shows how the composition of Greek tax revenue changed between 2005 and 2023, measured in percentage points of GDP. The numbers, in the report's own data, are these. Personal income tax revenue rose by 1.6 points of GDP. Corporate income tax revenue actually fell by 0.5 points. Property tax revenue rose by 1.1 points. VAT revenue rose by 1.9 points, the single largest contributor of any category. Excise duties rose by 0.8 points. The total increase came to 6.0 points of GDP.
+
+[![Tax Revenue Composition Change. IMF report, Figure 8](picture-2.jpg){fig-alt="IMF bar chart of changes in tax revenue between 2005 and 2023 as a percentage of GDP: personal income tax 1.6, corporate income tax minus 0.5, property tax 1.1, VAT 1.9, excise taxes 0.8, total 6.0."}](picture-2.jpg)
+
+Look at those numbers again. The biggest single source of the revenue surge over fifteen years was VAT, which is a flat consumption tax that takes the same rate from a pensioner buying olive oil as from a shipowner buying a yacht. The second biggest was personal income tax. Property tax, mostly the controversial ENFIA, came third. Excise duties on fuel, tobacco and alcohol came fourth. And corporate income tax was the only category that went down.
+
+The Greek tax system between 2010 and 2025 became, in aggregate distributional terms, more reliant on the consumption of ordinary households and less reliant on the profits of companies. The IMF report records this composition. It does not interpret it. The words "regressive," "progressive," "redistribution," and "inequality" appear nowhere in the document.
+
+This is not an accidental omission. The IMF Notes series is designed to evaluate tax administration on its own technical terms. Its categories are revenue, compliance, and operational strength. The category of "who pays" is simply not part of the analytical toolkit. But the silence has consequences, because the same machinery that the report celebrates as a triumph of administrative capacity is also the machinery that produced a specific distributional outcome. You cannot describe the outcome as neutral when the choice to lean on VAT rather than corporate income tax is, in any honest reading, a political choice about which constituencies absorb the cost of fiscal recovery.
+
+## The Politics Hiding Inside the Technical Story
+
+Take a closer look at the policy reforms that fed those numbers.
+
+[![Tax Reforms, Greece 2005-25. Source: IMF](picture-3.jpg){width=644 fig-alt="IMF line chart of Greece's tax-to-GDP ratio from 2005 to 2025, with major tax reforms marked along the line. The ratio rises from about 21 to about 28 per cent."}](picture-3.jpg)
+
+Between 2010 and 2016, the standard VAT rate rose from 19 percent to 24 percent. Reduced rates were also raised, which the IMF report praises for "reducing the rates gap and the incentive to reclassify taxable supplies." Excise duties on fuel, tobacco and alcohol were repeatedly increased. Property taxation was made recurrent and broad-based through ENFIA, replacing the emergency electricity-bill charge of 2011. The IMF describes these as base-broadening and neutrality-enhancing reforms. Each of them is also, in plain language, a tax increase that falls hardest on households that spend a large share of their income on essentials.
+
+On the income side, the top marginal personal income tax rate went up from 40 to 45 percent, and a solidarity surcharge was added. That sounds progressive at the top, and it was. But the bigger structural move on the income side came on the corporate side, in the opposite direction. In 2013 the corporate income tax rate had been raised from 20 to 26 percent. In 2015 it was raised again to 29 percent. Then, in 2019, it was cut back to 24 percent, and the dividend withholding tax was halved from 10 percent to 5 percent.
+
+The IMF report describes this 2019 reversal in a single revealing sentence. As fiscal conditions improved, it says, "policy began shifting toward growth-oriented reforms." In distributional language, what happened is this. During the crisis years, when austerity was being imposed on wage-earners and pensioners, corporate income tax rates were raised. As soon as the fiscal position improved enough to allow tax cuts, the relief went to corporations and to dividend recipients, not to labour. This was a transfer from the income side of the ledger to the capital side, executed at the exact moment of recovery. It is precisely the kind of move that a distributional analysis would flag, and precisely the kind of move that the IMF's analytical framework cannot register, because its categories are about revenue and compliance, not about who pays.
+
+## The Bigger Picture Greek Readers Already Know
+
+If you read Greek newspapers or live in Athens, none of this will be news. You already know that VAT receipts in 2026 are projected to reach more than 29 billion euros. You already know that Greece sits fifth in the EU on fuel excise duties, close to double the European Commission's minimum. You already know that the Mitsotakis government has been able to deploy headline-grabbing relief measures like the Market Pass while the indirect tax take continues to grow underneath. The 2023 Market Pass cost 251 million euros and reached 2.8 million households. The state's annual VAT collection alone is now 27 billion euros. The gap between the optics of relief and the architecture of extraction is the political economy of the current settlement in one sentence.
+
+I wrote about the redistributional measures and the government relief package here:
+
+[https://www.linkedin.com/posts/mads-henrik-h%C3%B8jgaard_greek-government-relief-package-april-2026-activity-7452978321791021056-Tlg-](https://www.linkedin.com/posts/mads-henrik-h%C3%B8jgaard_greek-government-relief-package-april-2026-activity-7452978321791021056-Tlg-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAEHYuUBxVz67KkVF2LOkcrkjobNv0dK6J8)
+
+You also know, because ELSTAT and the Bank of Greece publish the numbers, that severe material deprivation in Greece has been stuck at 15 percent since 2020, that 27.5 percent of the population sits at risk of poverty or social exclusion, that nearly two-thirds of households cannot make it to the end of the month, and that the Gini coefficient has barely moved despite all the talk of recovery. The macroeconomic indicators have improved. The distributional indicators have not.
+
+What the IMF report unwittingly documents, but cannot say in its own voice, is the machinery that made this combination possible. The state built a digital extraction apparatus that captures the formal economy with extraordinary efficiency. Every retail transaction, every professional invoice, every VAT entry now flows through myDATA in real time. Presumptive minimum income rules ensure that self-employed Greeks pay tax on at least a notional floor regardless of what they actually declare. Inflation in 2022 and 2023 mechanically expanded the VAT base, because VAT is a percentage of price and prices were rising fast. The state collected a windfall from the cost-of-living crisis it was unable to relieve.
+
+## What the Tax Machine Does Not Touch
+
+The architecture is also notable for what it leaves alone.
+
+It does not touch the Greek shipping sector, which is taxed on tonnage rather than profit and is protected by Article 107 of the Constitution and Statute 27/1975. The Union of Greek Shipowners represents around 478 members controlling roughly 20 percent of global tonnage and generating annual revenues above forty billion dollars. The 2022 New Voluntary Contribution Agreement raised the minimum contribution from forty to sixty million euros a year, while cutting the headline shipping profit tax rate from 10 to 5 percent. By any reasonable measure, this is a constitutionally insulated parallel tax regime for one of the country's wealthiest constituencies.
+
+It does not touch the offshore wealth of the elite Greek names that surfaced in the Lagarde List of 2010 and the Panama Papers of 2016. Those revelations produced minimal Greek prosecutions, in striking contrast to what happened in Iceland or Germany.
+
+It does not touch the patronage flows in OPEKEPE, the Greek agricultural payments agency, where European and Greek reports speak of clientelist structures in which intermediaries steered EU subsidies to politically useful constituencies while genuine farmers struggled to be paid. The European Public Prosecutor's Office requested the lifting of immunity for several Greek politicians in 2024 and 2025 in connection with this scandal. Those flows existed in parallel to AADE's digital architecture.
+
+The Greek tax machine, in other words, is exquisitely calibrated to capture what is already in the formal, declared, transactional economy. It is structurally incapable of capturing wealth that has been constitutionally protected, offshored, or channeled through informal political networks. The compliance gains the IMF celebrates were achieved largely by tightening the screws on people who could not get out of the formal economy, while the people who could escape it remained outside the scope of the reform entirely.
+
+## The Trust Problem the IMF Quietly Names
+
+In the closing pages of its report, the IMF offers a sentence that reads, at first, like a banality. As compliance becomes more automated, it warns, "perceptions of fairness, transparency, and accessibility will play a growing role in shaping voluntary compliance."
+
+Read carefully, this is the most important sentence in the document. The IMF is acknowledging, without quite saying so, that a tax system cannot run on technical efficiency alone. People comply with tax law when they believe the system is fair. They evade or resist when they believe it is rigged. The IMF cannot diagnose why fairness perceptions in Greece would erode, because its analytical framework has not allowed it to look at the distributional record. But the warning is there. A system that collects VAT at one of the highest rates in the EU from the household that can least afford it, while reducing the corporate tax rate and leaving shipping constitutionally untouched, is going to have a fairness problem regardless of how good its real-time reporting platform is.
+
+This is the quiet warning at the heart of the report. The Greek state has built a highly efficient extraction apparatus on the foundation of a tax architecture that is structurally unfair by any distributional measure. The political risk of that combination is the unspoken subject of the report's closing pages, and the unspoken subject of much of the lived experience documented in ELSTAT data and IME GSEVEE household surveys.
+
+Recent polls tell the story about the rule of law and of the public trust in the institutions of the state is at a very low point. Pointing to an abyss between the realised efficiency of the tax collection system and the perception of fairness:
+
+[https://www.linkedin.com/posts/mads-henrik-h%C3%B8jgaard_alco-poll-greece-alpha-may-2026-activity-7459851593379856384-nPAn](https://www.linkedin.com/posts/mads-henrik-h%C3%B8jgaard_alco-poll-greece-alpha-may-2026-activity-7459851593379856384-nPAn?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAEHYuUBxVz67KkVF2LOkcrkjobNv0dK6J8)
+
+## Two Harder Questions Worth Asking Honestly
+
+A critic of the analysis just offered might press two points back, and both deserve a serious answer rather than a deflection.
+
+The first is whether the gap between macroeconomic recovery and lived household reality is really the fault of the tax system at all. The Greek wage-to-profit gap widened from 21 billion euros in 2019 to 36 billion euros in 2024, a 70 percent increase in just five years. That widening did not happen because of the VAT rate. It happened because Greek wages are low, productivity is low, manufacturing is underdeveloped, and the economy depends on tourism, shipping, real estate and services rather than on high-wage industrial production. A more progressive tax system would redistribute existing income differently. It would not, by itself, generate the high-paying jobs that Greece does not have. The IMF report, in its narrow technical way, may be pointing at something that the political critique often skirts: *a tax administration cannot fix an economy that does not generate enough good income to tax. The fairness question and the productivity question are different problems, and conflating them is comforting but misleading.*
+
+The second harder question is what the surveillance cost of this model actually is. Real-time visibility into every retail transaction, automated risk scoring, the auditLIVEAADE tablet that surfaces a citizen's full financial profile during a field audit, the integration of point-of-sale data with bank account flows: this is an extraordinary expansion of state capability that has been built with very little public debate about safeguards. The IMF report celebrates the capability and is silent on the question of who watches the watchers. *In a country whose recent record on the Predator spyware scandal against journalists, opposition politicians and the head of PASOK is what it is, this is not an abstract concern. The same digital infrastructure that closes the VAT compliance gap also gives the Greek state an unprecedented map of every citizen's economic life. The distributional critique and the surveillance critique are different critiques. Both are legitimate. Greek public discussion has barely begun on the second one.*
+
+## A Success Story That Deserves Its Missing Chapter
+
+The IMF report is, on its own terms, correct. The Greek tax administration in 2026 is dramatically more capable, more digital, and more autonomous than the one that collapsed in 2010. The technical achievement is real. The international recognition is deserved.
+
+What the report cannot say, because its categories do not allow it to say it, is that the same achievement has been built on a tax architecture that taxes consumption more than capital, that leaves the constitutionally protected sectors untouched, that captures what is already in the formal economy while letting what is outside it remain outside, and that does so behind a digital surveillance capability the political consequences of which have barely been discussed in public.
+
+The recovery is real. So is the distributional pattern. So is the lived experience of 62 percent of Greek households who cannot make it to the end of the month. None of these things contradicts the others. They are the same story, told from different sides of the same machinery.
+
+**The chapter the IMF cannot write is the one Greek citizens, Greek journalists, and Greek civil society have to write themselves. The receipts are in. The fairness question is still open.**
+
+## Further reading
+
+[https://www.imf.org/en/news/articles/2026/05/14/cf-how-tax-administration-supported-greeces-economic-recovery](https://www.imf.org/en/news/articles/2026/05/14/cf-how-tax-administration-supported-greeces-economic-recovery)
+
+## Disclaimer
+
+This article was brought to life by extensive reading of the IMF report and other background material. The report and my set of notes was processed in several reiterative loops in Anthropic's Claude. The final report was fact-checked against the quoted and additional known and reputable sources, Finally proofread, corrected and edited manually.

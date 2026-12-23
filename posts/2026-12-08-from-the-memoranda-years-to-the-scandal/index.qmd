@@ -1,0 +1,552 @@
+---
+title: "From the Memoranda Years to the Scandal Years: The Affairs That Have Shaped the Mitsotakis Era, 2019–2026"
+description: "A guide to the scandals of the Mitsotakis era and to the institutions at their centre."
+date: 2026-12-08
+categories: [Politics, Justice]
+series: [accountability]
+image: opening.jpg
+image-alt: "The Greek government lined up on the steps of the prime minister's office."
+linkedin: "https://www.linkedin.com/pulse/from-memoranda-years-scandal-affairs-have-shaped-era-h%C3%B8jgaard-jvynf/"
+---
+
+![Greek government family photo. Photo source: Prime Minister’s press office](opening.jpg){fig-alt="The Greek government lined up on the steps of the prime minister's office."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/from-memoranda-years-scandal-affairs-have-shaped-era-h%C3%B8jgaard-jvynf/) on 8 December 2026.
+:::
+
+*Twenty-one cases, seven years and one recurring question. Who decides whether anyone answers for them, Parliament or the prosecutors? A guide for readers new to Greece to the scandals of the Mitsotakis era and to the institutions at their centre.*
+
+Since Kyriakos Mitsotakis became prime minister in July 2019, no single scandal has defined Greek politics. A cluster of cases has. A train crash that killed 57 people, an intelligence service that monitored the leader of an opposition party, and an EU farm-subsidy scheme allegedly paid out on false land declarations have dominated public debate for years. None of them is closed.
+
+What connects the cases is less the wrongdoing itself than the contest over who may investigate it. In Greece only Parliament can open a criminal case against a minister, and Parliament is controlled by the governing party. Since 2021 the European Public Prosecutor's Office has also investigated crimes against the EU budget in Greece. The friction between these two systems runs through most of the cases below.
+
+The article covers twenty-one cases from July 2019 to early December 2026. For each one it sets out what happened, what role the state played and where the case stands now. It keeps apart what courts or official reports have established, what prosecutors have charged, and what journalists, NGOs or opposition parties allege. Anyone not finally convicted is presumed innocent.
+
+The structure is simple. First comes the institutional background. Then a numbered list of the cases, followed by the cases themselves in seven thematic groups. A timeline, a closing section on patterns and public trust, a glossary of Greek terms, the notes and the sources complete the article.
+
+## Part 1. How accountability works in Greece
+
+## The government since 2019
+
+Nea Demokratia (Νέα Δημοκρατία), the centre-right party led by Kyriakos Mitsotakis, won the general election of 7 July 2019. It was re-elected with an outright majority in the repeat election of June 2023, and the next general election is due by mid-2027.
+
+One of the government's first acts was Law 4622/2019 on the "executive state" (επιτελικό κράτος). It centralised coordination in the Presidency of the Government and placed the National Intelligence Service (ΕΥΠ, EYP) directly under the Prime Minister's office. That choice later became central to the wiretapping affair, because the political chain of responsibility for EYP now ran to the Prime Minister's own office.
+
+## How a minister can be prosecuted
+
+Article 86 of the Greek Constitution, together with Law 3126/2003 on ministerial responsibility, gives Parliament the exclusive right to start criminal proceedings against current or former members of the government for acts committed in office. Parliament first sets up a preliminary investigation committee (προανακριτική επιτροπή). The plenary then votes on whether to refer the person to justice.
+
+If Parliament refers the case, a Judicial Council (Δικαστικό Συμβούλιο) of senior judges decides whether the evidence is strong enough for trial. A trial then takes place before the Special Court (Ειδικό Δικαστήριο), made up of judges from the Council of State and the Areios Pagos (Άρειος Πάγος), Greece's supreme court for civil and criminal cases. In practice the parliamentary majority decides whether a minister is investigated at all.
+
+Parliament can also set up inquiry committees (εξεταστικές επιτροπές). These examine facts but have no criminal consequences.
+
+## The domestic watchdogs
+
+The prosecutor of the Areios Pagos heads the Greek prosecution service and can order, archive or decline to reopen investigations. Several independent authorities also matter here. The Hellenic Authority for Communication Security and Privacy (ΑΔΑΕ, ADAE) audits lawful interception. The National Transparency Authority was created in 2019. The Hellenic Data Protection Authority rules on misuse of personal data, and the Greek Ombudsman (Συνήγορος του Πολίτη) investigates alleged abuses by police and coast guard.
+
+## The European layer
+
+The European Public Prosecutor's Office (EPPO) has had jurisdiction since 1 June 2021 over crimes against the EU budget, including in Greece. The European Commission publishes an annual Rule of Law Report with a chapter on Greece. On 7 February 2024 the European Parliament adopted a resolution on the rule of law and media freedom in Greece \[1\]. Finally, the European Court of Human Rights (ECHR) in Strasbourg hears individual complaints against Greece once domestic remedies are exhausted.
+
+## Part 2. The twenty-one cases at a glance
+
+A case is included if it happened or became public between July 2019 and December 2026, and if it either implicates the government, ministers, Nea Demokratia officials or state bodies, or became a national controversy about state accountability. Natural disasters as such are left out, and so is the Novartis affair, whose core events predate 2019.
+
+The list follows the order of Part 3. Cases 1–5 concern public safety and infrastructure, 6–9 surveillance, media and elections, 10–12 migration, borders and policing, 13–16 public money, 17–18 ministerial decisions in culture and health, 19 the rules of accountability themselves, and 20–21 family interests and public office. The numbers set the order of reading, not a ranking of importance. All twenty-one cases are treated equally and in comparable depth, and within each group the best-known case comes first.
+
+[![Cases 1-12](picture-1.png){.tall fig-alt="Overview of cases 1 to 12: the Tempi rail disaster, the alteration of the crash site, the Athens FIR blackout, the Violanta factory explosion, PFAS at Ellinikon, Predator and EYP wiretapping, the Petsas list, the murder of Giorgos Karaivaz, the diaspora voter emails, the Pylos shipwreck, pushbacks and the prosecution of humanitarian workers, and police use of force at protests."}](picture-1.png)
+
+[![Cases 13-21](picture-2.png){.tall fig-alt="Overview of cases 13 to 21: the OPEKEPE subsidy fraud, the TEXAN recycling kiosks, the Horiatiko tax network, the GSEE training funds, the Lignadis affair, the newborn DNA agreement, Article 86 and the Floridis amendment, the Tsavdaridis bonus points, and the Liakos direct awards."}](picture-2.png)
+
+***A searchable Scandals & Institutional Accountability Explorer for a better overview of the cases can be found here:***
+
+<https://madshenrikhoejgaard.github.io/explorers/mitsotakis-accountability.html>
+
+## Part 3. The cases
+
+Each case follows the same three steps. *What happened* sets out the facts and their sources. *The state's role* says where government, ministers or public bodies come in. *Where it stands* gives the position in early December 2026.
+
+## A. Public safety and infrastructure
+
+**1. The Tempi rail disaster**
+
+**What happened.** Shortly before midnight on 28 February 2023, the Intercity 62 from Athens to Thessaloniki collided head-on with a freight train near Tempi in Thessaly. Fifty-seven people died, many of them students. The passenger train had been sent onto the wrong track at Larissa station, and the remote signalling that should have prevented the collision was not working \[2\].
+
+That signalling was the subject of Contract 717, signed in 2014 for completion by 2016. On 12 December 2023 the EPPO charged 23 suspects, 18 of them public officials \[3\], noting that the project was still unfinished more than nine years after signature. Further charges against 16 suspects \[4\] followed on 28 May 2025.
+
+The official investigator, EODASAAM, published its report RL01-2025 on 27 February 2025. It pointed to missing safety systems, understaffing and chronic neglect. On the most disputed question, the fireball after the impact, it found that the trains' equipment and recorded cargo could not explain it, and that simulations suggested the possible presence of an unknown fuel \[5\]. The Press Project \[6\] reported the report's finding that between five and seven of the 57 victims died in the fire.
+
+Claims that the freight train carried illegal cargo remain disputed. The then Supreme Court prosecutor, Georgia Adeilini, ordered an urgent preliminary investigation into the report's findings \[7\]. In April 2025 EODASAAM's deputy president, Christos Papadimitriou, resigned after contradictory public statements about the fireball \[8\]. Protothema \[9\] reported internal dissent over the fuel hypothesis. No court has settled the question.
+
+On the second anniversary, 28 February 2025, a general strike and protests took place across the country. Police put the national turnout at about 325,000 \[10\], and other estimates ran higher. In September 2025 Panos Ruçi (Πάνος Ρούτσι), whose son Denis died in the crash, began a hunger strike outside Parliament. He ended it on 7 October 2025, after 23 days, when prosecutors approved exhumations and toxicological tests \[11\].
+
+**The state's role.** Direct. The track and its safety systems belonged to state companies (OSE and its subsidiary ERGOSE), regulated by the Railway Regulatory Authority and overseen by the Ministry of Transport. In Piraeus on 2 October 2025, European Chief Prosecutor Laura Kövesi said Article 86 had prevented the EPPO from investigating fully in both the Tempi and OPEKEPE cases \[12\].
+
+**Where it stands.** The main criminal trial opened in Larissa on 23 March 2026 against 36 defendants from OSE, ERGOSE, Hellenic Train, the regulator and the ministry, 33 of them on felony charges \[13\]. On 27 November 2026 former Transport Minister Kostas A. Karamanlis appeared before Supreme Court investigating judge Ilias Giarenis as a defendant on a misdemeanour charge of breach of duty, which concerns delays in railway modernisation projects before the crash \[14\].
+
+**2. The alteration of the Tempi crash site**
+
+**What happened.** Within days of the collision, soil and debris were removed and parts of the site were covered with gravel and crushed asphalt before all remains and evidence had been collected. Greeks call this the μπάζωμα, the "filling in". According to the Judicial Council, about 300 cubic metres of material were removed and the resurfacing changed the scene in ways that could hinder the collection of evidence \[15\].
+
+**The state's role.** Direct. Christos Triantopoulos, then deputy minister to the Prime Minister, resigned in February 2025 amid allegations over the handling of the site \[16\]. In April 2025 Parliament voted to refer him to the judicial process under Article 86 \[17\].
+
+**Where it stands.** On 29 September 2026 the Judicial Council referred Triantopoulos to the Special Court on a misdemeanour charge of breach of duty, together with four others, among them former Thessaly regional governor Kostas Agorastos \[18\]. Triantopoulos denies ordering any alteration of the site \[19\]. The judges of the Special Court were drawn by lot in Parliament on 30 October 2026, and reports differ on whether the trial will open in December 2026 or early in 2027 \[16, 19\].
+
+**3. The Athens FIR blackout**
+
+**What happened.** On the morning of 4 January 2026, interference disrupted the radio frequencies used by air traffic controllers in the Athens Flight Information Region, and Greek airspace was closed for several hours \[20\]. Controllers could still see aircraft on radar but could not talk to them \[21\]. Investigators traced the fault to a defective antenna in the Geraneia mountains \[22\].
+
+**The state's role.** Direct. Air navigation is run by the Hellenic Civil Aviation Authority under the Ministry of Infrastructure and Transport. A government-appointed panel found that the outage was partly due to outdated communications systems and not a cyberattack, and on 14 January 2026 the authority's governor, Giorgos Saounatsos, resigned \[23\]. Air traffic controllers have long pointed to understaffing and outdated equipment \[24\], and in February 2026 a further radar outage disrupted Athens airport \[25\].
+
+**Where it stands.** The investigators judged the incident low-risk for flight safety \[23\]. No criminal charges had been reported by early December 2026.
+
+**4. The Violanta factory explosion**
+
+**What happened.** On 26 January 2026 an explosion and fire destroyed much of the Violanta biscuit factory outside Trikala and killed five women workers \[26, 27\]. Investigators attributed the blast to a propane leak \[28\].
+
+**The state's role.** Indirect but central to the debate. The plant operated under licences, fire-safety certificates and labour inspections issued by regional and state services. The prosecutor's order directs investigators to examine every public authority involved in approving and overseeing the plant, including regional development services, urban planning authorities and the Fire Service \[29\]. Investigators have seized the company's files from the regional development directorate going back to its founding \[30\].
+
+**Where it stands.** The owner, the plant's safety technician and a shift technician were first arrested on charges of manslaughter by negligence \[28\]. The owner was later remanded in custody on upgraded felony charges \[27, 31\]. No responsibility has been found against public officials.
+
+**5. PFAS contamination at Ellinikon**
+
+**What happened.** On 26 November 2026, Reporters United and Le Monde, as part of the Forever Pollution Project, published measurements made with Professor Nasos Stasinakis of the University of the Aegean. They showed high concentrations of PFAS, the so-called forever chemicals, in groundwater and soil around the former Athens airport. Lamda Development is turning the site into The Ellinikon, a luxury district. Greek outlets reporting the findings cited groundwater levels up to 1,720 times the EU limit \[32\].
+
+**The state's role.** Regulation and disclosure. The state sold the site for redevelopment, and the findings raise the question of what public authorities knew about contamination there and what they required of the developer.
+
+**Where it stands.** These are journalistic findings. A statement from a local branch of the opposition party Nea Aristera blamed both business and the state \[33\], but no official investigation had been reported by early December 2026.
+
+## B. Surveillance, media and elections
+
+**6. Predator spyware and EYP wiretapping**
+
+**What happened.** In 2022 it emerged that the phones of financial journalist Thanasis Koukakis and of PASOK leader Nikos Androulakis had been targeted with Predator, a commercial spyware product marketed by the Intellexa consortium. Both had also been under legal surveillance by EYP on national-security grounds. On 5 August 2022 the head of EYP, Panagiotis Kontoleon, and the secretary-general of the Prime Minister's office, Grigoris Dimitriadis, resigned \[34\]. Dimitriadis is the Prime Minister's nephew \[35\].
+
+Mitsotakis said he had not known about the surveillance of Androulakis, which he called legal but "politically unacceptable" \[35\]. The government denied using Predator. A parliamentary inquiry committee examined the case in the autumn of 2022, but its conclusions remained classified \[36\]. In May 2023 the European Parliament's PEGA committee concluded that in Greece spyware had been used "on an ad hoc basis for political and financial gains" \[37\].
+
+**The state's role.** Direct in the case of EYP, which had been placed under the Prime Minister's office by Law 4622/2019. Whether the state was also behind the Predator infections is the core question, and it remains contested.
+
+**Where it stands.** On 30 July 2024 the Supreme Court prosecutor's office closed the investigation into state involvement. Deputy prosecutor Achilleas Zisis had found no link between Predator and state agencies and judged EYP's surveillance legal, and four private individuals were sent to trial \[38\]. On 26 February 2026 an Athens misdemeanour court convicted the four, Intellexa founder Tal Dilian, Sara Hamou, Felix Bitzios and Giannis Lavranos, of offences that include violating the confidentiality of communications. The sentences are suspended pending appeal, and the court ordered further investigation of other individuals \[39, 40\].
+
+On 27 April 2026 Supreme Court prosecutor Konstantinos Tzavellas found insufficient new evidence and declined to reopen the case \[41\]. In July 2026 lawyer Zacharias Kesses, who represents victims, said Dilian had stated in an Israeli court filing that Predator was sold to Greek authorities, and petitioned for the case to be reopened \[42, 43\]. In August 2026 Areios Pagos prosecutor Evangelos Bakelas rejected requests to reopen from former Prime Minister Antonis Samaras, himself a target, from former minister Christos Spirtzis and from Kesses \[44\]. The four convicted have appealed, and the appeal trial is pending \[45\].
+
+**7. The "Petsas list"**
+
+**What happened.** During the first COVID-19 lockdown the government funded a public-information campaign, "Μένουμε Σπίτι" (We Stay Home). On 6 July 2020 government spokesman Stelios Petsas released a list showing that €19,832,000 had gone to media outlets \[46\]. The largest single payment, €1,029,200, went to SKAI TV \[47\].
+
+**The state's role.** Direct, since the money was public. The European Parliament's resolution of 7 February 2024 \[1\] listed the distribution, including payments to non-existent websites and blogs, among its concerns about media freedom in Greece. Human Rights Watch later documented the use of state funds to sway coverage \[48\].
+
+**Where it stands.** There have been no judicial proceedings. The case remains a reference point in the debate on state advertising and press freedom. In the RSF World Press Freedom Index, Greece has been the lowest-ranked EU member state every year since 2022 and stood 86th of 180 in 2026 \[49, 50\].
+
+**8. The murder of Giorgos Karaivaz**
+
+**What happened.** The crime reporter Giorgos Karaivaz was shot dead outside his home in Athens on 9 April 2021. Two brothers were arrested on 28 April 2023. On 31 July 2024 the Athens Mixed Jury Court acquitted both on grounds of reasonable doubt, against the prosecutor's request for conviction \[51\]. RSF reported that shortly before the verdict a CD holding data from the journalist's phone was found damaged \[52\].
+
+**The state's role.** The case concerns the effectiveness of the police and judicial investigation into the killing of a journalist.
+
+**Where it stands.** The murder is unsolved and no one has been convicted \[53\].
+
+**9. The diaspora voter email affair**
+
+**What happened.** In March 2024 Greeks abroad who had registered for postal voting received campaign emails from Nea Demokratia MEP Anna-Michelle Asimakopoulou. The emails used contact data held by the Interior Ministry. The ministry's secretary-general, Michalis Stavrianoudakis, resigned \[54\], and the party removed its secretary for diaspora affairs, Nikos Theodoropoulos, from his post \[55\].
+
+**The state's role.** Direct, since data held by a ministry were misused. In Decision 16/2024, announced on 27 May 2024, the Hellenic Data Protection Authority fined the Interior Ministry €400,000 and Asimakopoulou €40,000 \[56\]. In October 2024 it fined Nea Demokratia €40,000 for failing to protect personal data, and fined Theodoropoulos and another party official, Menios Koromilas, €10,000 each over the leak of a list of about 25,000 voters \[57, 58\].
+
+**Where it stands.** In April 2025 the Council of State annulled the fines on Nea Demokratia but upheld those on Asimakopoulou and the two party officials \[59\]. On 22 June 2026 an Athens misdemeanour court gave suspended prison sentences to four people, among them Asimakopoulou and Theodoropoulos, over the unauthorised use of the email addresses \[60\].
+
+## C. Migration, borders and policing
+
+**10. The Pylos shipwreck**
+
+**What happened.** On 14 June 2023 the overcrowded fishing boat Adriana sank in international waters off Pylos. At least 82 people died, and estimates of the dead run to about 650 \[61\]. The coast guard had monitored the boat for about 15 hours before it capsized \[62\]. Some survivors have alleged that the coast guard tried to tow the boat, which the coast guard denies \[61\].
+
+**The state's role.** Direct, since the conduct of the Hellenic Coast Guard is at issue. On 3 February 2025 the Greek Ombudsman, Andreas Pottakis, reported "clear indications" that eight senior coast guard officers had a case to answer for dereliction of search and rescue duties \[63\]. The Shipping Ministry replied that the report sought to shift the discussion from trafficking networks to the coast guard \[64\].
+
+**Where it stands.** In May 2025 the deputy prosecutor of the Piraeus Naval Court charged 17 coast guard members with felonies including causing a shipwreck \[65\]. They include the captain of the patrol boat and former coast guard chief Giorgos Alexandrakis. In November 2025, after an appeal by survivors' lawyers, the serving chief, Tryfon Kontizas, and three other senior officers were added, bringing the total to 21 \[66, 67\]. The case is still at the pre-trial stage, and survivors' lawyers continue to press for a trial \[68\].
+
+**11. Pushbacks and the prosecution of humanitarian workers**
+
+**What happened.** For years NGOs and media documented informal expulsions of migrants across the Evros river and in the Aegean. Successive governments denied them. On 7 January 2025, in A.R.E. v. Greece (no. 15783/21), the ECHR found violations of Articles 3, 5 and 13 of the Convention over the 2019 detention and pushback to Türkiye of a Turkish woman. The court also found strong indications of a "systematic practice" of pushbacks from Evros at the time, and awarded her €20,000. A companion case, G.R.J. v. Greece, was declared inadmissible \[69, 70\]. Spyridoula Katsoni and Mariana Gkliati have analysed what the judgment means for EU border governance \[71\].
+
+**The state's role.** Direct. The conduct of border forces, and of the prosecutors who charge people who help migrants at sea, is at issue. Amnesty International's Report 2025/26 recorded the start of a felony trial against 24 humanitarian workers who had assisted people in distress at sea \[72\].
+
+**Where it stands.** The ECHR judgment is final. The related prosecutions of humanitarian workers are ongoing.
+
+**12. Police use of force at protests**
+
+**What happened.** On 3 June 2026 Amnesty International published *Protests are not battlefields: Patterns of unlawful use of force by police and impunity in Greece*. The report rests on two years of research and more than 100 interviews. It found that police often use unnecessary or excessive force against peaceful protesters and journalists, including stun grenades and batons. It also found that Greek law on outdoor assembly falls short of international standards, and that the police oversight body EMIDIPA lacks staff and resources \[73\].
+
+**The state's role.** Direct. Policing and its oversight are state functions. The Hellenic Police has long maintained that complaints are investigated.
+
+**Where it stands.** These are NGO findings. No change of policy in response had been reported by early December 2026.
+
+## D. Public money, subsidies and procurement
+
+**13. The OPEKEPE subsidy fraud**
+
+**What happened.** OPEKEPE (ΟΠΕΚΕΠΕ) is the state agency that pays EU Common Agricultural Policy subsidies to Greek farmers. According to the EPPO, between 2019 and 2022 a significant number of people presented themselves as young or new farmers and obtained subsidy entitlements on the basis of false declarations, among them false claims to own or lease pasture land. In May 2025 the EPPO searched OPEKEPE's offices in an investigation into an alleged organised fraud scheme involving the agency's officials \[74\]. On 19 June 2025 it sent Parliament information on the possible involvement of two former agriculture ministers \[75\]. They are Makis Voridis and Lefteris Avgenakis, and both deny wrongdoing \[76\]. Voridis resigned as Migration Minister in June 2025 \[77\]. On 29 July 2025 Parliament approved Nea Demokratia's proposal for an inquiry committee by 166 votes \[78\], and on 30–31 July the party's majority rejected opposition proposals for a preliminary investigation of the two former ministers \[79\].
+
+**The state's role.** Central. The alleged fraud ran through a state agency under ministerial supervision. The government has decided to transfer OPEKEPE's functions to the Independent Authority for Public Revenue (AADE). Farmers mounted road blockades in December 2025, and their demands included dropping that transfer \[80\].
+
+**Where it stands.** On 1 April 2026 the EPPO asked Parliament to lift the immunity of 11 sitting MPs over acts allegedly committed in 2021 \[81\]. Two days later Civil Protection Minister Giannis Kefalogiannis, Rural Development Minister Kostas Tsiaras and Deputy Health Minister Dimitris Vartzopoulos, who were named in the EPPO case files, left the government \[82\]. On 22 April 2026 Parliament lifted the immunity of 13 Nea Demokratia MPs by large majorities, after the MPs themselves had asked for it \[83\]. On 16 July 2026 the EPPO charged 22 people with misdemeanour offences, including a former OPEKEPE president and four sitting MPs, Kostas Skrekas, Katerina Papakosta, Christos Boukoros and Maximos Senetakis. It archived the cases against seven other sitting MPs for lack of evidence \[84\]. The charges await trial, and other strands of the investigation continue.
+
+**14. The TEXAN recycling kiosks**
+
+**What happened.** Municipalities and regional waste authorities have bought automated "recycling kiosks" (σπιτάκια ανακύκλωσης) with EU funds. According to Politico, Attica's waste authority EDSNA had to return €2.9 million in 2023 over serious irregularities in its contract with the supplier TEXAN, which had been the only bidder at prices about five times the market level \[85\].
+
+On 26 November 2026 four people were arrested. Those arrested were Giannis Kourtakis (publisher of the newspaper Parapolitika), TEXAN's owners Apostolos and Panagiotis Mourgos, and Pavlos Ravanis (head of the recycling rewards company Antapodotiki Anakyklosi). They face charges including forming a criminal organisation, complicity in breach of trust, fraud against the EU's financial interests and money laundering \[86, 87\]. Greek Reporter put the suspected fraud at about €83 million, in a case centred on a 2020 procurement project \[88\]. Kourtakis denies any illegal act \[86\].
+
+**The state's role.** Public procurement by local and regional authorities, and the management of EU funds. The City of Athens has moved to scrap its own recycling contract and to examine claims against TEXAN \[89\].
+
+**Where it stands.** The four have been charged and the EPPO investigation continues. None of the allegations has been tested in court.
+
+**15. The "Horiatiko" tax network**
+
+**What happened.** On 25 October 2026 police arrested Angelos Giannakopoulos, owner of the Horiatiko (Χωριάτικο) bakery chain, in an operation that led to 59 arrests \[90, 91\]. Investigators allege a network of hundreds of companies run through front men, and reported counts range from about 340 to 520 \[90, 92\]. Police put the network's outstanding debts above €95.5 million \[93\], and the suspected tax fraud has been put at about €170 million \[92\]. Among the defendants is Rizos Rizos, a former official of GENOP-DEI, the union of workers at the Public Power Corporation \[91\].
+
+**The state's role.** The case concerns how tax and social security enforcement failed to stop the alleged network for about a decade. No wrongdoing by public officials has been established.
+
+**Where it stands.** By 31 October 2026 ten defendants had been remanded in custody \[94\]. The investigation continues.
+
+**16. The GSEE training funds**
+
+**What happened.** On 5 February 2026 the head of the Anti-Money Laundering Authority, Charalambos Vourliotis, froze the bank accounts, safe-deposit boxes and shares of Giannis Panagopoulos, president of the General Confederation of Greek Workers (ΓΣΕΕ, GSEE), together with those of six other people and six companies. The probe concerns more than €73 million in state and EU funds for seven vocational training programmes run by GSEE-linked bodies between 2020 and 2025 \[95, 96\]. The alleged misappropriation has been put at about €2.1 million \[97\].
+
+**The state's role.** The funds were public, from state and EU sources. Financial prosecutor Panagiotis Kapsimalis ordered an urgent preliminary investigation \[96\].
+
+**Where it stands.** Panagopoulos has declared his innocence. PASOK, of which he is a long-standing member, suspended his party membership \[97\]. The prosecutor's investigation is ongoing.
+
+## E. Ministerial decisions in culture and health
+
+**17. The Lignadis affair**
+
+**What happened.** In 2019 Culture Minister Lina Mendoni appointed the actor and director Dimitris Lignadis artistic director of the National Theatre. He resigned in February 2021 amid allegations of sexual abuse during Greece's #MeToo wave and was arrested soon after \[98, 99\]. On 13 July 2022 the Athens Mixed Jury Court convicted him by majority of raping two minors in 2015 and imposed a combined sentence of 12 years, suspended pending appeal \[100\].
+
+**The state's role.** The case concerns a ministerial appointment to the head of a state institution. Mendoni rejected opposition calls to resign and said she had been deceived \[98\].
+
+**Where it stands.** The appeal trial began on 5 June 2026 after four postponements \[101\]. The appeal court also accepted the prosecution's appeal, so Lignadis is being tried on three counts \[102\]. Hearings continued on 30 November 2026 \[103\]. The first-instance conviction is not final.
+
+**18. The newborn DNA agreement**
+
+**What happened.** On 11 April 2025 Reporters United and the newspaper Efimerida ton Syntakton revealed a 15-page programmatic agreement signed on 17 May 2024 by Health Minister Adonis Georgiadis. The counterparties were two companies, RealGenix and Beginnings, represented by the US-based clinical geneticist Petros Tsipouras. The "First Steps" project was to sequence the whole genomes of 100,000 newborns, and the agreement gave the companies ownership of the research results. It contained no requirement for parental consent \[104\].
+
+**The state's role.** Direct, since a minister signed the agreement. The state Institute of Child Health refused to hand over blood samples without parental consent \[105\].
+
+**Where it stands.** Reporters United reports that the agreement collapsed within 49 days of the revelation \[104\]. FirstSteps said in June 2025 that it had ended its agreement with the Health Ministry for the second phase, citing the withdrawal of the Institute of Child Health \[106\]. No judicial proceedings have been reported.
+
+## F. The rules of accountability
+
+**19. Article 86, the EPPO and the Floridis amendment**
+
+**What happened.** Because Article 86 reserves the prosecution of ministers to Parliament, the EPPO can investigate officials and private individuals but must hand any file concerning a minister to Parliament. In Piraeus on 2 October 2025, Laura Kövesi said Article 86 had prevented the EPPO's investigation in both the OPEKEPE and Tempi cases \[12\]. Mitsotakis has proposed revising Article 86 as part of a wider constitutional revision that he launched in February 2026 \[107\]. A revision requires votes in two successive parliaments, and Parliament debated the proposals in July 2026 \[108\].
+
+On 19 May 2026 Parliament passed an amendment to the Code of Criminal Procedure, introduced by Justice Minister Giorgos Floridis, that creates a special procedure for serious crimes allegedly committed by sitting MPs \[109\]. Kövesi had already written to Floridis on 24 April and again on 19 May \[110\]. On 22 May 2026 she wrote to the European Commission under the EU's rule-of-law conditionality regulation, stating that the developments cast serious doubt on Greece's compliance with its duty of sincere cooperation under Article 4(3) of the Treaty on European Union \[111\]. After the criticism, Floridis added a corrective provision to the law \[110\], while government sources said the EPPO had been informed in advance \[112\].
+
+**The state's role.** That of legislator. Legal scholars are divided on the underlying question. In Verfassungsblog, Philippos-Georgios Kotsalis and Martin Heger \[113\] argue that EU law does not automatically override Article 86, because the Treaty requires respect for national legal systems and traditions in the area of justice.
+
+**Where it stands.** No Commission response had been reported by early December 2026, and the constitutional revision is not complete. Kövesi's term has ended. Andrés Ritter has been European Chief Prosecutor since 1 November 2026 \[114\].
+
+## G. Family interests and public office
+
+**20. The Tsavdaridis bonus points**
+
+**What happened.** In November 2026 the television channel MEGA reported that the daughter of Deputy Development Minister Lazaros Tsavdaridis had been listed on the roster of Pylaia's championship-winning junior women's handball team in name only \[115\]. A place on the team would have secured her the bonus points (μοριοδότηση) that athletes can receive in the national university entrance system. Parents later said she had never trained with the team \[116\]. Tsavdaridis said she held a valid player's licence and had been admitted to the School of Agriculture in Larissa on her own results, without any bonus \[115, 116\]. According to information published after his resignation, he had himself applied, as her guardian, for the 10% athletes' bonus, which also secured her a place at an education department in Rhodes. She did not enrol there, but the place could not then go to another candidate \[117\].
+
+**The state's role.** The case concerned a member of the government and the rules on university admission. The handball federation said there had been no illegality \[118\]. On 12 November Prime Minister Mitsotakis accepted Tsavdaridis's resignation, after his explanations were judged insufficient \[116\]. Government spokesman Pavlos Marinakis said that something can be legal without being ethical \[117\]. Deputy Interior Minister Vasilis Spanakis took over the post \[119\].
+
+**Where it stands.** On the Prime Minister's instructions, the Education Ministry and the General Secretariat of Sport are reviewing the whole framework of bonus points \[118\]. Education Minister Sofia Zacharaki announced on 12 November that the rules for athletes would change \[120\].
+
+**21. The Liakos direct awards**
+
+**What happened.** The reshuffle that followed Case 20 brought Vangelis Liakos, a Nea Demokratia MP, into the government on 12 November 2026 as Deputy Interior Minister, in the post Spanakis had held \[115\]. Within days, reports showed that six municipalities had given direct awards (απευθείας αναθέσεις), that is, contracts without a tender, worth about €1.14 million to the accounting office of one of his sisters \[121\]. Further reports concerned his second sister and a company in which one of the sisters has held a stake since 2021. According to To Vima, that company received direct awards worth €108,000 from the Athens urban rail company STASY between 2024 and 2026, and three contracts worth €34,800 in 2023 from a municipal company in Megara, which lies in Liakos's own constituency. Ta Nea put the total for the businesses linked to the two sisters at more than €1.5 million \[122\].
+
+**The state's role.** The contracts came from municipalities and other public bodies, and Liakos had just joined the ministry that supervises local government. He denied influencing any award or having any involvement in the businesses, and said that a sister who had worked as his parliamentary aide had resigned before he became deputy minister \[122\]. Government spokesman Pavlos Marinakis first rejected the idea of family responsibility. He later acknowledged possible conflicts of interest and said that businesses owned by ministers' relatives should not receive new public contracts once a minister is appointed \[122\]. Before Liakos resigned, the government had already narrowed his portfolio and given oversight of local government, which Spanakis had held, to Interior Minister Thodoris Livanios \[123\].
+
+**Where it stands.** Liakos resigned on 28 November 2026, fifteen days after he was sworn in \[123\]. He said he wanted to end what he called pre-election character assassination and vowed to keep fighting to clear his name. A government source said he had done the right thing. Some of the contracts are reportedly being examined by the financial prosecutor as part of an investigation into the Municipality of Spetses \[122\]. Mitsotakis was reported to be considering leaving the post vacant \[123\].
+
+## Part 4. Timeline, 2019–2026
+
+The timeline places the main events of the twenty-one cases in order, from the 2019 election to early December 2026. Each entry carries the case number used in Parts 2 and 3. It comes in four images: 2019–2023, 2024–2025, January–June 2026 and July–December 2026.
+
+[![Timeline 1 of 4, 2019–2023](picture-3.png){.tall fig-alt="Timeline from the election on 7 July 2019 to December 2023, with the Petsas list, the wiretapping resignations, the Tempi disaster and Pylos."}](picture-3.png)
+
+[![Timeline 2 of 4, 2024–2025](picture-4.png){.tall fig-alt="Timeline for 2024 and 2025, with the diaspora email fines, the Karaivaz acquittals, the European Court ruling on pushbacks, the Tempi protests and the OPEKEPE file."}](picture-4.png)
+
+[![Timeline 3 of 4, January–June 2026](picture-5.png){.tall fig-alt="Timeline from January to June 2026, with the airspace blackout, the Violanta explosion, the Predator convictions, the Tempi trial and the dispute over the European prosecutor."}](picture-5.png)
+
+[![Timeline 4 of 4, July–December 2026](picture-6.png){.tall fig-alt="Timeline from July to 28 November 2026, with charges, referrals, new cases and two resignations, followed by what is coming up."}](picture-6.png)
+
+## Part 5. Patterns, trust and the party landscape
+
+## Six recurring patterns
+
+**The majority decides.** Article 86 puts the decision to investigate ministers in the hands of the parliamentary majority. In Tempi, OPEKEPE and the wiretapping affair, how far the inquiry reached depended on how Nea Demokratia's majority voted. A separate provision, Article 62, governs the immunity of sitting MPs. On 22 April 2026 the majority lifted the immunity of 13 of the party's own MPs, at their own request.
+
+**A European prosecutor in domestic politics.** The EPPO has become a central actor in Greek accountability, through OPEKEPE, Contract 717 and TEXAN. Its relations with the government moved from routine cooperation to an open dispute over the Floridis amendment in May 2026.
+
+**The archive as an outcome.** The Areios Pagos prosecutor's office has declined three times to extend the wiretapping inquiry to state actors. The government presents this as respect for judicial independence. Deputy Prime Minister Kostis Hatzidakis said that "if new evidence emerges, the matter isn't over" \[124\]. Critics, including the opposition and press freedom groups, see a gap in accountability. Human Rights Watch described a pattern of conduct that undermines the rule of law in its May 2025 report *From Bad to Worse* \[48\].
+
+**Resignation as the main sanction.** For members of the government, the most common consequence so far has been resignation rather than a court ruling. Four left over OPEKEPE in June 2025 \[125\] and three more in April 2026 (Case 13). When Makarios Lazaridis quit as Deputy Rural Development Minister over questions about his academic degree later that month, To Vima counted the government's fourth resignation in a month \[126\]. In November 2026 two deputy ministers resigned less than three weeks apart (Cases 20 and 21). Resignation does not always end a career in government. Vartzopoulos, who left in April, returned as Deputy Health Minister in the November reshuffle \[119\].
+
+**Journalism first, oversight second.** Several cases were brought to light by investigative journalism rather than by oversight bodies. The newborn DNA agreement and the Ellinikon PFAS findings came from Reporters United and its partners. Both resignations of November 2026 followed media reports (Cases 20 and 21).
+
+**The cases are linked.** EYP's position under the Prime Minister's office ties the wiretapping affair to the 2019 executive-state law. EPPO jurisdiction ties OPEKEPE, Tempi and TEXAN together, and the Floridis amendment ties all three to the rules in Case 19. State advertising ties the Petsas list to Greece's press-freedom rankings.
+
+## Public trust
+
+Trust in the national government fell from 32% in 2023 to 24% in 2025, against an OECD average of 40%. Trust in Parliament fell from 32% to 25%, and in political parties from 17% to 15% \[127, 128\]. In a Metron Analysis poll published in September 2026, 66% said Greece was moving in the wrong direction \[129\].
+
+## The party landscape
+
+The scandals have fed into electoral politics without displacing Nea Demokratia from first place in the polls. Former Prime Minister Antonis Samaras was expelled from the party in November 2024 after sharp criticism of Mitsotakis and the foreign minister \[130\]. By late November 2026 he was touring the country and laying the groundwork for a possible new party to the right of Nea Demokratia \[131\]. Maria Karystianou, who lost her daughter at Tempi and became the best-known voice of the victims' relatives, launched her party, Hope for Democracy, on 21 May 2026 \[132\]. On 26 May 2026 Alexis Tsipras launched the Greek Left Alliance (Ελληνική Αριστερή Συμπαράταξη, ELAS), pledging to restore the rule of law and the independence of institutions \[133\]. An Alco poll published at the end of May put Nea Demokratia at 23.5% and ELAS second at 12.8%, ahead of PASOK at 10% \[134\]. Reviewing 2025 in the Political Data Yearbook, the political scientists Harris Mylonas and Lamprini Rori found Nea Demokratia stuck at around 28–30% in the polls, well below the level needed for a single-party majority. They pointed to a possible "ungovernability" scenario after the next election \[135\]. The opposition is more fragmented than before, and the next general election is due by mid-2027.
+
+## Part 6. Glossary of Greek terms
+
+The glossary explains the Greek terms and abbreviations used in the article, with a transliteration and a short English definition.
+
+[![Glossary of Greek terms used in the article](picture-7.png){.tall fig-alt="Glossary of Greek terms and abbreviations used in the article, with transliteration and meaning, in four groups: government and politics, accountability and the courts, agencies and authorities, and case words."}](picture-7.png)
+
+## Part 7. Notes
+
+Numbers in square brackets in the text refer to these notes. Where a source is cited more than once, it keeps its first number.
+
+1.  European Parliament, [Resolution of 7 February 2024 on the rule of law and media freedom in Greece, Official Journal version](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202406334), 7 February 2024.
+2.  AP via ClickOnDetroit, [Trial opens over Greek train crash that killed 57, many of them students](https://www.clickondetroit.com/news/world/2026/03/23/trial-opens-over-greek-train-crash-that-killed-57-many-of-them-students/), 23 March 2026.
+3.  EPPO, [Greece: EPPO charges 23 suspects with crimes involving railway signalling systems](https://www.eppo.europa.eu/en/news/greece-eppo-charges-23-suspects-crimes-involving-railway-signalling-systems), 12 December 2023.
+4.  EPPO, [Greece: EPPO brings additional charges against 16 suspects](https://www.eppo.europa.eu/en/media/news/greece-eppo-brings-additional-charges-against-16-suspects-crimes-involving-railway), 28 May 2025.
+5.  To Vima, [EODASAAM report: cause of Tempi train fireball remains unclear](https://www.tovima.com/politics/eodasaam-report-cause-of-tempi-train-fireball-remains-unclear/), 27 February 2025.
+6.  The Press Project, [Long-awaited report on Tempe case](https://thepressproject.gr/long-awaited-report-on-tempe-case-possible-presence-of-unreported-fuel-lost-evidence-lack-of-railway-safety-understaffing-underfunding/), February 2025.
+7.  The Press Project, [Supreme Court prosecutor orders urgent investigation into the EODASAAM report](https://thepressproject.gr/the-greek-supreme-court-prosecutor-has-ordered-an-urgent-investigation-into-the-findings-of-the-eodasaam-report/), 2025.
+8.  Protothema, [The deputy president of EODASAAM, Christos Papadimitriou, has resigned](https://en.protothema.gr/2025/04/09/breaking-news-the-deputy-president-of-eodasaam-christos-papadimitriou-has-resigned/), 9 April 2025.
+9.  Protothema, [EODASAAM, Ghent and the claims of illegal cargo](https://en.protothema.gr/2025/04/07/tragedy-in-tempi-eodasam-ghent-and-the-lies-about-illegal-cargo-on-the-train/), 7 April 2025.
+10. RTÉ, [Greece protests on Tempi anniversary](https://www.rte.ie/news/europe/2025/0228/1499493-greece-protests), 28 February 2025.
+11. Greek Reporter, [Ruçi ends hunger strike](https://greekreporter.com/2025/10/08/panos-ruci-ends-hunger-strike-prosecutors-allow-exhumation-toxicological-tests-tempi-victims/), 8 October 2025.
+12. Protothema, [Kövesi in Piraeus on OPEKEPE, Tempi and cooperation with Greek authorities](https://en.protothema.gr/2025/10/02/kovesi-corruption-exists-everywhere-not-just-in-greece-excellent-cooperation-with-greek-authorities-what-she-said-about-opekepe-and-tempi/), 2 October 2025.
+13. Greek City Times, [Tempi trial commences with 36 defendants](https://greekcitytimes.com/2026/03/23/tempi-train-disaster-trial-commences-with-36-defendants/), 23 March 2026.
+14. To Vima, [Karamanlis appears in court under tight security in Tempi case](https://www.tovima.com/society/karamanlis-appears-in-court-under-tight-security-in-tempi-case/), November 2026.
+15. To Vima, [Tempi ruling details judges’ case against Triantopoulos and Agorastos](https://www.tovima.com/politics/tempi-ruling-details-judges-case-against-triantopoulos-agorastos/), 2026.
+16. Greek City Times, [Greek Parliament draws judges for Tempi crash site tampering trial](https://greekcitytimes.com/2026/10/31/greek-parliament-draws-judges-for-tempi-crash-site-tampering-trial/), 31 October 2026.
+17. The Press Project, [Greek Parliament refers former minister Triantopoulos to judicial council amid opposition outcry](https://thepressproject.gr/greek-parliament-refers-former-minister-triantopoulos-to-judicial-council-amid-opposition-outcry/), April 2025.
+18. Protothema, [Triantopoulos referred to Special Court](https://en.protothema.gr/2026/09/29/christos-triantopoulos-referred-to-special-court-over-alteration-of-tempi-train-crash-site/), 29 September 2026.
+19. To Vima, [Triantopoulos to face Special Court over Tempi crash site](https://www.tovima.com/politics/triantopoulos-to-face-special-court-over-tempi-crash-site), September 2026.
+20. AeroTime, [Greek probe opens after air traffic radio blackout](https://www.aerotime.aero/articles/greek-probe-opens-flights-grounded-air-traffic-radio-blackout), 5 January 2026.
+21. Daily Sabah (AFP), [Rare airspace shutdown in Greece exposes outdated systems](https://www.dailysabah.com/business/transportation/rare-airspace-shutdown-in-greece-exposes-outdated-systems/amp), January 2026.
+22. Greek City Times, [Athens FIR antenna failure](https://greekcitytimes.com/2026/01/06/athens-fir-blackout-antenna-failure-geraneia-january-2026/), 6 January 2026.
+23. Reuters via Yahoo News, [Greek airspace blackout linked to old systems, not cyberattack, report says](https://www.yahoo.com/news/articles/greek-airspace-blackout-linked-old-090644803.html), 14 January 2026.
+24. To Vima, [Grounded in Athens: how Greece’s busiest airport buckles under air traffic pressure](https://www.tovima.com/travel/grounded-in-athens-how-greeces-busiest-airport-buckles-under-air-traffic-pressure/).
+25. To Vima, [Radar outage disrupts Athens International Airport](https://www.tovima.com/society/radar-outage-disrupts-athens-international-airport/), 19 February 2026.
+26. Euronews via Yahoo News, [Deadly explosion at biscuit factory in central Greece](https://www.yahoo.com/news/articles/least-four-people-dead-massive-124025076.html), 26 January 2026.
+27. To Vima, [Violanta owner remanded in custody after deadly blast](https://www.tovima.com/society/violanta-owner-remanded-in-custody-after-deadly-blast/), 2026.
+28. The National Herald, [Three arrested for Violanta blast, propane leak caused explosion](https://www.thenationalherald.com/three-persons-arrested-for-blast-at-violanta-factory-propane-leak-caused-explosion/), January 2026.
+29. To Vima, [Prosecutors order probe into Violanta blast](https://www.tovima.com/society/greek-prosecutors-order-probe-into-violanta-factory-blast/), January 2026.
+30. Protothema, [Violanta prosecutorial investigation](https://en.protothema.gr/2026/01/30/prosecutorial-investigation-into-responsibility-for-the-violanta-tragedy-what-is-being-examined), 30 January 2026.
+31. To Vima, [Trikala factory blast owner held on felony charge](https://www.tovima.com/society/trikala-factory-blast-owner-held-on-felony-charge/), 15 February 2026.
+32. [cibum.gr](http://cibum.gr/), [Ellinikon: PFAS up to 1,720 times the EU limit in groundwater](https://cibum.gr/nea/perivallon-viosimotita/elliniko-aionia-chimika-pfas-eos-kai-1-720-fores-pano-apo-to-orio-tis-ee-se-ypogeia-nera-apokalyptika-stoicheia-ereynas/), November 2026.
+33. Nea Aristera, [Statement on toxic pollution at Ellinikon and the responsibility of business and state](https://neaaristera.gr/anakoinoseis-diloseis/elliniko-toxiki-rypansi-epicheirimatikes-kai-kratikes-efthynes/), November 2026.
+34. AP via Star Tribune, [Greece’s intelligence chief resigns amid spyware scandal](https://www.startribune.com/greeces-intelligence-chief-resigns-amid-spyware-scandal/600195969), 5 August 2022.
+35. OCCRP, [Greek PM distances himself from wiretapping scandal that rocked the country](https://www.occrp.org/en/27-ccwatch/cc-watch-briefs/16653-greek-pm-distances-himself-from-wiretapping-scandal-that-rocked-the-country), 9 August 2022.
+36. Euronews (AP), [Greece urged to dig harder on phone surveillance scandal](https://www.euronews.com/2022/11/04/greece-urged-to-dig-harder-on-phone-surveillance-scandal), 4 November 2022.
+37. European Parliament, [Spyware: MEPs sound alarm on threat to democracy and demand reforms (PEGA committee press release)](https://www.europarl.europa.eu/news/en/press-room/20230505IPR84901/spyware-meps-sound-alarm-on-threat-to-democracy-and-demand-reforms), May 2023.
+38. Protothema, [Supreme Court report on wiretapping: no connection between Predator and state services](https://en.protothema.gr/?p=535885), 30 July 2024.
+39. To Vima, [Guilty verdict in Greece’s Predator spyware trial](https://www.tovima.com/society/guilty-verdict-in-greeces-predator-spyware-trial/), 26 February 2026.
+40. heise online, [Wiretapping scandal: spyware manufacturer sentenced to prison in Greece](https://heise.de/-11192077), February 2026.
+41. Greek City Times, [Tzavellas declines to revive Predator case](https://greekcitytimes.com/2026/04/28/no-grounds-revive-predator-wiretap-case-top-prosecutor-tzavellas/), 28 April 2026.
+42. dnews, [Lawyer says Intellexa founder admitted in Israeli court filing to selling Predator to Greek authorities](https://www.dnews.gr/eidhseis/news-in-english/599541/lawyer-says-intellexa-founder-admitted-in-israeli-court-filing-to-selling-predator-to-greek-authorities), 14 July 2026.
+43. To Vima, [Kesses files petition to reopen Greek Predator case](https://www.tovima.com/politics/kesses-files-petition-to-reopen-greek-predator-case/), July 2026.
+44. Rua, [Predator case returned to the archive](https://en.rua.gr/2026/08/08/the-predator-case-was-returned-to-the-archive-areopagus-refused-samaras-spirtzis-and-the-wiretapping-victims/), 8 August 2026.
+45. Greek City Times, [Intellexa executives sentenced to 8 years in Greece’s Predator spyware scandal](https://greekcitytimes.com/2026/02/27/predator-spyware-greece-intellexa-sentenced/), 27 February 2026.
+46. Ethnos, [The Petsas list](https://www.ethnos.gr/Politics/article/114047/listapetsatomasterchefmetonkybernhtikoekprosopohadiafaneiakaitamme), 6 July 2020.
+47. [aftodioikisi.gr](http://aftodioikisi.gr/), [Petsas list: €4.7 million to six channels, SKAI the “champion”](https://www.aftodioikisi.gr/ipourgeia/lista-petsa-4-7-ekat-se-exi-kanalia-quot-protathlitis-quot-o-skai/), July 2020.
+48. Human Rights Watch, [From Bad to Worse: The Deterioration of Media Freedom in Greece](https://www.hrw.org/report/2025/05/08/bad-worse/deterioration-media-freedom-greece), 8 May 2025.
+49. Reporters Without Borders, [Greece country page, World Press Freedom Index 2026](https://rsf.org/en/country/greece).
+50. iMEdD Lab, [RSF Index 2026: press freedom worldwide hits record low](https://lab.imedd.org/en/rsf-index-2026-press-freedom-worldwide-hits-record-low/), 2026.
+51. Protothema, [Karaivaz acquittals](https://en.protothema.gr/2024/07/31/trial-of-karaiwaz-two-defendants-acquitted-due-to-doubts/), 31 July 2024.
+52. Reporters Without Borders, [Acquittal in trial over killing of Giorgos Karaivaz](https://rsf.org/en/acquittal-trial-over-killing-greek-journalist-giorgos-karaivaz-rsf-saddened-week-impunity), July 2024.
+53. International Press Institute, [Who killed Giorgos Karaivaz?](https://ipi.media/who-killed-giorgos-karaivaz-greece/).
+54. AMNA, [Secretary General of the Interior Ministry Stavrianoudakis resigns over emails sent to Greeks abroad](https://www.amna.gr/en/article/804786/Secretary-General-of-the-Interior-Ministry-Stavrianoudakis-resigns-over-emails-sent-to-Greeks-abroad), March 2024.
+55. iefimerida, [Major data breach sanctioned](https://iefimerida.gr/english/major-data-breach-sanctioned), May 2024.
+56. Lawspot, [Data Protection Authority fines MEP and Interior Ministry](https://www.lawspot.gr/nomika-nea/apdph-prostimo-40000-eyro-se-eyrovoyleyti-kai-400000-eyro-sto-ypoyrgeio-esoterikon-gia/), 27 May 2024.
+57. The Press Project, [New Democracy fined €40,000 by Data Protection Authority over Asimakopoulou email leak scandal](https://thepressproject.gr/new-democracy-fined-e40000-by-data-protection-authority-over-asimakopoulou-email-leak-scandal/), October 2024.
+58. The Greek Herald, [Greece’s ruling party fined over diaspora email data breach](https://greekherald.com.au/news/greeces-ruling-party-fined-over-diaspora-email-data-breach), October 2024.
+59. AMNA, [CoS cancels fines imposed on ND, upholds those on party officials over leaked emails of Greek voters abroad](https://amna.gr/en/article/897553/CoS-cancels-fines-imposed-on-ND--upholds-those-on-party-officials-over-leaked-emails-of-Greek-voters-abroad), April 2025.
+60. Protothema, [Former New Democracy MEP among four convicted over leak of expatriate Greek voters’ emails](https://en.protothema.gr/2026/06/22/former-new-democracy-mep-among-four-convicted-over-leak-of-expatriate-greek-voters-emails/), 22 June 2026.
+61. The Maritime Executive, [Chief of Hellenic Coast Guard faces charges for migrant boat sinking](https://maritime-executive.com/article/chief-of-hellenic-coast-guard-faces-charges-for-migrant-boat-sinking), 6 November 2025.
+62. Reuters via Malay Mail, [Greek ombudsman: coast guard failed to act in deadly 2023 migrant shipwreck](https://www.malaymail.com/news/world/2025/02/14/greek-ombudsman-coast-guard-failed-to-act-in-deadly-2023-migrant-shipwreck/166667), 14 February 2025.
+63. Reuters via The Star, [Greek Ombudsman suggests disciplinary charges over 2023 deadly migrant shipwreck](https://www.thestar.com.my/news/world/2025/02/03/greek-ombudsman-suggests-disciplinary-charges-over-2023-deadly-migrant-shipwreck), 3 February 2025.
+64. AMNA, [Maritime affairs ministry responds to the Ombudsman’s report on the Pylos shipwreck](https://amna.gr/print/881596), February 2025.
+65. Middle East Eye, [Greek court charges 17 coastguards over Pylos shipwreck](https://www.middleeasteye.net/news/greek-court-charges-17-coastguards-over-deadly-2023-pylos-shipwreck), May 2025.
+66. Greek City Times, [Greek coastguard chief faces prosecution over deadly 2023 migrant shipwreck](https://greekcitytimes.com/2025/11/07/greece-migrant-crisis/), 7 November 2025.
+67. Refugee Support Aegean, [Pylos shipwreck: prosecution against the head of the coast guard](https://rsaegean.org/en/pylos-shipwreck-prosecution-against-the-head-of-the-coast-guard/), November 2025.
+68. [in.gr](http://in.gr/), [Pylos shipwreck: justice demanded](https://www.in.gr/2026/06/13/greece/nayagio-tis-pylou-ziteitai-dikaiosyni-gia-tin-polynekri-tragodia/), 13 June 2026.
+69. European Court of Human Rights, [Rulings concerning Greece](https://www.echr.coe.int/w/rulings-concerning-greece) (A.R.E. v. Greece, no. 15783/21, 7 January 2025).
+70. Euronews, [European court rules Greece illegally deported migrant in landmark case](https://www.euronews.com/2025/01/07/european-court-rules-greece-illegally-deported-migrant-in-landmark-case), 7 January 2025.
+71. Spyridoula Katsoni and Mariana Gkliati, Völkerrechtsblog, [From Denial to Accountability: Systematic Pushbacks and Enforced Disappearances in Greece and the Future of EU Border Governance](https://voelkerrechtsblog.org/from-denial-to-accountability/), 12 May 2025.
+72. Amnesty International, [Greece country page and Report 2025/26](https://www.amnesty.org/en/location/europe-and-central-asia/western-central-and-south-eastern-europe/greece/).
+73. Amnesty International, [Greece: Dangerous policing tactics have turned peaceful protests into battlefields](https://www.amnesty.org/en/latest/news/2026/06/greece-dangerous-policing-tactics-have-turned-peaceful-protests-into-battlefields/), 3 June 2026.
+74. EPPO, [Greece: EPPO probes OPEKEPE officials over alleged organised agricultural subsidy fraud and corruption](https://www.eppo.europa.eu/en/media/news/greece-eppo-probes-opekepe-officials-over-alleged-organised-agricultural-subsidy-fraud), 20 May 2025.
+75. EPPO, [Alleged misuse of EU agricultural funds: EPPO submits information to Hellenic Parliament](https://www.eppo.europa.eu/en/media/news/alleged-misuse-eu-agricultural-funds-eppo-submits-information-to-hellenic-parliament), 19 June 2025.
+76. dnews, [Parliamentary meltdown over OPEKEPE probe clouds Greek political landscape](https://www.dnews.gr/eidhseis/news-in-english/539254/parliamentary-meltdown-over-opekepe-probe-clouds-greek-political-landscape), July 2025.
+77. Neos Kosmos, [Greece’s migration minister latest to quit in widening EU subsidies scandal](https://neoskosmos.com/en/2025/06/28/news/greece/greeces-migration-minister-latest-to-quit-in-widening-eu-subsidies-scandal/), 28 June 2025.
+78. Protothema, [Parliament approves ND’s proposal for inquiry into OPEKEPE case with 166 votes](https://en.protothema.gr/2025/07/29/parliament-approves-nds-proposal-for-inquiry-into-opekepe-case-with-166-votes/), 29 July 2025.
+79. Protothema, [OPEKEPE: ND stood alone in rejecting the preliminary investigation committee](https://en.protothema.gr/2025/07/31/opekepe-nd-stood-alone-in-rejecting-the-preliminary-investigation-committee-tricks-and-a-post-midnight-outburst-in-parliament/), 31 July 2025.
+80. Protothema, [The farmers’ demands: they do not want OPEKEPE’s control transferred to AADE](https://en.protothema.gr/2025/12/14/see-all-the-farmers-demands-to-the-government-they-do-not-want-opekepes-control-to-be-transferred-to-aade), 14 December 2025.
+81. EPPO, [Greece: New developments in EPPO’s probe into large-scale agricultural subsidy fraud](https://www.eppo.europa.eu/en/media/news/greece-new-developments-eppos-probe-large-scale-agricultural-subsidy-fraud), 1 April 2026.
+82. Protothema, [Reshuffle 2026: the ministers named in the OPEKEPE case files leave the government](https://www.protothema.gr/politics/article/1798230/live-oi-anakoinoseis-gia-ton-anashimatismo/), 3 April 2026.
+83. Keep Talking Greece, [Parliament lifts immunity of 13 MPs](https://www.keeptalkinggreece.com/2026/04/22/parliament-vote-lift-immunity-13-new-democracy-mps/), 22 April 2026.
+84. Protothema, [OPEKEPE charges](https://en.protothema.gr/2026/07/16/european-public-prosecutors-office-brings-charges-against-four-of-11-sitting-mps-over-opekepe-case/), 16 July 2026.
+85. Pagenews, [Politico: EU probes Greece over mismanagement of recycling funds](https://www.pagenews.gr/2025/08/25/english-edition/politico-eu-probes-greece-over-mismanagement-of-recycling-funds), 25 August 2025.
+86. Greek City Times, [Kourtakis denies wrongdoing](https://greekcitytimes.com/2026/11/27/yiannis-kourtakis-denies-wrongdoing-recycling-funds-arrest/), 27 November 2026.
+87. dnews, [European prosecutors intensify recycling probe](https://www.dnews.gr/eidhseis/news-in-english/625692/european-prosecutors-intensify-probe-into-greece-s-recycling-network), November 2026.
+88. Greek Reporter, [EU prosecutors probe suspected €83 million recycling funds fraud in Greece](https://greekreporter.com/2026/11/27/greece-recycling-kiosk-scandal/), 27 November 2026.
+89. dnews, [Athens moves to scrap recycling contract](https://www.dnews.gr/eidhseis/news-in-english/625700/athens-moves-to-scrap-recycling-contract-as-eu-fraud-probe-widens), November 2026.
+90. To Vima, [Horiatiko: straw men, 520 firms, an 80-year-old accountant](https://www.tovima.com/society/to-horiatiko-straw-men-520-firms-an-80-year-old-accountant/), October 2026.
+91. Protothema, [The Horiatiko case and the role of Rizos Rizos](https://en.protothema.gr/2026/10/27/the-horiatiko-case-500-companies-angelos-giannakopouloss-business-ventures-in-mykonos-and-rhodes-and-the-role-of-rizos-rizos/), 27 October 2026.
+92. Protothema, [Horiatiko overview](https://en.protothema.gr/2026/10/27/all-we-know-so-far-about-the-horiatiko-scandal-149-accused-58-arrested-and-340-companies-linked-to-alleged-e170m-tax-fraud-network/), 27 October 2026.
+93. Protothema, [Two more remanded in custody in Horiatiko bakery fraud case](https://en.protothema.gr/?p=926618), 30 October 2026.
+94. Greek City Times, [Daughter of chief accountant jailed in bakery tax evasion case](https://greekcitytimes.com/2026/10/31/daughter-of-chief-accountant-jailed-in-bakery-tax-evasion-case/), 31 October 2026.
+95. Protothema, [GSEE asset freeze](https://en.protothema.gr/2026/02/05/the-anti-money-laundering-authority-has-frozen-the-bank-accounts-of-gsees-panagopoulos-over-alleged-misappropriation-of-funds/), 5 February 2026.
+96. [in.gr](http://in.gr/), [Greek labour union chief probed over alleged €73m embezzlement](https://www.in.gr/2026/02/09/english-edition/greek-labor-union-chief-probed-alleged-e73m-embezzlement/amp/), 9 February 2026.
+97. Protothema, [Panagopoulos profile](https://en.protothema.gr/2026/02/05/giannis-panagopoulos-who-is-the-eternal-gsse-president-under-investigation-for-embezzling-e2-1-million/), 5 February 2026.
+98. Taipei Times (AFP), [Greek theatre director arrested, culture minister under pressure](https://www.taipeitimes.com/News/world/archives/2021/02/22/2003752666), 22 February 2021.
+99. Euronews, [Former director of Greece’s National Theatre charged with rape](https://www.euronews.com/2021/02/20/former-director-of-greece-s-national-theatre-charged-with-rape), 20 February 2021.
+100. Efimerida ton Syntakton, [Lignadis free until appeal despite conviction](https://www.efsyn.gr/ellada/dikaiosyni/351991_ektos-fylakis-o-lignadis-mehri-efeteio-para-tin-katadikastiki-apofasi), July 2022.
+101. Newsit, [Lignadis appeal postponed to 5 June 2026](https://www.newsit.gr/ellada/dimitris-lignadis-anavlithike-i-diki-tou-sto-efeteio-gia-to-2026-stis-5-iouniou-2026-to-efeteio/4522440/).
+102. Insider, [Prosecution appeal against Lignadis accepted](https://www.insider.gr/eidiseis/414041/antimetopos-me-aystiroteri-poiniki-metaheirisi-o-dimitris-lignadis-dekti-i-efesi).
+103. Efimerida ton Syntakton, [Lignadis appeal trial hearing](https://www.efsyn.gr/ellada/1520934/diki-lignadi-i-sygklonistiki-katathesi-toy-nikoy-s-me-to-metoo-pira-tharros-na-ton-kataggeilo/), 1 December 2026.
+104. Reporters United, [DNA for sale? The untold story of Greece’s newborn screening scandal](https://www.reportersunited.gr/?p=16922) (Greek original 11 April 2025, with Efimerida ton Syntakton).
+105. The European Correspondent, [Update: Greek newborns’ DNA is now safe](https://www.europeancorrespondent.com/r/update-greek-newborns-dna-is-now-safe), 1 July 2025.
+106. GenomeWeb, [In Brief: Greece’s FirstSteps](https://www.genomeweb.com/node/641616), 2025.
+107. To Vima, [Greek Prime Minister launches bid to revise constitution](https://www.tovima.com/politics/greek-prime-minister-launches-bid-to-revise-constitution), February 2026.
+108. Greek City Times, [Greek Prime Minister urges constitutional reform](https://greekcitytimes.com/2026/07/25/greek-prime-minister-urges-for-constitutional-reform/), 25 July 2026.
+109. Agence Europe, [EPPO questions European Commission about Greek reform limiting its investigations targeting MPs](https://agenceurope.eu/en/bulletin/article/13874/17/eppo-questions-european-commission-about-greek-reform-limiting-its-investigations-targeting-mps), May 2026.
+110. To Vima, [Letters expose rift with EU prosecutors](https://www.tovima.com/politics/letters-expose-rift-between-greece-and-eu-prosecutors/), May 2026.
+111. EPPO, [Statement regarding recent developments affecting the effective and independent functioning of the EPPO in Greece](https://www.eppo.europa.eu/en/node/1305), 22 May 2026.
+112. euro2day, [Sources: Kövesi not surprised by changes in legislation](https://www.euro2day.gr/en/article/2352472/sources-kovesi-not-surprised-by-changes-in-legisla), May 2026.
+113. Philippos-Georgios Kotsalis and Martin Heger, Verfassungsblog, [Why Primacy Operates Differently in the Area of Freedom, Security and Justice](https://verfassungsblog.de/greece-eppo-afsj/), 15 April 2026.
+114. Council of the EU, [European Public Prosecutor’s Office](https://www.consilium.europa.eu/en/policies/eppo/).
+115. To Vima, [Government announces mini-reshuffle after Tsavdaridis resigns](https://www.tovima.com/politics/government-announces-mini-reshuffle-after-tsavdaridis-resigns/), 12 November 2026.
+116. To Vima, [Deputy Development Minister resigns over handball scandal](https://www.tovima.com/politics/deputy-development-minister-resigns-over-handball-scandal/), 12 November 2026.
+117. Newmoney, [Marinakis on Tsavdaridis’s departure: something can be legal but not ethical](https://www.newmoney.gr/roh/politiki/marinakis-gia-tin-apochorisi-tsavdaridi-kati-bori-na-ine-nomimo-alla-ochi-ithiko/), November 2026.
+118. SKAI, [The legal and the ethical in the Tsavdaridis case](https://www.skai.gr/news/politics/to-nomimo-kai-to-ithiko-tis-ypothesis-tsavdaridi), 13 November 2026.
+119. Protothema, [Greek government reshuffle: Spanakis moves to Development Ministry, Vartzopoulos returns to Health, Liakos appointed to Interior](https://en.protothema.gr/2026/11/12/greek-government-reshuffle-spanakis-moves-to-development-ministry-vartzopoulos-returns-to-health-liakos-appointed-to-interior/), 12 November 2026.
+120. Ministry of Education, Religious Affairs and Sports, [Sofia Zacharaki: the framework for bonus points for distinguished athletes is changing](https://www.minedu.gov.gr/site/71153-12-11-26-sophia-zacharake-allazei-to-plaisio-moriodoteses-ton-diakrithenton-athleton-dikaiosyne-axiokratia-kai-telos-sta-parathyra), 12 November 2026.
+121. [aftodioikisi.gr](http://aftodioikisi.gr/), [Liakos responds on the €1.14 million paid to his sister by six municipalities](https://www.aftodioikisi.gr/politiki/liakos-ti-apanta-gia-ta-1-14-ekat-eyro-stin-adelfi-toy-apo-exi-dimoys/), November 2026.
+122. To Vima, [Deputy Interior Minister Liakos resigns amid controversy over awarded contracts](https://www.tovima.com/politics/dep-interior-minister-liakos-resigns-amid-controversy-over-awarded-contracts/), 28 November 2026.
+123. To Vima, [Mitsotakis weighs leaving ministerial post vacant after Liakos exit](https://www.tovima.com/politics/mitsotakis-weighs-leaving-ministerial-post-vacant-after-liakos-exit/), November 2026.
+124. Athens Times, [Hatzidakis on the wiretapping case](https://athens-times.com/hatzidakis-on-wiretapping-case-justice-cannot-be-delivered-on-demand/), April 2026.
+125. Greek Reporter, [Top ministers resign amid farm subsidies scandal in Greece](https://greekreporter.com/2025/06/27/top-ministers-resign-farm-subsidies-scandal-greece/), 27 June 2025.
+126. To Vima, [Fourth resignation for Mitsotakis government in a month as Lazaridis quits](https://www.tovima.com/politics/fourth-resignation-for-mitsotakis-government-in-a-month-as-lazaridis-quits), 18 April 2026.
+127. OECD, [Survey on Drivers of Trust in Public Institutions 2026 Results: Greece](https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_c88c8869-en/greece_320ebbf3-en.html).
+128. To Vima, [OECD trust report](https://www.tovima.com/society/oecd-report-greeks-trust-in-government-institutions-decline/), June 2026.
+129. Protothema, [Metron Analysis poll: share saying the country is heading the wrong way falls to 66%](https://en.protothema.gr/?p=901759), 24 September 2026.
+130. Anadolu Agency, [Greece’s ruling party expels ex-premier over blasting government](https://aa.com.tr/en/europe/greece-s-ruling-party-expels-ex-premier-over-blasting-government/3395742), 16 November 2024.
+131. To Vima, [Samaras courts disaffected voters as New Democracy rift grows](https://www.tovima.com/politics/samaras-courts-disaffected-voters-as-new-democracy-rift-grows/), November 2026.
+132. Reuters via The Star, [Mother of Greek train crash victim launches political party](https://www.thestar.com.my/news/world/2026/05/22/mother-of-greek-train-crash-victim-launches-political-party), 22 May 2026.
+133. Reuters via The Star, [Tsipras makes comeback with new political party](https://www.thestar.com.my/news/world/2026/05/27/greece039s-leftist-firebrand-tsipras-makes-comeback-with-new-political-party), 27 May 2026.
+134. To Vima, [Poll: Tsipras’ EL.A.S. vaults to second, ND lead cut to 10.7 points](https://www.tovima.com/politics/poll-tsipras-el-a-s-vaults-to-second-nd-lead-cut-to-10-7pts/), May 2026.
+135. Harris Mylonas and Lamprini Rori, Political Data Yearbook, [Greece: Political developments and data in 2025: Governing under pressure](https://doi.org/10.1017/S2047884426100123), 2026.
+
+## Part 8. Sources
+
+Sources are grouped by type and, for the press, by language. Link texts describe each item, and Greek titles are translated.
+
+## Official and institutional
+
+- European Parliament, [Resolution of 7 February 2024 on the rule of law and media freedom in Greece, Official Journal version](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202406334), 7 February 2024
+- EPPO, [Greece: EPPO charges 23 suspects with crimes involving railway signalling systems](https://www.eppo.europa.eu/en/news/greece-eppo-charges-23-suspects-crimes-involving-railway-signalling-systems), 12 December 2023
+- EPPO, [Greece: EPPO brings additional charges against 16 suspects](https://www.eppo.europa.eu/en/media/news/greece-eppo-brings-additional-charges-against-16-suspects-crimes-involving-railway), 28 May 2025
+- European Parliament, [Spyware: MEPs sound alarm on threat to democracy and demand reforms (PEGA committee press release)](https://www.europarl.europa.eu/news/en/press-room/20230505IPR84901/spyware-meps-sound-alarm-on-threat-to-democracy-and-demand-reforms), May 2023
+- European Court of Human Rights, [Rulings concerning Greece](https://www.echr.coe.int/w/rulings-concerning-greece) (A.R.E. v. Greece, no. 15783/21, 7 January 2025)
+- EPPO, [Greece: EPPO probes OPEKEPE officials over alleged organised agricultural subsidy fraud and corruption](https://www.eppo.europa.eu/en/media/news/greece-eppo-probes-opekepe-officials-over-alleged-organised-agricultural-subsidy-fraud), 20 May 2025
+- EPPO, [Alleged misuse of EU agricultural funds: EPPO submits information to Hellenic Parliament](https://www.eppo.europa.eu/en/media/news/alleged-misuse-eu-agricultural-funds-eppo-submits-information-to-hellenic-parliament), 19 June 2025
+- EPPO, [Greece: New developments in EPPO’s probe into large-scale agricultural subsidy fraud](https://www.eppo.europa.eu/en/media/news/greece-new-developments-eppos-probe-large-scale-agricultural-subsidy-fraud), 1 April 2026
+- EPPO, [Statement regarding recent developments affecting the effective and independent functioning of the EPPO in Greece](https://www.eppo.europa.eu/en/node/1305), 22 May 2026
+- Council of the EU, [European Public Prosecutor’s Office](https://www.consilium.europa.eu/en/policies/eppo/)
+- Ministry of Education, Religious Affairs and Sports, [Sofia Zacharaki: the framework for bonus points for distinguished athletes is changing](https://www.minedu.gov.gr/site/71153-12-11-26-sophia-zacharake-allazei-to-plaisio-moriodoteses-ton-diakrithenton-athleton-dikaiosyne-axiokratia-kai-telos-sta-parathyra), 12 November 2026
+- OECD, [Survey on Drivers of Trust in Public Institutions 2026 Results: Greece](https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_c88c8869-en/greece_320ebbf3-en.html)
+
+## Academic and scholarly
+
+- Spyridoula Katsoni and Mariana Gkliati, Völkerrechtsblog, [From Denial to Accountability: Systematic Pushbacks and Enforced Disappearances in Greece and the Future of EU Border Governance](https://voelkerrechtsblog.org/from-denial-to-accountability/), 12 May 2025
+- Philippos-Georgios Kotsalis and Martin Heger, Verfassungsblog, [Why Primacy Operates Differently in the Area of Freedom, Security and Justice](https://verfassungsblog.de/greece-eppo-afsj/), 15 April 2026
+- Harris Mylonas and Lamprini Rori, Political Data Yearbook, [Greece: Political developments and data in 2025: Governing under pressure](https://doi.org/10.1017/S2047884426100123), 2026
+
+## NGOs and watchdogs
+
+- Human Rights Watch, [From Bad to Worse: The Deterioration of Media Freedom in Greece](https://www.hrw.org/report/2025/05/08/bad-worse/deterioration-media-freedom-greece), 8 May 2025
+- Reporters Without Borders, [Greece country page, World Press Freedom Index 2026](https://rsf.org/en/country/greece)
+- iMEdD Lab, [RSF Index 2026: press freedom worldwide hits record low](https://lab.imedd.org/en/rsf-index-2026-press-freedom-worldwide-hits-record-low/), 2026
+- Reporters Without Borders, [Acquittal in trial over killing of Giorgos Karaivaz](https://rsf.org/en/acquittal-trial-over-killing-greek-journalist-giorgos-karaivaz-rsf-saddened-week-impunity), July 2024
+- International Press Institute, [Who killed Giorgos Karaivaz?](https://ipi.media/who-killed-giorgos-karaivaz-greece/)
+- Refugee Support Aegean, [Pylos shipwreck: prosecution against the head of the coast guard](https://rsaegean.org/en/pylos-shipwreck-prosecution-against-the-head-of-the-coast-guard/), November 2025
+- Amnesty International, [Greece country page and Report 2025/26](https://www.amnesty.org/en/location/europe-and-central-asia/western-central-and-south-eastern-europe/greece/)
+- Amnesty International, [Greece: Dangerous policing tactics have turned peaceful protests into battlefields](https://www.amnesty.org/en/latest/news/2026/06/greece-dangerous-policing-tactics-have-turned-peaceful-protests-into-battlefields/), 3 June 2026
+
+## Greek press and investigative media, in Greek
+
+- [cibum.gr](http://cibum.gr/), [Ellinikon: PFAS up to 1,720 times the EU limit in groundwater](https://cibum.gr/nea/perivallon-viosimotita/elliniko-aionia-chimika-pfas-eos-kai-1-720-fores-pano-apo-to-orio-tis-ee-se-ypogeia-nera-apokalyptika-stoicheia-ereynas/), November 2026
+- Nea Aristera, [Statement on toxic pollution at Ellinikon and the responsibility of business and state](https://neaaristera.gr/anakoinoseis-diloseis/elliniko-toxiki-rypansi-epicheirimatikes-kai-kratikes-efthynes/), November 2026
+- Ethnos, [The Petsas list](https://www.ethnos.gr/Politics/article/114047/listapetsatomasterchefmetonkybernhtikoekprosopohadiafaneiakaitamme), 6 July 2020
+- [aftodioikisi.gr](http://aftodioikisi.gr/), [Petsas list: €4.7 million to six channels, SKAI the “champion”](https://www.aftodioikisi.gr/ipourgeia/lista-petsa-4-7-ekat-se-exi-kanalia-quot-protathlitis-quot-o-skai/), July 2020
+- Lawspot, [Data Protection Authority fines MEP and Interior Ministry](https://www.lawspot.gr/nomika-nea/apdph-prostimo-40000-eyro-se-eyrovoyleyti-kai-400000-eyro-sto-ypoyrgeio-esoterikon-gia/), 27 May 2024
+- [in.gr](http://in.gr/), [Pylos shipwreck: justice demanded](https://www.in.gr/2026/06/13/greece/nayagio-tis-pylou-ziteitai-dikaiosyni-gia-tin-polynekri-tragodia/), 13 June 2026
+- Protothema, [Reshuffle 2026: the ministers named in the OPEKEPE case files leave the government](https://www.protothema.gr/politics/article/1798230/live-oi-anakoinoseis-gia-ton-anashimatismo/), 3 April 2026
+- Efimerida ton Syntakton, [Lignadis free until appeal despite conviction](https://www.efsyn.gr/ellada/dikaiosyni/351991_ektos-fylakis-o-lignadis-mehri-efeteio-para-tin-katadikastiki-apofasi), July 2022
+- Newsit, [Lignadis appeal postponed to 5 June 2026](https://www.newsit.gr/ellada/dimitris-lignadis-anavlithike-i-diki-tou-sto-efeteio-gia-to-2026-stis-5-iouniou-2026-to-efeteio/4522440/)
+- Insider, [Prosecution appeal against Lignadis accepted](https://www.insider.gr/eidiseis/414041/antimetopos-me-aystiroteri-poiniki-metaheirisi-o-dimitris-lignadis-dekti-i-efesi)
+- Efimerida ton Syntakton, [Lignadis appeal trial hearing](https://www.efsyn.gr/ellada/1520934/diki-lignadi-i-sygklonistiki-katathesi-toy-nikoy-s-me-to-metoo-pira-tharros-na-ton-kataggeilo/), 1 December 2026
+- Reporters United, [DNA for sale? The untold story of Greece’s newborn screening scandal](https://www.reportersunited.gr/?p=16922) (Greek original 11 April 2025, with Efimerida ton Syntakton)
+- Newmoney, [Marinakis on Tsavdaridis’s departure: something can be legal but not ethical](https://www.newmoney.gr/roh/politiki/marinakis-gia-tin-apochorisi-tsavdaridi-kati-bori-na-ine-nomimo-alla-ochi-ithiko/), November 2026
+- SKAI, [The legal and the ethical in the Tsavdaridis case](https://www.skai.gr/news/politics/to-nomimo-kai-to-ithiko-tis-ypothesis-tsavdaridi), 13 November 2026
+- [aftodioikisi.gr](http://aftodioikisi.gr/), [Liakos responds on the €1.14 million paid to his sister by six municipalities](https://www.aftodioikisi.gr/politiki/liakos-ti-apanta-gia-ta-1-14-ekat-eyro-stin-adelfi-toy-apo-exi-dimoys/), November 2026
+
+## Greek media, English editions
+
+- To Vima: [EODASAAM report: cause of Tempi train fireball remains unclear](https://www.tovima.com/politics/eodasaam-report-cause-of-tempi-train-fireball-remains-unclear/), 27 February 2025; [Karamanlis appears in court under tight security in Tempi case](https://www.tovima.com/society/karamanlis-appears-in-court-under-tight-security-in-tempi-case/), November 2026; [Tempi ruling details judges’ case against Triantopoulos and Agorastos](https://www.tovima.com/politics/tempi-ruling-details-judges-case-against-triantopoulos-agorastos/), 2026; [Triantopoulos to face Special Court over Tempi crash site](https://www.tovima.com/politics/triantopoulos-to-face-special-court-over-tempi-crash-site), September 2026; [Grounded in Athens: how Greece’s busiest airport buckles under air traffic pressure](https://www.tovima.com/travel/grounded-in-athens-how-greeces-busiest-airport-buckles-under-air-traffic-pressure/); [Radar outage disrupts Athens International Airport](https://www.tovima.com/society/radar-outage-disrupts-athens-international-airport/), 19 February 2026; [Violanta owner remanded in custody after deadly blast](https://www.tovima.com/society/violanta-owner-remanded-in-custody-after-deadly-blast/), 2026; [Prosecutors order probe into Violanta blast](https://www.tovima.com/society/greek-prosecutors-order-probe-into-violanta-factory-blast/), January 2026; [Trikala factory blast owner held on felony charge](https://www.tovima.com/society/trikala-factory-blast-owner-held-on-felony-charge/), 15 February 2026; [Guilty verdict in Greece’s Predator spyware trial](https://www.tovima.com/society/guilty-verdict-in-greeces-predator-spyware-trial/), 26 February 2026; [Kesses files petition to reopen Greek Predator case](https://www.tovima.com/politics/kesses-files-petition-to-reopen-greek-predator-case/), July 2026; [Horiatiko: straw men, 520 firms, an 80-year-old accountant](https://www.tovima.com/society/to-horiatiko-straw-men-520-firms-an-80-year-old-accountant/), October 2026; [Greek Prime Minister launches bid to revise constitution](https://www.tovima.com/politics/greek-prime-minister-launches-bid-to-revise-constitution), February 2026; [Letters expose rift with EU prosecutors](https://www.tovima.com/politics/letters-expose-rift-between-greece-and-eu-prosecutors/), May 2026; [Government announces mini-reshuffle after Tsavdaridis resigns](https://www.tovima.com/politics/government-announces-mini-reshuffle-after-tsavdaridis-resigns/), 12 November 2026; [Deputy Development Minister resigns over handball scandal](https://www.tovima.com/politics/deputy-development-minister-resigns-over-handball-scandal/), 12 November 2026; [Deputy Interior Minister Liakos resigns amid controversy over awarded contracts](https://www.tovima.com/politics/dep-interior-minister-liakos-resigns-amid-controversy-over-awarded-contracts/), 28 November 2026; [Mitsotakis weighs leaving ministerial post vacant after Liakos exit](https://www.tovima.com/politics/mitsotakis-weighs-leaving-ministerial-post-vacant-after-liakos-exit/), November 2026; [Fourth resignation for Mitsotakis government in a month as Lazaridis quits](https://www.tovima.com/politics/fourth-resignation-for-mitsotakis-government-in-a-month-as-lazaridis-quits), 18 April 2026; [OECD trust report](https://www.tovima.com/society/oecd-report-greeks-trust-in-government-institutions-decline/), June 2026; [Samaras courts disaffected voters as New Democracy rift grows](https://www.tovima.com/politics/samaras-courts-disaffected-voters-as-new-democracy-rift-grows/), November 2026; [Poll: Tsipras’ EL.A.S. vaults to second, ND lead cut to 10.7 points](https://www.tovima.com/politics/poll-tsipras-el-a-s-vaults-to-second-nd-lead-cut-to-10-7pts/), May 2026
+- The Press Project: [Long-awaited report on Tempe case](https://thepressproject.gr/long-awaited-report-on-tempe-case-possible-presence-of-unreported-fuel-lost-evidence-lack-of-railway-safety-understaffing-underfunding/), February 2025; [Supreme Court prosecutor orders urgent investigation into the EODASAAM report](https://thepressproject.gr/the-greek-supreme-court-prosecutor-has-ordered-an-urgent-investigation-into-the-findings-of-the-eodasaam-report/), 2025; [Greek Parliament refers former minister Triantopoulos to judicial council amid opposition outcry](https://thepressproject.gr/greek-parliament-refers-former-minister-triantopoulos-to-judicial-council-amid-opposition-outcry/), April 2025; [New Democracy fined €40,000 by Data Protection Authority over Asimakopoulou email leak scandal](https://thepressproject.gr/new-democracy-fined-e40000-by-data-protection-authority-over-asimakopoulou-email-leak-scandal/), October 2024
+- Protothema: [The deputy president of EODASAAM, Christos Papadimitriou, has resigned](https://en.protothema.gr/2025/04/09/breaking-news-the-deputy-president-of-eodasaam-christos-papadimitriou-has-resigned/), 9 April 2025; [EODASAAM, Ghent and the claims of illegal cargo](https://en.protothema.gr/2025/04/07/tragedy-in-tempi-eodasam-ghent-and-the-lies-about-illegal-cargo-on-the-train/), 7 April 2025; [Kövesi in Piraeus on OPEKEPE, Tempi and cooperation with Greek authorities](https://en.protothema.gr/2025/10/02/kovesi-corruption-exists-everywhere-not-just-in-greece-excellent-cooperation-with-greek-authorities-what-she-said-about-opekepe-and-tempi/), 2 October 2025; [Triantopoulos referred to Special Court](https://en.protothema.gr/2026/09/29/christos-triantopoulos-referred-to-special-court-over-alteration-of-tempi-train-crash-site/), 29 September 2026; [Violanta prosecutorial investigation](https://en.protothema.gr/2026/01/30/prosecutorial-investigation-into-responsibility-for-the-violanta-tragedy-what-is-being-examined), 30 January 2026; [Supreme Court report on wiretapping: no connection between Predator and state services](https://en.protothema.gr/?p=535885), 30 July 2024; [Karaivaz acquittals](https://en.protothema.gr/2024/07/31/trial-of-karaiwaz-two-defendants-acquitted-due-to-doubts/), 31 July 2024; [Former New Democracy MEP among four convicted over leak of expatriate Greek voters’ emails](https://en.protothema.gr/2026/06/22/former-new-democracy-mep-among-four-convicted-over-leak-of-expatriate-greek-voters-emails/), 22 June 2026; [Parliament approves ND’s proposal for inquiry into OPEKEPE case with 166 votes](https://en.protothema.gr/2025/07/29/parliament-approves-nds-proposal-for-inquiry-into-opekepe-case-with-166-votes/), 29 July 2025; [OPEKEPE: ND stood alone in rejecting the preliminary investigation committee](https://en.protothema.gr/2025/07/31/opekepe-nd-stood-alone-in-rejecting-the-preliminary-investigation-committee-tricks-and-a-post-midnight-outburst-in-parliament/), 31 July 2025; [The farmers’ demands: they do not want OPEKEPE’s control transferred to AADE](https://en.protothema.gr/2025/12/14/see-all-the-farmers-demands-to-the-government-they-do-not-want-opekepes-control-to-be-transferred-to-aade), 14 December 2025; [OPEKEPE charges](https://en.protothema.gr/2026/07/16/european-public-prosecutors-office-brings-charges-against-four-of-11-sitting-mps-over-opekepe-case/), 16 July 2026; [The Horiatiko case and the role of Rizos Rizos](https://en.protothema.gr/2026/10/27/the-horiatiko-case-500-companies-angelos-giannakopouloss-business-ventures-in-mykonos-and-rhodes-and-the-role-of-rizos-rizos/), 27 October 2026; [Horiatiko overview](https://en.protothema.gr/2026/10/27/all-we-know-so-far-about-the-horiatiko-scandal-149-accused-58-arrested-and-340-companies-linked-to-alleged-e170m-tax-fraud-network/), 27 October 2026; [Two more remanded in custody in Horiatiko bakery fraud case](https://en.protothema.gr/?p=926618), 30 October 2026; [GSEE asset freeze](https://en.protothema.gr/2026/02/05/the-anti-money-laundering-authority-has-frozen-the-bank-accounts-of-gsees-panagopoulos-over-alleged-misappropriation-of-funds/), 5 February 2026; [Panagopoulos profile](https://en.protothema.gr/2026/02/05/giannis-panagopoulos-who-is-the-eternal-gsse-president-under-investigation-for-embezzling-e2-1-million/), 5 February 2026; [Greek government reshuffle: Spanakis moves to Development Ministry, Vartzopoulos returns to Health, Liakos appointed to Interior](https://en.protothema.gr/2026/11/12/greek-government-reshuffle-spanakis-moves-to-development-ministry-vartzopoulos-returns-to-health-liakos-appointed-to-interior/), 12 November 2026; [Metron Analysis poll: share saying the country is heading the wrong way falls to 66%](https://en.protothema.gr/?p=901759), 24 September 2026
+- Greek Reporter: [Ruçi ends hunger strike](https://greekreporter.com/2025/10/08/panos-ruci-ends-hunger-strike-prosecutors-allow-exhumation-toxicological-tests-tempi-victims/), 8 October 2025; [EU prosecutors probe suspected €83 million recycling funds fraud in Greece](https://greekreporter.com/2026/11/27/greece-recycling-kiosk-scandal/), 27 November 2026; [Top ministers resign amid farm subsidies scandal in Greece](https://greekreporter.com/2025/06/27/top-ministers-resign-farm-subsidies-scandal-greece/), 27 June 2025
+- Greek City Times: [Tempi trial commences with 36 defendants](https://greekcitytimes.com/2026/03/23/tempi-train-disaster-trial-commences-with-36-defendants/), 23 March 2026; [Greek Parliament draws judges for Tempi crash site tampering trial](https://greekcitytimes.com/2026/10/31/greek-parliament-draws-judges-for-tempi-crash-site-tampering-trial/), 31 October 2026; [Athens FIR antenna failure](https://greekcitytimes.com/2026/01/06/athens-fir-blackout-antenna-failure-geraneia-january-2026/), 6 January 2026; [Tzavellas declines to revive Predator case](https://greekcitytimes.com/2026/04/28/no-grounds-revive-predator-wiretap-case-top-prosecutor-tzavellas/), 28 April 2026; [Intellexa executives sentenced to 8 years in Greece’s Predator spyware scandal](https://greekcitytimes.com/2026/02/27/predator-spyware-greece-intellexa-sentenced/), 27 February 2026; [Greek coastguard chief faces prosecution over deadly 2023 migrant shipwreck](https://greekcitytimes.com/2025/11/07/greece-migrant-crisis/), 7 November 2025; [Kourtakis denies wrongdoing](https://greekcitytimes.com/2026/11/27/yiannis-kourtakis-denies-wrongdoing-recycling-funds-arrest/), 27 November 2026; [Daughter of chief accountant jailed in bakery tax evasion case](https://greekcitytimes.com/2026/10/31/daughter-of-chief-accountant-jailed-in-bakery-tax-evasion-case/), 31 October 2026; [Greek Prime Minister urges constitutional reform](https://greekcitytimes.com/2026/07/25/greek-prime-minister-urges-for-constitutional-reform/), 25 July 2026
+- The National Herald, [Three arrested for Violanta blast, propane leak caused explosion](https://www.thenationalherald.com/three-persons-arrested-for-blast-at-violanta-factory-propane-leak-caused-explosion/), January 2026
+- dnews: [Lawyer says Intellexa founder admitted in Israeli court filing to selling Predator to Greek authorities](https://www.dnews.gr/eidhseis/news-in-english/599541/lawyer-says-intellexa-founder-admitted-in-israeli-court-filing-to-selling-predator-to-greek-authorities), 14 July 2026; [Parliamentary meltdown over OPEKEPE probe clouds Greek political landscape](https://www.dnews.gr/eidhseis/news-in-english/539254/parliamentary-meltdown-over-opekepe-probe-clouds-greek-political-landscape), July 2025; [European prosecutors intensify recycling probe](https://www.dnews.gr/eidhseis/news-in-english/625692/european-prosecutors-intensify-probe-into-greece-s-recycling-network), November 2026; [Athens moves to scrap recycling contract](https://www.dnews.gr/eidhseis/news-in-english/625700/athens-moves-to-scrap-recycling-contract-as-eu-fraud-probe-widens), November 2026
+- Rua, [Predator case returned to the archive](https://en.rua.gr/2026/08/08/the-predator-case-was-returned-to-the-archive-areopagus-refused-samaras-spirtzis-and-the-wiretapping-victims/), 8 August 2026
+- AMNA: [Secretary General of the Interior Ministry Stavrianoudakis resigns over emails sent to Greeks abroad](https://www.amna.gr/en/article/804786/Secretary-General-of-the-Interior-Ministry-Stavrianoudakis-resigns-over-emails-sent-to-Greeks-abroad), March 2024; [CoS cancels fines imposed on ND, upholds those on party officials over leaked emails of Greek voters abroad](https://amna.gr/en/article/897553/CoS-cancels-fines-imposed-on-ND--upholds-those-on-party-officials-over-leaked-emails-of-Greek-voters-abroad), April 2025; [Maritime affairs ministry responds to the Ombudsman’s report on the Pylos shipwreck](https://amna.gr/print/881596), February 2025
+- iefimerida, [Major data breach sanctioned](https://iefimerida.gr/english/major-data-breach-sanctioned), May 2024
+- The Greek Herald, [Greece’s ruling party fined over diaspora email data breach](https://greekherald.com.au/news/greeces-ruling-party-fined-over-diaspora-email-data-breach), October 2024
+- Neos Kosmos, [Greece’s migration minister latest to quit in widening EU subsidies scandal](https://neoskosmos.com/en/2025/06/28/news/greece/greeces-migration-minister-latest-to-quit-in-widening-eu-subsidies-scandal/), 28 June 2025
+- Keep Talking Greece, [Parliament lifts immunity of 13 MPs](https://www.keeptalkinggreece.com/2026/04/22/parliament-vote-lift-immunity-13-new-democracy-mps/), 22 April 2026
+- Pagenews, [Politico: EU probes Greece over mismanagement of recycling funds](https://www.pagenews.gr/2025/08/25/english-edition/politico-eu-probes-greece-over-mismanagement-of-recycling-funds), 25 August 2025
+- [in.gr](http://in.gr/), [Greek labour union chief probed over alleged €73m embezzlement](https://www.in.gr/2026/02/09/english-edition/greek-labor-union-chief-probed-alleged-e73m-embezzlement/amp/), 9 February 2026
+- euro2day, [Sources: Kövesi not surprised by changes in legislation](https://www.euro2day.gr/en/article/2352472/sources-kovesi-not-surprised-by-changes-in-legisla), May 2026
+- Athens Times, [Hatzidakis on the wiretapping case](https://athens-times.com/hatzidakis-on-wiretapping-case-justice-cannot-be-delivered-on-demand/), April 2026
+
+## International media and specialist press
+
+- AP via ClickOnDetroit, [Trial opens over Greek train crash that killed 57, many of them students](https://www.clickondetroit.com/news/world/2026/03/23/trial-opens-over-greek-train-crash-that-killed-57-many-of-them-students/), 23 March 2026
+- RTÉ, [Greece protests on Tempi anniversary](https://www.rte.ie/news/europe/2025/0228/1499493-greece-protests), 28 February 2025
+- AeroTime, [Greek probe opens after air traffic radio blackout](https://www.aerotime.aero/articles/greek-probe-opens-flights-grounded-air-traffic-radio-blackout), 5 January 2026
+- Daily Sabah (AFP), [Rare airspace shutdown in Greece exposes outdated systems](https://www.dailysabah.com/business/transportation/rare-airspace-shutdown-in-greece-exposes-outdated-systems/amp), January 2026
+- Reuters via Yahoo News, [Greek airspace blackout linked to old systems, not cyberattack, report says](https://www.yahoo.com/news/articles/greek-airspace-blackout-linked-old-090644803.html), 14 January 2026
+- Euronews via Yahoo News, [Deadly explosion at biscuit factory in central Greece](https://www.yahoo.com/news/articles/least-four-people-dead-massive-124025076.html), 26 January 2026
+- AP via Star Tribune, [Greece’s intelligence chief resigns amid spyware scandal](https://www.startribune.com/greeces-intelligence-chief-resigns-amid-spyware-scandal/600195969), 5 August 2022
+- OCCRP, [Greek PM distances himself from wiretapping scandal that rocked the country](https://www.occrp.org/en/27-ccwatch/cc-watch-briefs/16653-greek-pm-distances-himself-from-wiretapping-scandal-that-rocked-the-country), 9 August 2022
+- Euronews (AP), [Greece urged to dig harder on phone surveillance scandal](https://www.euronews.com/2022/11/04/greece-urged-to-dig-harder-on-phone-surveillance-scandal), 4 November 2022
+- heise online, [Wiretapping scandal: spyware manufacturer sentenced to prison in Greece](https://heise.de/-11192077), February 2026
+- The Maritime Executive, [Chief of Hellenic Coast Guard faces charges for migrant boat sinking](https://maritime-executive.com/article/chief-of-hellenic-coast-guard-faces-charges-for-migrant-boat-sinking), 6 November 2025
+- Reuters via Malay Mail, [Greek ombudsman: coast guard failed to act in deadly 2023 migrant shipwreck](https://www.malaymail.com/news/world/2025/02/14/greek-ombudsman-coast-guard-failed-to-act-in-deadly-2023-migrant-shipwreck/166667), 14 February 2025
+- Reuters via The Star, [Greek Ombudsman suggests disciplinary charges over 2023 deadly migrant shipwreck](https://www.thestar.com.my/news/world/2025/02/03/greek-ombudsman-suggests-disciplinary-charges-over-2023-deadly-migrant-shipwreck), 3 February 2025
+- Middle East Eye, [Greek court charges 17 coastguards over Pylos shipwreck](https://www.middleeasteye.net/news/greek-court-charges-17-coastguards-over-deadly-2023-pylos-shipwreck), May 2025
+- Euronews, [European court rules Greece illegally deported migrant in landmark case](https://www.euronews.com/2025/01/07/european-court-rules-greece-illegally-deported-migrant-in-landmark-case), 7 January 2025
+- Taipei Times (AFP), [Greek theatre director arrested, culture minister under pressure](https://www.taipeitimes.com/News/world/archives/2021/02/22/2003752666), 22 February 2021
+- Euronews, [Former director of Greece’s National Theatre charged with rape](https://www.euronews.com/2021/02/20/former-director-of-greece-s-national-theatre-charged-with-rape), 20 February 2021
+- The European Correspondent, [Update: Greek newborns’ DNA is now safe](https://www.europeancorrespondent.com/r/update-greek-newborns-dna-is-now-safe), 1 July 2025
+- GenomeWeb, [In Brief: Greece’s FirstSteps](https://www.genomeweb.com/node/641616), 2025
+- Agence Europe, [EPPO questions European Commission about Greek reform limiting its investigations targeting MPs](https://agenceurope.eu/en/bulletin/article/13874/17/eppo-questions-european-commission-about-greek-reform-limiting-its-investigations-targeting-mps), May 2026
+- Anadolu Agency, [Greece’s ruling party expels ex-premier over blasting government](https://aa.com.tr/en/europe/greece-s-ruling-party-expels-ex-premier-over-blasting-government/3395742), 16 November 2024
+- Reuters via The Star, [Mother of Greek train crash victim launches political party](https://www.thestar.com.my/news/world/2026/05/22/mother-of-greek-train-crash-victim-launches-political-party), 22 May 2026
+- Reuters via The Star, [Tsipras makes comeback with new political party](https://www.thestar.com.my/news/world/2026/05/27/greece039s-leftist-firebrand-tsipras-makes-comeback-with-new-political-party), 27 May 2026
+
+## A note on AI use
+
+The article and was drafted through a manually made outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.

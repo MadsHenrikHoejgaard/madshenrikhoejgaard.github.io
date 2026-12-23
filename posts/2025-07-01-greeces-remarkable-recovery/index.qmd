@@ -1,0 +1,218 @@
+---
+title: "Greece’s “Remarkable Recovery”: A Discrepancy Between Optimistic Projections and Lived Reality"
+description: "The Greek “Success Story” and the Double Economy"
+date: 2025-07-01
+categories: [Double Economy]
+series: [double-economy]
+image: opening.jpg
+image-alt: "Drawing of a street in two halves under a large euro coin. On the left people sit at a sunny cafe, on the right an old woman walks past a run-down building with graffiti."
+linkedin: "https://www.linkedin.com/pulse/greeces-remarkable-recovery-discrepancy-between-lived-h%C3%B8jgaard-ximqf/"
+---
+
+![(Grafitti: “Δεν ζούμε, επιβιώνουμε” – “We don’t live, we survive”)](opening.jpg){fig-alt="Drawing of a street in two halves under a large euro coin. On the left people sit at a sunny cafe, on the right an old woman walks past a run-down building with graffiti."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/greeces-remarkable-recovery-discrepancy-between-lived-h%C3%B8jgaard-ximqf/) on 1 July 2025.
+:::
+
+## 
+
+**By Mads Henrik Højgaard** *Project and Change Management \| Global Affairs \| Socioeconomic Analysis \| Cand.soc., MSc (Global Studies)*
+
+------------------------------------------------------------------------
+
+## The Official Narrative: Stability, Growth, and a European Success Story
+
+In the IMF *Finance & Development* magazine (June 2024), Greek Deputy Prime Minister and former minister of finance Konstantinos Hatzidakis frames Greece as a post-crisis triumph:
+
+([https://www.imf.org/en/Publications/fandd/issues/2025/06/greeces-remarkable-recovery-konstantinos-hatzidakis](https://www.imf.org/en/Publications/fandd/issues/2025/06/greeces-remarkable-recovery-konstantinos-hatzidakis))
+
+**Among the main points presented by Hadzidakis are:**
+
+- **Public debt** has decreased almost 55 percentage points of GDP.
+
+- The **primary surplus** reached 4.8 percent of GDP in 2024.
+
+- The overall **budget surplus** was 1.3 percent in 2024.
+
+- **Tackling tax evasion** is estimated to have increased revenues by almost 3 percent last year.
+
+- The **debt-to-GDP ratio** is projected to decline by an additional 20 percentage points by 2028.
+
+- **Primary surpluse**s are anticipated to be maintained close to 2.5 percent of GDP over the next few years.
+
+- There has been a significant rebound in **investment**.
+
+- **Exports** are historically high.
+
+This is, in macroeconomic terms, a notable turnaround. But beneath these surface-level metrics lies a far more uneven and exclusionary reality. And while the author presents these future projections with confidence, they are by definition not yet facts but rather strategic targets and expected outcomes based on current momentum and planned future actions.
+
+***Hope is not a Strategy.***
+
+------------------------------------------------------------------------
+
+![(Athens. Personal photo)](picture-1.jpg){fig-alt="People queuing at the ticket office of an Athens metro station."}
+
+## Living Standards: The Metrics Tell a Different Story
+
+OECD and Eurostat data consistently show that household well-being in Greece has not kept pace with macro recovery:
+
+- **Housing cost** overburden rate among the highest in the EU: 32.4% of renters spend over 40% of income on housing (Eurostat, 2024)
+
+- **Food prices** in Greece rose 37% between 2021–2024, while wages increased only 12% (eKathimerini, 2025)
+
+- 47% of Greeks report being unable to afford a one-week **holiday** annually (GreekReporter, 2024)
+
+- Greece ranks #1 in the EU for **child material deprivation**, affecting 1 in 3 children (Eurostat, 2024)
+
+In other words, Greece’s fiscal figures are healing, but the social tissue is still bruised. The positive development in several important macroeconomic indicators and figures are not felt by most Greek households, instead is the rising costs of living putting a strain on the daily life.
+
+------------------------------------------------------------------------
+
+![(Athens. Personal photo)](picture-2.jpg){fig-alt="Bookshop shelves marked economics in Greek and English."}
+
+## The Wage-Cost Asymmetry: Statistical Breakdown
+
+Deutsche Bank’s *Mapping the World’s Prices 2025* offers a damning comparative analysis:
+
+- Average net monthly **salary** in Athens: \$1,141 USD
+
+- Average **rent** for a 3-room apartment in central Athens: \$1,180 USD
+
+- Athens ranks 56th out of 69 global cities for wages, but top 30 for **housing costs** relative to income
+
+Meanwhile:
+
+- Over 50% of Greek workers are earning **wages** of less than €1,000/month (To Vima, 2025)
+
+- In 2024, **profits** exceeded income from work by €36.1 billion, a 69.5% increase from 2019's €21.3 billion difference. If aligned with the EU average, income from work would contribute €31 billion more to the economy, while profits would contribute €22 billion less. (eKathimerini, 2025)
+
+The distribution of wealth shows how inequality, as measured by the difference between income from profits and income from work, has increased significantly, meaning that the lived experience of the post-crisis everyday life is much different between a smaller group of wealthy Greeks and the larger part of the working population.
+
+These figures and the structural distortion was illustrated to the point in a recent headline in a Greek daily news platform:
+
+***"Living Like a Greek Is Great. Until You’re Paid Like One."***
+
+------------------------------------------------------------------------
+
+![(Athens. Bank of Greece. Personal photo)](picture-3.jpg){fig-alt="The Bank of Greece at night, with one person sitting alone by the entrance."}
+
+## Investment and Growth: A Dual Reality
+
+Minister Hatzidakis lauds record FDI (investment), but both OECD and Bank of Greece reports urge caution:
+
+- **Private investment** as a share of GDP: 13.5% for total investments and 7.7% for private business investment — lowest in the EU
+
+- RRF absorption (**EU Recovery Funds**): plagued by delays and limited absorption capacity, and they will eventually come to an end
+
+- **Research&Development** spending remains at 1.5% of GDP, compared to 2.3% EU average
+
+- 70% of FDI is in real estate and tourism, sectors with **low productivity spillovers**
+
+Even a solid rebound in investment is not a solid driver of the local economy if it is not "trickling down" into the local communities, strengthening local production and jobs. A flashy Casino in the new Ellenikon area or a five-star international hotel on Milos is pushing up the macroeconomic indicators, but the local stimulating effect can be limited.
+
+OECD confirms: **"Greece’s investment profile remains asset-focused, not innovation-driven."**
+
+------------------------------------------------------------------------
+
+![(Athens. Syntagma Metro. Personal photo)](picture-4.jpg){.tall fig-alt="Ticket gates and passengers in the Syntagma metro station, seen from above."}
+
+## Labour Market: Quantity Over Quality
+
+While unemployment is down to 10.4% in Q1 2025, structural weaknesses remain:
+
+- Youth unemployment: 26.7% in 2024, second-highest in the EU (OECD)
+
+- 53% of new jobs created since 2022 are in tourism, retail, and hospitality — low-wage, seasonal sectors (To Vima, 2025)
+
+- Labor productivity per hour worked is still 40% below the EU average (OECD)
+
+The Bank of Greece warns that employment quality is a major drag on long-term resilience:
+
+**“Real compensation per employee remains below 2019 levels.”**
+
+The issue of employment and jobs being effectively able to provide for the workers and their families, of not having to rely on seasonal jobs in the tourism industry, of having decent unemployment coverage and overtime payment is not directly measurable in the labour market statistics. It is well known that Greeks are among the Europeans with the longest working hours, but with a labour market structure so heavily reliant of tourism, retail and hospitality, the productivity is almost bound to be lagging behind the EU average.
+
+------------------------------------------------------------------------
+
+![(Source: Bank of Greece)](picture-5.png){width=640 fig-alt="White line drawing of the Bank of Greece building on blue."}
+
+## Bank of Greece: A Cautious Institutional Rebuttal
+
+The June 2025 *Note on the Greek Economy* adds measured skepticism to the success story:
+
+**Positive developments:**
+
+- **GDP growth** is stable
+
+- **Public debt** is falling
+
+- **Inflation** is under control
+
+**But:**
+
+- **Persistent Inflation**: HICP inflation remained high at 3.0% in 2024 and 3.3% in May 2025, driven by services.
+
+- **Widening Current Account Deficit**: The deficit grew in 2024 and early 2025, partly due to increased imports from investment.
+
+- **Lagging Investment**: Investment negatively impacted Q1 2025 GDP, with declines in construction, ICT, and transport due to project delays.
+
+- **Decreasing Household Savings**: Household dissaving reached -1.9% of GDP in 2024 as disposable income fell 2.6% in Q4 2024, potentially lagging consumption.
+
+- **Rising Labor Costs**: Unit Labour Costs increased in Q1 2025, as wage growth (up 5.9% in Q1 2025, 7.3% in 2024) outpaced productivity.
+
+- **Declining Industrial & Construction Output**: Industrial production fell in April 2025, particularly in manufacturing. Building permits have also declined since late 2024 due to regulatory uncertainty.
+
+- **Structural Labor Market Issues**: Challenges include skill gaps, strict part-time regulations, insufficient care services, low labor mobility, and disincentives in the tax/benefit system.
+
+- Persistent **Competition Barriers**: No progress on professional service entry barriers, and the retail sector's regulatory framework needs improvement. Further action is needed on competition impact assessment, non-tariff trade barriers, and SOE governance.
+
+The image is not a recovery built on inclusion—it is a technical stabilization built on minimal redistribution. And one that again is pointing to the increasing pressure in living costs for many families, some of whom are drawing on savings to get by. Another hidden obstacle to bringing the real economy alive and working is the long delays in the judicial system, effectively freezing funds and limiting activity.
+
+------------------------------------------------------------------------
+
+![](picture-6.jpg){fig-alt="Drawing: a bank with the Greek flag and a rising arrow, beside a man with his head in his hand, a sad child, a food basket and a falling euro."}
+
+The figures and breakdowns of the overall macroeconomic indicators convey a clear message: **The growth that is framing the "Success Story" has not trickled down to the majority of Greeks**.
+
+------------------------------------------------------------------------
+
+## Epilogue: Stability Without Shared Prosperity
+
+Greece has indeed exited its debt crisis. But it has not yet escaped the socio-economic fallout of a decade of austerity. If the optimistic forecasts and projections behind the government boasting are to come through and to be a lived progress for all, has yet to be seen.
+
+A truly remarkable recovery must be measured not just by fiscal health or market sentiment, but by whether citizens can live decently, raise families securely, and plan futures confidently.
+
+***Credit rating upgrades don’t feed children or pay rent.***
+
+The Greek state may be solvent again. But society, for many, is still under stress and hanging on tight.
+
+------------------------------------------------------------------------
+
+![(Athens. Personal photo)](picture-7.jpg){fig-alt="A dense sea of apartment blocks in Athens."}
+
+**Mads Henrik Højgaard** *Project and change management. European & global affairs. Socioeconomic critique. MSc, Cand.soc.*
+
+------------------------------------------------------------------------
+
+## 📚 Sources
+
+1.  Hatzidakis, K. (2024). *Greece’s Remarkable Recovery*. IMF Finance & Development.
+
+2.  OECD (2024). *Economic Survey of Greece*.
+
+3.  Bank of Greece (2025). *Note on the Greek Economy, June 2025*.
+
+4.  Deutsche Bank (2025). *Mapping the World’s Prices*.
+
+5.  GreekReporter (2024). *No Vacation for Half of Greeks*.
+
+6.  GreekReporter (2024). *Children in Greece Most Deprived in EU*.
+
+7.  To Vima (2025). *Living Like a Greek Is Great, Until You’re Paid Like One*.
+
+8.  To Vima (2025). *Productivity: A Stubborn Obstacle*.
+
+9.  eKathimerini (2025). *Prices vs Wages: The Great Asymmetry*.
+
+10. Eurostat (2024). *Housing & Poverty Indicators*.

@@ -5,6 +5,7 @@
 # ------------------------------------------------------------------
 
 project:
+  pre-render: _scripts/check_pictures.py
   type: website
   render:
     - "*.qmd"

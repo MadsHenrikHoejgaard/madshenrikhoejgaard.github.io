@@ -1,0 +1,145 @@
+---
+title: "Greece's Dual Economy and Dual Investment. Who Is the Recovery Really For?"
+description: "The Greek housing crisis and the Double Economy"
+date: 2026-04-16
+categories: [Double Economy, Housing, Inequality]
+series: [double-economy]
+image: opening.jpg
+image-alt: "Rooftops of Athens apartment blocks with water tanks and aerials under a cloudy sky."
+linkedin: "https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e/"
+---
+
+![Athens. Personal photo](opening.jpg){fig-alt="Rooftops of Athens apartment blocks with water tanks and aerials under a cloudy sky."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e/) on 16 April 2026.
+:::
+*The Greek housing crisis is not a market glitch. It is the direct result of how investment flows into the country, who benefits from it, and who is quietly pushed aside.*
+
+------------------------------------------------------------------------
+
+It started with a headline in today's edition of eKathimerini. A new study shows how housing costs are unsustainable, quoting a new study by the Center for Liberal Studies (KEFiM), analyzing Eurostat data for 2024, finding that rental housing costs in Greece, particularly in Greater Athens, have reached levels that is unsustainable for the average household.
+
+As the headline conveys a similar message that I hear from Greek contacts and friends, and as the findings seem not so compatible with the often told Success Story of the Greek economy, I decided to dig a bit deeper into the matter behind this apparent contradiction, and it became apparent that the housing costs are only a part of a larger picture of the Greek economy and the narratives about it.
+
+There is a story the Greek government tells about the economy, and it is not entirely wrong. Growth has returned. The debt is falling. Foreign investors are arriving. The country that was, a decade ago, synonymous with collapse is now presented as a model of resilience. According to the Bank of Greece, foreign direct investment (FDI) in 2025 reached €11.9 billion, or 4.8% of GDP, described as a historically high figure. The OECD praises the reform momentum. The numbers look good in the press release.
+
+But there is another story running underneath it, visible in the rent you pay, in the neighbourhood you can no longer afford, in the apartment that has been turned into an Airbnb, and in the construction site that appeared on your street without anyone asking your opinion. This is the story of Greece's **dual economy**: a country that has rebuilt its macroeconomic credibility on a foundation that works very well for investors and property owners, and very badly for the people who actually live and work here on Greek wages.
+
+Understanding the gap between these two stories requires looking closely at what kind of money is actually coming into Greece, what it is doing to the housing market, and what happens when the EU's recovery funding runs out.
+
+------------------------------------------------------------------------
+
+## Two Kinds of Investment, One Headline Number
+
+[![](picture-1.jpg){fig-alt="Drawing: 11.9 billion euros of foreign direct investment splits into two streams. Productive investment goes to energy infrastructure, manufacturing, digital tech and export businesses. Speculative real estate goes to property purchases, short-term rentals and luxury apartments. Both count in the same success figure."}](picture-1.jpg)
+
+When politicians cite the €11.9 billion FDI figure, they are presenting a single number that combines two very different types of capital. It is worth separating them, because they do completely different things.
+
+The first type is productive investment: money going into energy infrastructure, manufacturing, digital technology, and export-oriented businesses. This is the investment that creates jobs, raises wages over time, and helps close the gap between what Greek workers produce and what their European counterparts earn. The OECD points out that Greek labour productivity currently sits at only 64% of the OECD average, one of the most significant structural weaknesses the country carries. This first stream of FDI, if sustained, is part of the solution.
+
+The second type is what you could call speculative real estate investment: money going into property purchases, Golden Visa acquisitions, short-term rental developments, and luxury apartment construction. This capital does not create jobs in any meaningful sense. It does not raise wages. What it does do, conclusively and documentably, is push up property prices and rents, removing homes from the market for ordinary residents and reorienting supply toward buyers and investors at the high end of the market.
+
+The Bank of Greece, in its 2025 Governor's Report, is unusually frank about this. It states directly that foreign investment directed at property, and especially the Golden Visa programme, "removed available properties from the primary housing market." That sentence comes not from a housing activist or an opposition politician but from the country's central bank.
+
+This is what we mean by dual investment: one stream that builds productive capacity, and one that inflates asset prices. Both are counted in the same headline FDI figure. The success story uses the total; the housing crisis lives in the composition.
+
+------------------------------------------------------------------------
+
+## The Numbers Behind the Crisis
+
+[![](picture-2.png){fig-alt="European rents, Greek wages. A one-bedroom flat in Athens costs 70 per cent of the average monthly wage and a two-bedroom flat 94 per cent. The EU capital average for a one-bedroom flat is 34 per cent. Average monthly wage: Athens 1,496 euros, EU capital average 3,317 euros. Source: Eurostat and KEFIM Policy Brief No. 7, April 2026."}](picture-2.png)
+
+If you want to understand how severe the problem has become, a recent policy brief from the Centre for Liberal Studies (KEFIM) provides the clearest data available. In 2025, Greece recorded the second-largest rent increase in the EU, at 10.1%, behind only Croatia. But the raw rent increase figure, alarming as it is, is not even the most revealing number.
+
+The real picture emerges when you compare rents to wages. The average monthly wage in Athens, calculated from full-time employment data, stands at around €1,496. A one-bedroom apartment rents for approximately €1,050 per month. That means the average Athenian renter spends 70% of their monthly income on a one-bedroom flat. A two-bedroom apartment consumes 93.6% of that same average wage, essentially an entire month's salary.
+
+To put that in European perspective: the equivalent figures for the average EU capital are 33.8% for a one-bedroom and 45.6% for a two-bedroom. Athens is not just at the expensive end of a normal range. It is in a category of its own, and the reason is not that Athens rents are astronomically higher than the rest of Europe in absolute terms. They are broadly comparable. The crisis is that Greek wages never recovered from the decade of austerity, while the housing market has repriced itself to European levels, driven by outside investment capital rather than local income growth.
+
+This is the dual economy in its starkest form. European prices. Greek wages. The gap between them is where working people disappear.
+
+------------------------------------------------------------------------
+
+## Piraeus Gate: A Case Study in How It Works
+
+![(Source: SOLOMON)](picture-3.jpg){fig-alt="Collage of a derelict, graffiti-covered building with blue squares, a small map and a euro sign."}
+
+Abstract numbers become concrete very quickly when you look at what is actually happening in a specific neighbourhood. The investigative journalism outlet Solomon recently published a detailed investigation into Piraeus Gate, the largest real estate development currently underway in Piraeus. It is worth examining closely, because it illustrates precisely the mechanism through which investment capital and housing affordability collide.
+
+The project is being developed by a company called DKG Development on the site of the old AZEL factory, near the main entrance to Greece's largest port. The plan calls for 105,000 square metres of mixed development: 631 family apartments, 268 serviced apartments (think hotel-style accommodation for corporate tenants, digital nomads, and students), offices, restaurants, and commercial space. The developer presents it as urban regeneration, an answer to blight and abandonment, and in promotional terms it sounds compelling.
+
+The Solomon investigation tells a more complicated story.
+
+[![](picture-4.jpg){fig-alt="Map of the Piraeus Gate site with project facts. Site: former AZEL factory near the main entrance to Greece's largest port. Developer: DKG Development. Scope: 105,000 square metres of mixed development. Units: 631 family apartments and 268 serviced apartments."}](picture-4.jpg)
+
+**The Golden Visa angle.** Since September 2024, the minimum investment for Golden Visa eligibility in Attica is €800,000. But there is an exception: former industrial properties that have been inactive for at least five years retain the old threshold of just €250,000. The AZEL site qualifies. This means units in Piraeus Gate can be sold to foreign investors seeking Greek residency at less than a third of the standard Attica rate. DKG Development, which has a presence in Almaty, Kazakhstan, and whose general partner since 2021 is a Kazakhstani businessman with backgrounds in the country's oil and gas sector, is well-positioned to market precisely to this buyer profile. The company disputes this characterisation, stating that most of its buyers are Greek, but the structural incentive is undeniable.
+
+**The planning process.** In April 2025, the local community council approved a reclassification of the project's zone from "Industrial Park" to a category that would permit serviced apartments. This was done under emergency procedure. The Ministry of Environment initially rejected the change as problematic for an already densely inhabited area. The municipality then resubmitted under a different classification, again using emergency procedure. Meanwhile, construction and demolitions had already begun on site before the planning process was legally complete. Residents filed complaints. A preliminary judicial inquiry was opened. An appeal to the regional administration was dismissed on procedural grounds without any substantive examination of the residents' objections.
+
+**The conflict of interest.** The most troubling detail is this: the Deputy Mayor of Piraeus who heads the Urban Development Service, the body responsible for issuing building permits, had prior professional relationships as a private engineer with Piraeus Bank (the original owner of the AZEL site), with the subsidiary company to which the site was transferred, and with DKG Development itself. In the first half of 2024, while still working privately, he processed permit applications on DKG's behalf. In November 2024, he signed the official municipal recommendation approving the planning change that DKG had requested. In April 2025, now acting in his public capacity, he processed further permits for the same project, permits made legally possible by the planning change he had recommended. He did not respond to Solomon's questions.
+
+**The neighbourhood view.** Residents of the area describe learning about a major construction project from advertising hoardings after works had already started. A local estate agent put it directly: "When this is built, how will it help when rents will skyrocket? It will make the situation even harder." The project's 268 serviced apartments are designed for transient users, not long-term residents. Part of the development is expected to be operated by a Spanish hospitality company. The question of how many units will be available on long-term leases to local families remains unanswered.
+
+This is not to say that all development in Piraeus is corrupt, or that urban regeneration of abandoned industrial sites is inherently harmful. It is to say that when regeneration happens through planning procedures bent to investor timelines, overseen by officials with undisclosed commercial relationships to the developer, in a neighbourhood where existing residents are excluded from the conversation, the result tends to serve the investor rather than the community.
+
+------------------------------------------------------------------------
+
+## Why "More Supply" Is Not Enough
+
+[![](picture-5.jpg){fig-alt="Why more supply is not enough. Residential permits fell from about 125,000 a year in 2004-2008 to about 35,000 a year in 2021-2024, while building costs rose 23.1 per cent. The current supply targets corporate relocations, Airbnb operators and Golden Visa investors, not the Athenian household earning 1,496 euros a month."}](picture-5.jpg)
+
+The standard response to a housing affordability crisis, and the one that KEFIM's policy brief ultimately recommends, is to build more homes. It is not a wrong answer, but it is an incomplete one, and in the Greek context it is incomplete in ways that matter enormously.
+
+Greece genuinely under-builds. The average number of new residential construction permits issued between 2021 and 2024 was around 35,000 per year. In the pre-crisis years of 2004–2008, it was around 125,000. The construction sector was hollowed out during the crisis decade and has not recovered. Building costs rose 23.1% between 2021 and 2025. All of this is real.
+
+But supply expansion only solves affordability when the new supply is priced within reach of the people who cannot afford current prices. And that is precisely what is not happening. Under current market conditions, the most profitable development target is not the Athenian household earning €1,496 a month. It is the Golden Visa investor, the corporate relocation tenant, the Airbnb operator. New supply built for those markets does not help the median renter. If anything, by raising area property values and attracting higher-income residents, it can intensify displacement pressure in the surrounding streets.
+
+A missing piece in every institutional document examined here, in KEFIM's brief, in the Bank of Greece's housing chapter, and in the OECD's structural reform agenda, is social housing. Not subsidised mortgages for middle-income buyers, not "Spiti mou" programmes that help people buy at inflated prices, but actual non-market housing stock, owned or managed by the state or by non-profit organisations, and rented at income-linked rates. This is how for example the Austrian capital of Vienna maintains reasonable housing affordability despite being one of Europe's most desirable destinations. It is not a radical or unusual idea. It is simply absent from Greek political conversation.
+
+The Bank of Greece itself acknowledges that the measures taken so far, Golden Visa threshold increases, short-term rental restrictions, the one-month rent rebate, subsidised mortgages, have had "limited impact." That is a careful way of saying they have not worked. They have not worked because they all operate within a market logic that cannot, at current Greek wage levels, produce affordable housing through private incentives alone.
+
+There is a political reason for this silence, and it is not subtle. Property owners are a majority of the adult Greek population. Their assets have appreciated substantially since 2017. A government that seriously intervened in the housing market, through social housing construction, windfall taxes on investment property appreciation, or tight regulation of short-term rentals, would be directly reducing the wealth of its core electoral base. The political economy is structured to protect asset owners, and it expresses itself through the absence of any serious policy for everyone else.
+
+------------------------------------------------------------------------
+
+## The Ticking Clock: Life After the Recovery Fund
+
+There is one more element that makes the current situation more urgent than it might appear. The EU's Recovery and Resilience Facility, the programme that has injected roughly €23 billion into the Greek economy since 2021, expires in 2026.
+
+The RRF has been real and substantial. Greece absorbed 65% of its total allocation by the end of 2025, above the EU average, and the funds contributed meaningfully to the investment recovery the government rightly cites. The OECD's Secretary-General Mathias Cormann describes the RRF as "a key driver of Greece's strong post-pandemic performance." The Bank of Greece projects that public investment will slow notably once the programme winds down, with overall investment growth falling to under 2% in both 2026 and 2027.
+
+The RRF also, in modest ways, supported housing. The "Spiti mou" subsidised mortgage programme drew partly on RRF loan resources. Its continuation beyond the RRF lifecycle depends on financing that has not yet been secured at equivalent scale. The scaffolding is coming down, and what replaces it has not been built.
+
+The OECD's prescription for the post-RRF period is productivity growth, regulatory reform, better access to finance for small businesses, digital skills development. All of this is sensible and necessary. But none of it addresses the housing crisis directly, and none of it operates on the timescale that matters for someone who cannot pay next month's rent.
+
+[![](picture-6.jpg){fig-alt="A vicious circle in four steps: astronomical rents, zero savings and uncertainty, brain drain, and stagnant productivity, which leads back to the start."}](picture-6.jpg)
+
+Here is the connection that rarely gets made explicitly: the housing affordability crisis and the productivity crisis are not separate problems. They reinforce each other. A city where working households spend 70% to 93% of their income on rent is a city where people cannot save, cannot retrain for new jobs, cannot absorb the income uncertainty of starting a business, and cannot form the stable families that reverse demographic decline. The young Greeks who cannot afford to live in Athens either leave the country, deepening the brain drain the OECD identifies as a long-term threat, or stay in precarious conditions that limit their economic participation. Either way, the productivity gap widens rather than closes.
+
+The recovery narrative asks us to look at the headline numbers and conclude that Greece has turned a corner. In macroeconomic terms, it largely has. Debt is falling. The primary surplus holds. Investor confidence is real. But beneath those numbers, a different trajectory is running: European-price housing, Greek wages, a political class unwilling to disturb the asset owners who elect it, and a public investment programme that is running out of money without having corrected the distributional dynamics it temporarily papered over.
+
+------------------------------------------------------------------------
+
+## Who Gets to Live Here?
+
+The Solomon investigation ends with a question about the Piraeus Gate development: its impact "will not be judged by the plans, but by who will actually be able to live in it."
+
+That question applies to the whole of Athens, and to the recovery story more broadly. The dual investment stream, productive capital on one side, speculative real estate capital on the other, has produced a dual economy. One Greece for investors and property owners, and another for the people who work in it, pay rent in it, and are gradually priced out of the city centres they inhabit.
+
+Fixing this does not require rejecting growth or foreign investment. It requires being honest about what kind of investment does what, and making different choices about which kinds to encourage and which to constrain. It requires treating social housing not as a relic of a discredited past but as the infrastructure that makes a city liveable for the people who actually are making it work and live. And it requires a political class willing to tell its constituents and the voters something more complicated than "the numbers are good."
+
+The numbers are good. For some people. The question worth asking, insistently, is which people, and at whose cost.
+
+![Athens. Personal photo.](picture-7.jpg){fig-alt="View over the dense city of Athens, with the marble Panathenaic Stadium in the foreground."}
+
+------------------------------------------------------------------------
+
+## Sources
+
+- KEFIM Policy Brief No. 7, April 2026: *House Prices and Rents in Greece and the EU* [kefim.org](http://kefim.org)
+
+- Solomon Investigative Report: *Piraeus Gate: Golden Visa and Conflicts of Interest Behind the "Regeneration" of Piraeus* [wearesolomon.com](http://wearesolomon.com)
+
+- Bank of Greece: *Governor's Report for the Year 2025* [bankofgreece.gr](http://bankofgreece.gr)
+
+- Kathimerini: *RRF Money Is Running Out; Focus on Reforms, Says OECD Chief* [ekathimerini.com](http://ekathimerini.com)

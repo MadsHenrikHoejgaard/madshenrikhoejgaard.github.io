@@ -1,0 +1,146 @@
+---
+title: "From Popular Protests to Social Movements in Greece and Serbia Following Infrastructure Tragedies: A Comparison"
+description: "Protests and social movements in Greece and Serbia"
+date: 2025-04-04
+categories: [Politics, Justice, Sociology]
+series: [accountability]
+image: opening.jpg
+image-alt: "A vast crowd in front of the Greek Parliament, seen from above."
+linkedin: "https://www.linkedin.com/pulse/from-popular-protests-social-movements-greece-serbia-h%C3%B8jgaard-lihtf/"
+---
+
+![Athens. February 2025. Photo: Reuers](opening.jpg){fig-alt="A vast crowd in front of the Greek Parliament, seen from above."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/from-popular-protests-social-movements-greece-serbia-h%C3%B8jgaard-lihtf/) on 4 April 2025.
+:::
+
+## Introduction
+
+The period following the Tempi railway accident in Greece on February 28, 2023, has been marked by significant popular mobilization in both Greece and, subsequently, in Serbia. The head-on collision near the Tempi valley resulted in the tragic loss of 57 lives, predominantly young students, and ignited widespread public outrage concerning railway safety standards, governmental oversight, and allegations of a deliberate cover-up. This event resonated beyond Greece, particularly in Serbia, where a similar tragedy occurred on November 1, 2024, with the collapse of the newly renovated railway station canopy in Novi Sad, causing 15 fatalities and sparking intense public anger over corruption and infrastructure safety. This article attempts to make an objective analysis of the protests and demonstrations that have unfolded in Greece and Serbia since the Tempi accident, comparing their timelines, scale, demands, governmental and media responses, and their potential evolution into social movements with prefigurative elements.
+
+\
+
+![Athens, Syntagma. March 2025. Photo: Marios Lolos](picture-1.jpg){fig-alt="A woman holding a cardboard sign in Greek that says: I have no oxygen."}
+
+## Protests and Developments in Greece
+
+The immediate aftermath of the Tempi railway accident witnessed a surge of public grief swiftly morphing into demands for accountability and justice. The sheer scale of the tragedy amplified the emotional impact and fueled a widespread desire to understand how such an incident could have occurred. In March 2023, Greece experienced mass protests as citizens demanded answers. These initial protests were remarkably large, with estimates suggesting public participation (excluding students) surpassed even the mobilizations during the 2011 austerity crisis and the 2016 pension cuts protests. Approximately 2.5 million citizens reportedly engaged in strikes, protests, and marches throughout March 2023, indicating deep-seated public dissatisfaction brought to the surface by the crash. Immediately following the disaster, railway workers of Hellenic Train and the Athens Metro initiated strikes protesting perilous working conditions they believed contributed to the tragedy.
+
+Public anger intensified in May 2024 amid allegations of a government-ordered cover-up involving the rapid disposal of crash site debris. Victims' families filed charges against Christos Triantopoulos, then-Deputy Minister to the Prime Minister, for his alleged role in destroying potential evidence, increasing public suspicion about the government's commitment to a transparent investigation. Although the courts submitted these charges to Parliament by August 2024, the then Speaker, Konstantinos Tasoulas, did not bring the matter before the assembly, fostering a perception of impunity and potential obstruction of justice.
+
+Planned demonstrations on October 7, 2024, in Athens and Thessaloniki led the U.S. Embassy and Consulate to close early due to anticipated disruptions, suggesting mobilization remained a significant factor. International attention continued, evidenced on November 4, 2024, when Apostolos Tzitzikostas, Greece's European Commissioner nominee, faced scrutiny during his European Parliament hearing regarding the government's handling of the disaster. This indicated concerns extended beyond national borders, potentially impacting Greece's EU standing.
+
+The release of harrowing audio footage on January 26, 2025, suggesting around 30 victims remained alive for some time after the collision, sparked renewed mass demonstrations domestically and internationally. The likely cause of death for these individuals—asphyxiation or burns following the explosion and fire—further intensified public grief and anger. The last words of a young woman calling emergency services, "I have no oxygen," became a poignant slogan. This renewed outrage saw thousands of students protesting nationwide on February 7, 2025, underscoring continued youth engagement. Protests persisted throughout February 2025.
+
+The second anniversary of the accident, February 28, 2025, witnessed potentially the largest protests in modern Greek history, accompanied by a general strike. An estimated 430,000 protested in Athens alone, with vast turnouts across Greece. A total of 381 protests were planned globally (262 in Greece, 119 by the diaspora). Slogans like "I have no oxygen" and "Privatizations kill," alongside banners calling the government "murderers," reflected deep public anger and the perception that the tragedy was preventable.
+
+In response, the Greek Parliament established a preliminary inquiry committee on March 4, 2025, to examine allegations against former Deputy Minister Triantopoulos regarding impeding the investigation. Further demonstrations on March 5, 2025, indicated public demands remained unmet. Between March 5 and 7, 2025, violent clashes erupted outside Parliament during a censure motion debate concerning the government's handling of the Tempi disaster, with protesters throwing gasoline bombs. Despite intense pressure, the government survived the no-confidence vote.
+
+Protest sizes in Greece varied from tens of thousands locally to hundreds of thousands nationally, with cumulative participation reaching millions in March 2023 and February 2025. Key demands consistently included justice for the 57 victims, full accountability for all responsible (including officials), truth and transparency regarding the crash causes (addressing potential illegal cargo), an end to the alleged cover-up, accountability for systemic railway safety failures, comprehensive railway reforms, and increased public investment in social services. Some protesters also expressed broader anti-government sentiment, highlighting corruption and perceived rule of law erosion.
+
+The Greek government initially expressed grief and promised a thorough investigation. However, Prime Minister Mitsotakis attributed the disaster to human error and chronic state failings predating his administration, deflecting direct responsibility. The government faced accusations of hindering the investigation by rapidly clearing the site and obstructing the European Public Prosecutor's Office's inquiries. It used its parliamentary majority to block an investigative committee in November 2023. While a preliminary inquiry committee was formed in March 2025 after mass protests, its effectiveness is questioned. Promises of railway modernization by 2027 were met with skepticism. The government attempted to discredit protests as politically motivated threats to national security. A March 2025 cabinet reshuffle could be seen as a response to public pressure.
+
+Media coverage initially focused on the tragedy. Subsequently, government-aligned outlets often emphasized human error, potentially downplaying systemic issues. International and independent Greek media extensively covered the mass protests, often highlighting public anger and demands for justice, sometimes adopting a more critical stance towards the government. Some Greek media emphasized violent clashes.
+
+Looking ahead, the demand for justice and accountability in Greece will likely persist, fueled by ongoing investigations and public distrust. Further protests are probable, especially around key dates or investigation developments. The Tempi issue could continue impacting government approval ratings and influence future elections. There's a risk of radicalization if demands aren't adequately addressed. Continued international scrutiny is expected due to the involvement of bodies like the European Public Prosecutor's Office and the European Parliament.
+
+### Timeline of Key Protests in Greece
+
+[![](picture-2.png){.tall width=649 fig-alt="Table of six Greek protests from February 2023 to March 2025, with place, cause, estimated participants and demands. The largest are about 2.5 million in March 2023 and about 430,000 in Athens on 28 February 2025."}](picture-2.png)
+
+\
+
+\
+
+![Belgrade, 01. March 2025. Photo: Reuters](picture-3.jpg){fig-alt="A crowd filling a square in Belgrade at night."}
+
+## Protests and Developments in Serbia
+
+Serbia also experienced significant popular mobilization, initially triggered by mass shootings in May 2023. Incidents in Belgrade and near Mladenovac and Smederevo sparked concern about violence and the role of pro-government media. The "Serbia Against Violence" protests began on May 8, 2023, continuing until November 4, 2023, drawing tens of thousands across Serbia. Organized by opposition parties and civil society groups, they demanded resignations (Ministers of Education and Interior, Head of Security Intelligence Agency) and withdrawal of broadcasting licenses for channels promoting violence. Participation estimates in Belgrade ranged from tens of thousands to 200,000-300,000. The Minister of Education resigned shortly after protests began. Farmers also protested for better conditions during this period.
+
+Following disputed parliamentary and Belgrade City Assembly elections on December 17, 2023, opposition parties alleged widespread fraud. This led to mass protests in Belgrade (December 18-30, 2023) organized by the "Serbia Against Violence" coalition and students, demanding annulment of results. Methods included daily demonstrations, hunger strikes, and roadblocks. Tensions escalated on December 24, 2023, with a riot during an attempt to enter the City Assembly, leading to clashes and arrests.
+
+A new wave of protests erupted after the Novi Sad railway station canopy collapse on November 1, 2024, killing 15 people. This disaster, linked to alleged corruption in a recent renovation, ignited outrage over infrastructure safety and government integrity. Student-led anti-corruption protests starting in Novi Sad spread to over 400 locations, becoming the largest movement in decades. Triggers included the collapse, government corruption, media censorship, authoritarianism, political violence, and excessive police force. Methods ranged from blockades and vigils to general strikes by lawyers and education workers, and farmer protests. Some Belgrade protests exceeded 100,000 participants; a March 15, 2025 protest was estimated at over 300,000. Political pressure led to resignations of several high-ranking officials (Minister of Construction, Minister of Trade, Prime Minister, Mayor of Novi Sad).
+
+Protest sizes varied, with the March 15, 2025 rally exceeding 300,000. Key demands related to Novi Sad included full publication of reconstruction documentation, accountability for the collapse (including officials), dismissal of charges against arrested students, criminal charges against individuals who attacked protesters, and a 20% budget increase for higher education. Broader demands called for objective state media reporting, implementation of the rule of law, systemic reforms against corruption, and an end to President Vučić's authoritarian rule.
+
+The Serbian government initially denied responsibility for the Novi Sad collapse. Despite launching an investigation, public frustration grew over perceived lack of accountability. President Vučić acknowledged public anger but dismissed protests as a foreign-backed "color revolution". The government responded with "rapid escalation of restrictions, attacks, and repression," including raids on NGOs and arrests. Counter-rallies were organized. While some concessions were made (promises to release documents and protesters), core demands remained largely unmet. The government also dismissed the movement's significance and threatened striking education workers.
+
+Pro-government media actively criticized protests, using labels like "anarcho-terrorists" and alleging foreign plots. Disinformation was used to discredit the movement. State media like RTS faced criticism for biased reporting, leading to protests at their headquarters. Independent media faced pressure and harassment.
+
+Looking ahead in Serbia, anti-corruption protests will likely continue if demands aren't met. The government is expected to maintain its strategy of repression and delegitimization. International support for protesters and pressure on the government will be significant factors. Protests could escalate. The movement's ability to broaden support and unify strategy is crucial for long-term impact.
+
+\
+
+![A protester raises a sign reading 'Your hands are bloodied' during a protest rally in Belgrade, Serbia, 22 December 2024. University students and farmers called on a protest asking for accountability after fifteen people lost their lives in the collapse of the Novi Sad Railway Station canopy on 1 November 2024. \[EPA-EFE/ANDREJ CUKIC\]](picture-4.jpg){fig-alt="A protester in Belgrade holding a sign with red hand prints."}
+
+### Timeline of Key Protests in Serbia
+
+[![](picture-5.png){.tall width=652 fig-alt="Table of four Serbian protests from May 2023 to March 2025, with place, cause, estimated participants and demands. The largest, in Belgrade on 15 March 2025, drew more than 300,000."}](picture-5.png)
+
+## Comparison between the Greek and Serbian protests
+
+Protests in Greece and Serbia, arising from distinct national tragedies, exhibit notable similarities. Both were triggered by fatal infrastructure disasters (Tempi train crash, Novi Sad station collapse). Central demands in both cases were accountability and transparency in investigations. Allegations of government cover-up or obstruction surfaced in both nations, fueling distrust. Students played significant roles in both movements. Both governments responded defensively, attempting to downplay responsibility and delegitimize protests, often echoed by pro-government media. Both movements utilized resonant slogans and symbols. These similarities might reflect shared cultural values and public trust deficits in the Balkan region.
+
+However, significant differences exist. Greek protests remained until now largely focused on the Tempi disaster, while Serbian protests broadened into a wider anti-corruption movement demanding media freedom and democratic reforms. Greece's EU membership provides a different international context than Serbia's candidate status. Serbia has a more recent history of major anti-government protests, potentially indicating a more established protest infrastructure. The Serbian government's response featured more overt and intense repression compared to Greece. These differences stem from specific national political and socio-economic contexts, including democratic traditions and relationships with international institutions.
+
+\
+
+![Students protest against government policies, corruption, and negligence, which they blame for the deaths of the victims in the November 2024 Novi Sad railway station disaster, outside the constitutional court in Belgrade, Serbia, Jan. 12, 2025.](picture-6.jpg){fig-alt="Thousands of lit phones in a dark crowd in front of a public building, seen from above."}
+
+### Understanding the Protests as Social Movements
+
+Academically, a social movement is often defined as a sustained, organized effort by many people to achieve a social or political goal, frequently operating outside conventional institutional channels. Sidney Tarrow emphasizes sustained collective challenges to elites based on common purposes and solidarity. Charles Tilly highlights contentious performances, displays, and campaigns by ordinary people making collective claims. Manuel Castells underscores the role of networked communication and shared emotions.
+
+The Greek protests, sparked by spontaneous grief after Tempi, evolved into a more sustained, organized effort. Repeated mobilizations over two years, formation of victims' associations, and involvement of groups like trade unions indicate progression towards a social movement aiming for justice and systemic reform. Similarly, Serbia's anti-corruption protests, triggered by the Novi Sad tragedy, exhibit social movement characteristics: sustained, widespread protests since November 2024, clear demands for accountability and broader reforms, strong collective identity (especially among students), and organizational capacity. These examples show how specific "contentious performances" can develop into broader social movements making "collective claims" for systemic change, fitting Tilly's definition.
+
+Successful civic activism often involves strategic adaptation, using a toolkit of strategies, cultivating allies, seizing opportunities, strengthening links with citizens, and improving communication. These actions are often part of the "campaigns" Tilly mentions. It's crucial to understand protests within their specific contexts, considering diverse actors and dynamic nature.
+
+### Prefiguration in the Greek and Serbian Contexts
+
+Prefiguration involves embodying desired future social relations and practices within a movement's current actions. Carl Boggs defined it this way, while Wini Breines emphasized participatory democracy and egalitarian relationships within movements. Adrian Kreutz described it as planting seeds of the future society in the present.
+
+In Greece, strong solidarity and collective action demanding justice could prefigure a society valuing accountability and mutual support. Grassroots organization and social media use might prefigure more decentralized civic engagement. In Serbia, the student-led nature of anti-corruption protests, emphasizing transparency, accountability, and increased education funding, prefigures a society valuing these principles. Demands for media freedom and non-violent resistance also embody elements of a desired future society. These prefigurative elements can be part of the "displays" Tilly mentioned, reflecting the goals of the "collective claims".
+
+Prefiguration in the context of emerging social movements can be perceived also as a set of navigational visions that is needed to keep the mobilisation as well as the course. Both in terms of means, methods and goals it is crucial for gaining the desired changes to see and to inspire a path ahead.
+
+\
+
+![Athens, Syntagma Square. March 2025. Photo: Marios Lolos](picture-7.png){width=696 fig-alt="A woman speaking in front of a banner of the association of relatives of the Tempi victims, with clapping hands in the foreground."}
+
+### Symbols, Slogans, and Spaces
+
+Powerful images, symbols, and slogans convey protester grievances.
+
+Greece: Consistent slogans demanded justice, accountability, an end to the alleged cover-up, and transparency. After audio footage release, "I have no oxygen" became a widely adopted slogan. On the second anniversary, prominent slogans included "I have no oxygen" and "Privatizations kill," alongside banners calling the government "murderers".
+
+Serbia: A striking red handprint symbol represented the belief that corruption caused the collapse and other issues, with the slogan 'corruption kills,' alluding to regime responsibility. Demands included release of Novi Sad reconstruction documents and freeing detained protesters. Students demanded a 20% increase in higher education budget. A silent daily memorial at 11:52 AM (time of tragedy) served as a potent ritual. The bloody hand symbol resurfaced later, again pointing to regime responsibility. These elements built collective identity and garnered attention, effectively communicating the human cost and demands.
+
+\
+
+!["Blood can't be washed off hands with promises". Belgrade, December 2024. Photo: Emilija Knezevic / CC](picture-8.jpg){fig-alt="Hands holding up a sign in Serbian with red hand prints."}
+
+### Streets and Squares
+
+Streets and squares serve as multifaceted spaces crucial for social movements in Greece and Serbia, acting initially as accessible public sites for assembly and mobilization, allowing large numbers of people to gather, as seen in Athens' Syntagma Square and the massive rallies in Belgrade.
+
+These locations offer essential visibility and platforms for expression, transforming demonstrations into public spectacles that attract media attention and convey the scale of discontent through banners, symbols like Serbia's 'corruption kills' red handprint, and the sheer number of participants. They also become arenas for confrontation and resistance, hosting direct interactions with authorities, which sometimes involve clashes with police using tear gas in both countries, or disruptive actions like roadblocks in Belgrade. Furthermore, these public areas can function as spaces for symbolic memorialization and mourning, as demonstrated by the quiet memorial at the Novi Sad station collapse site evolving into protest.
+
+Through occupation, such as in the Greek Squares Movement or up to the referendum on the austerity measures in 2015, streets and squares foster social organization and identity, facilitating interaction, idea exchange, and the strengthening of collective bonds through initiatives like neighborhood assemblies. Consequently, their significance makes them targets for government control, prompting responses like anticipated closures due to disruptions in Athens or the reported repression strategies employed in Serbia. Overall, streets and squares are indispensable for the assembly, expression, confrontation, and identity development vital to the pursuit of social and political change.
+
+\
+
+![Athens. February 2025. Photo: Marios Lolos](picture-9.jpg){fig-alt="Rows of empty chairs with the names of victims, with protesters behind them."}
+
+## Conclusion
+
+The protests in Greece and Serbia following the Tempi and Novi Sad tragedies represent significant popular mobilizations against tragedy and perceived injustice. While sharing similarities in triggers, demands, and student involvement, they differ due to distinct national contexts. Both have evolved into social movements demonstrating sustained action, shared purposes, and organization. Elements of prefiguration are identifiable, with protesters embodying aspects of their desired future societies. These events highlight persistent demands for government accountability, transparency, and rule of law in the region, with future trajectories likely impacting both countries' political landscapes significantly.
+
+To address the issue of how the protest movements may evolve into broader social movements in the time to come, it is important to dig deeper into the movements' internal organizational structures, the long-term impacts on public opinion and policy, individual protester motivations, social media's role, counter-movement dynamics, and the broader regional context. A lot of factors can affect the course and the success of the movements, but in a time of political vaccums, there might me spaces to fill and hopes for the popular movements.
+
+\
+
+![Athens, Syntagma. March 2025. Photo: Marios Lolos](picture-10.jpg){fig-alt="Two young people holding a banner with portraits of the victims and the words: the souls of the train."}
+
+\

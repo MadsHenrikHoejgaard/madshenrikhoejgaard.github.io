@@ -1,0 +1,525 @@
+---
+title: "Greece Before the Winter and the Vote: The Situation as It Stands"
+description: "Where Greece stands ahead of the heating season and the election expected in spring 2027: prices, rents, relief measures and the scenarios that will shape the vote."
+date: 2026-10-21
+categories: [Double Economy]
+series: [double-economy]
+image: opening.jpg
+image-alt: "Greek newspapers hanging on a kiosk in Piraeus."
+linkedin: "https://www.linkedin.com/pulse/greece-before-winter-vote-situation-stands-mads-henrik-h%C3%B8jgaard-lo7oe/"
+---
+
+![Piraeus. Personal photo](opening.jpg){fig-alt="Greek newspapers hanging on a kiosk in Piraeus."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/greece-before-winter-vote-situation-stands-mads-henrik-h%C3%B8jgaard-lo7oe/) on 21 October 2026.
+:::
+Oct 21, 2026 · \@Mads Henrik Højgaard
+
+### About this article
+
+Greece enters its election year with the strongest public finances in its modern history and with households reporting the hardest living conditions in the EU. This article asks what room that leaves the government and the opposition before the vote.
+
+It describes the situation as it stands in October 2026, politically and economically, in nine sections. It moves from the policy now in force, through the EU fiscal rules and the surplus, to living conditions, housing, the EU comparison, the political field and the winter ahead. It is descriptive and sourced, and where it interprets, it says so.
+
+The article uses one lens, the Double Economy. The term names a country that produces two accurate and irreconcilable pictures of itself. One is a rated economy of banks, refiners, tourism and property, having its best years since the crisis. The other is a wage economy of households that pays more of the bills and receives less of the relief. The term describes a condition. The causes behind it are set out as separate mechanisms, each of which can be tested on its own.
+
+Figures are as of 20 October 2026. Polls, energy prices and EU decisions are all moving, and the dates that will change the picture are listed in the final section.
+
+### The article in brief
+
+1.       **The state is flush and households are not.** The primary surplus reached 4.9% of GDP in 2025, debt is projected to fall from 146.1% of GDP to 128.8% by 2027, and early repayments in 2026 come to €12.84bn. Meanwhile 87.1% of people report at least some difficulty making ends meet, against 42.5% across the EU, the highest share in the Union.
+
+2.       **The binding limit is the EU spending rule, not cash.** Net expenditure may grow 3.1% in 2027. The 2026 overshoot has used up the room saved in 2025, and the €2.2bn package announced at the Thessaloniki International Fair (TIF) takes most of the 2027 increment. A revenue windfall cannot be spent unless it is matched or reclassified.
+
+3.       **The surplus is raised from the wage economy.** Consumption taxes make up 37.8% of revenue against 26.8% in the EU, the tax on labour is the EU's highest, and redistribution runs almost entirely through pensions. Working-age renters are reached by almost nothing.
+
+4.       **Housing is the hinge.** More than a quarter of the population is overburdened by housing costs, rents rose about 10% in 2025, and policy has leaned on buyers and owners rather than tenants.
+
+5.       **Nea Demokratia leads but is well short of a majority.** It polls at 24–27% of voting intention, around 30% once the undecided are allocated, against the 37.5–39% a majority needs. Energy prices and the EU decision on 26 November will shape a winter that runs straight into a spring election.
+
+### 1. October 2026: one shock, two policies
+
+**The government answers an energy shock with two kinds of policy at once: permanent and generous for defined groups, temporary and rationed for energy.**
+
+### The shock
+
+The price shock dates from the US-Israeli war on Iran that began on 28 February. Greek HICP inflation reached 5.1% in September, against 3.8% in the euro area, figures Eurostat confirmed on 16 October.¹ In ELSTAT's national index, natural gas was up 55.2% on a year earlier, heating oil 53.2%, hotels 29.8% and rents 5.9%. The housing group as a whole, which counts energy alongside rent, rose 14.7%.² The ECB has raised its deposit rate twice this year, to 2.50%.³
+
+### Track one: the TIF package
+
+The bill carrying the TIF measures is in consultation until 1 November, with a vote planned for November. The prime minister put its cost at €2.2bn in 2027, rising to €3.5bn by 2030.⁴ Almost every measure is permanent and aimed at a named group.⁵
+
+[![](picture-1.png){.tall fig-alt="Table of nine measures in the TIF tax bill, with who gains, from when and the stated scale. They range from 400 euros a year for pensioners over 65 and other groups, from November 2026, to a 15 per cent transfer tax for home buyers from outside the EU and EEA, from July 2027."}](picture-1.png)
+
+Two earlier measures belong in the same picture. A 25% bracket for rental income between €12,000 and €24,000 cut the tax of 161,587 landlords from tax year 2026.⁶ Tenants receive one month's rent back each year, paid on 30 November to more than a million households.⁷
+
+### Track two: energy by the fortnight
+
+The 14 October package takes 40 cents off a litre of heating oil, half paid by the state and half by refiners, and raises the heating allowance by 30% for nearly 1.2 million households. Pump prices drop by 20 cents for diesel and 10 cents for petrol until 31 October.⁸ Fuel subsidies have run in most months since April, and the government says it will reassess every 15 days. Even after the cuts, heating oil opens the season about 41% above its price a year ago.⁹
+
+### Reading the two tracks together
+
+This part is interpretation. The prime minister's refusal to hand out money indiscriminately describes only the energy track. The TIF track is generous, permanent and aimed at the governing party's core constituencies: pensioners, farmers, large families, civil servants, the self-employed and owners in small settlements. Private-sector employees get the thinnest slice and renters a one-off rebate. The calendar is telling too. Pensioners are paid in November, the heating advance comes before Christmas, and the civil servants' allowance is first paid after the election, which makes it a promise that depends on re-election.
+
+### 2. The fiscal room and the EU leeway
+
+**The room for 2027 is largely spoken for. More relief this winter needs either new revenue or a change in how the EU treats energy support, and that question goes to the European Council on 26 November.**
+
+### What binds
+
+Since 2025 the binding EU rule is a ceiling on the growth of net expenditure, meaning government spending net of interest, discretionary revenue measures, EU-funded programmes, national co-financing and one-offs.¹⁰ Greece's ceilings are 3.7% in 2025, 3.6% in 2026, 3.1% in 2027 and 3.0% in 2028.¹¹ Two consequences shape everything else. A revenue overshoot does not raise the ceiling, so a VAT windfall cannot simply be spent. And a tax cut uses the same room as new spending.
+
+### Where Greece stands on the path
+
+In 2025 net expenditure grew 2.9% against the 3.7% ceiling, mainly because revenue measures yielded about €1.1bn rather than the €0.1bn projected. That left Greece with a credit of 1.4–1.6% of GDP on its cumulative account. For 2026 the Hellenic Fiscal Council estimated growth of 7.5% against a 3.6% ceiling, which turns the account to roughly zero.¹² In plain terms, 2026 spends the room that 2025 saved. That estimate predates the summer and October energy packages.
+
+On a rough sizing by this article, net expenditure of about €110bn and a 3.1% ceiling allow growth of about €3.4bn in 2027. Pension indexation, public wages, health and defence claim much of that before any new measure, and the €2.2bn TIF package, much of it tax relief, takes most of the rest.
+
+### The flexibility Greece already has
+
+Greece has more flexibility than the debate suggests, but almost all of it points at investment and defence rather than household bills. The national escape clause lets defence spending rise above its 2021 level by up to 1.5% of GDP outside the ceiling. In October the Commission extended the clause, for Greece alone, to energy resilience investment of up to 0.3% of GDP a year and 0.6% cumulatively to 2028, about €1bn.¹³ EU-funded spending and its national co-financing sit wholly outside the ceiling. That covers the remaining Recovery and Resilience Facility money, which the Bank of Greece called "extremely ambitious" to absorb by year end,¹⁴ and the €4.77bn Social Climate Plan for 2026–2032.¹⁵
+
+### The Greek request and the European split
+
+In a letter of 30 September, the prime minister asked that temporary support be excluded from net expenditure up to a ceiling, and that governments be allowed to recycle the extra VAT generated by energy inflation. At the European Council of 15 and 16 October he called for flexibility to fund "targeted, tailored and temporary" support.¹⁶ Italy, Greece, Spain, Portugal, Cyprus and Poland pressed for room. Germany, the Netherlands, Austria, Denmark, Sweden and Finland insisted on no loosening, and leaders passed the question to the Commission and the 26 November summit.¹⁷
+
+The VAT half of the request is worth little. This article estimates the 2026 fuel VAT windfall at about €364m, or about €380m with electricity and gas, using a monthly model of fuel prices and volumes against pre-war prices. That is roughly half of the €767m already spent on extraordinary energy support this year, on ministry figures.¹⁸ The expenditure exclusion is the half that matters. If Brussels grants it, winter support can run without touching the TIF package. If not, every further euro of relief must displace something already promised or be matched by new revenue.
+
+The government therefore speaks to two audiences with one set of numbers. Abroad it is a government whose tax cuts are slowing its debt reduction. At home the opposition presents it as stingy. The real reason for the rationing, an EU accounting rule, is one most voters will only ever hear as an excuse.
+
+### 3. The repayment paradox
+
+**The surplus could not legally have been spent on subsidies. It could have been raised differently, and the rule leaves open a choice the government has not used.**
+
+### What was repaid
+
+The draft 2027 budget puts early repayments in 2026 at €12.84bn. The largest piece is €6.94bn of floating-rate bilateral loans from the first bailout, repaid in June. The rest is €2.5bn of EFSF loans, a €2.2bn bond buyback due before year end and a €1.2bn cut in treasury bills. The repayments since 2024 used up in full a €15.7bn cash buffer built from earlier market borrowing.¹⁹
+
+The gains are real but modest in annual terms. The December 2025 repayment of €5.29bn was expected to cut the debt ratio by about 2.2 points and annual interest by about €150m.²⁰ General government interest costs about 1.9% of GDP, the ten-year spread over Germany stood at about 83 basis points at the end of September, and four agencies rate Greece BBB, with Scope at BBB+ and Moody's at Baa3 with a positive outlook.²¹
+
+### Layer one: the rule
+
+Early repayment is a financing operation. It does not enter the net expenditure indicator, and neither does the interest it saves. A subsidy financed from the same cash would breach the path whether or not the cash existed. On this point the government is right, and the common charge that it chose creditors over households is, as a technical claim, wrong.
+
+### Layer two: where the surplus comes from
+
+The surplus leans unusually hard on consumption. Consumption taxes made up 37.8% of Greek tax revenue in 2024 against an EU average of 26.8%. VAT's share rose 3.1 points between 2014 and 2024, the largest increase in the EU.²² Greece also had the EU's highest implicit tax rate on labour, at 44.8%.²³ In the first nine months of 2026, tax revenue excluding one-off items ran €1.53bn above target.²⁴ Energy prices explain only a fifth to a quarter of the VAT overshoot on this article's estimate. The rest is the ordinary consumption machine running hot.
+
+### Layer three: the choice the rule leaves open
+
+The rule caps net spending, not the size or the distributional profile of the state. New spending matched by new discretionary revenue leaves net expenditure unchanged and is fully compliant. This is the room the government has declined to use. Its revenue measures have mostly run the other way, through lower tax on rental income, lighter presumptive income for the self-employed, a contribution cut and wider property tax exemptions. In the energy crisis it asked refiners to co-fund subsidies rather than legislate a windfall levy, although the EU's 2022 solidarity contribution shows that such a levy is a familiar instrument.
+
+### The government's case
+
+The government's position deserves its strongest form. Early repayment reduces refinancing risk, supports rating upgrades and lowers borrowing costs for the state, banks, firms and mortgage holders alike. Debt remains among the highest in the EU, and the 2010 collapse began with a loss of market trust. These benefits are real. Their weakness is timing and visibility: they are diffuse and slow, while rationed relief lands every fortnight on a named household.
+
+Restated, the paradox reads like this. A state that over-collects from the shopping basket is barred from handing the money back, except by taxing someone else, which it declines to do. The cash then flows to early repayment, the one use the rule leaves wide open.
+
+### 4. The Double Economy and who the welfare state misses
+
+**The surplus and the hardship are one economy seen from its two ends. The rated economy's gains reach households as costs, the costs return to the state as taxes, and the surplus flows back as cheaper funding.**
+
+[![Double Economy circuit · 4 stages and 1 relief path; figures from this article Read clockwise from the top left. Relief is the thin, rationed path back.](picture-2.png){.tall fig-alt="The Double Economy circuit, October 2026. The rated economy reaches the wage economy through rent capture and margins. Household costs reach state revenue through VAT on higher prices. Revenue becomes surplus and rating, which returns to the rated economy as lower spreads and cheaper funding. A dashed line from the surplus to households is marked relief, rationed by the rule."}](picture-2.png)
+
+### Two pictures, both accurate
+
+The rated economy is having its best year since before the crisis. The four systemic banks earned more than €4.6bn in 2025 and an estimated €2.3–2.5bn in the first half of 2026.²⁵ Their net interest margin was 2.67% in the second quarter in the ECB's supervisory statistics, against 1.54% across the significant banks it supervises.²⁶ HELLENiQ ENERGY Holdings, formerly Hellenic Petroleum, reported comparable EBITDA of €734m for the first half,²⁷ and Motor Oil's first-quarter net profit nearly quadrupled to €332.7m.²⁸
+
+The wage economy sits at the bottom of the EU tables. GDP per head in purchasing power was 68% of the EU average in 2025, the lowest with Bulgaria, while the price level of consumption stood at about 84% of the EU's.²⁹ Prices sit closer to Europe than incomes do. In real terms the median disposable income was 22.3% below its 2010 level in 2025, while the EU median rose 25.4%. Greece and France were the only member states where it fell.³⁰ The share at risk of poverty or social exclusion rose to 27.5%, against 20.9% across the EU.³¹
+
+### Four mechanisms behind the circuit
+
+**Socialised bank balance sheets.** The banks' recovery was underwritten by the state, through the deferred tax credit regime and the transfer of bad loans to servicers, which now manage about €92bn of exposures on Bank of Greece figures. The banks' margins land in record profits, while savers are paid almost nothing. In August household savings deposits earned 0.03%, against 3.39% on new floating-rate mortgages and 14.59% on credit cards.³²
+
+**Fiscal incidence.** The surplus rests on consumption taxes far above the EU norm and on the EU's highest tax on labour. A mix like this takes a larger share of income from households that spend all they earn.
+
+**Rent capture.** Tourism, short-term letting and foreign demand for property turn the rated economy's success into the wage economy's costs, chiefly through rents. Section 5 takes this up.
+
+**The transmission break.** Growth and record employment have not passed through to pay. The draft 2027 budget itself expects compensation per employee to rise 3.7% in 2026 against domestic inflation of 3.8%.³³ Collective bargaining coverage fell from close to 100% of workers in 2010 to 25–30% by 2025.³⁴ A 2026 law has begun to rebuild it, with 40 sectoral agreements by mid-August, but the gap to the 80% target in the EU minimum wage directive remains wide.
+
+Prices near 84% of the EU level meet a median disposable income of about 60% of the EU's in purchasing power,³⁰ roughly half in euros on this article's calculation. That gap is the visible result of the four, not a cause in its own right.
+
+### Who the welfare state does not reach
+
+Redistribution in Greece runs almost entirely through pensions. In a decomposition of EU-SILC data over the 2006–2017 survey waves, the Greek Gini falls from 45.0 on market income to 32.9 on disposable income. Pensions account for 6.7 points of that fall, while unemployment benefits and all other social transfers together account for less than two.³⁵ The Council's tax annex for Greece makes the same point in general form.³⁶
+
+The result is an uncovered wage cohort: people of working age who live on wages, do not own their home outright and fall outside means-tested support. They are too young for the pension system, too poor to gain from property tax relief and too formal to escape the payslip. The TIF package passes them by almost entirely. Out-of-pocket health spending, 34% of current health expenditure in 2023 against 15% in the EU,³⁷ adds a hidden tax on the same group.
+
+### The institutional layer
+
+This part is interpretation. The sectors where the 2026 windfalls arise are highly concentrated: two refiners, and four banks holding more than 96% of banking assets.³⁸ The state's response to their windfalls has been negotiated rather than legislated. Accountability cases from OPEKEPE to Tempi and the wiretapping affair keep trust low, and 63% of respondents in ALCO's October poll want a change of government.³⁹ Affordability and accountability are separate grievances that reinforce each other.
+
+### 5. Housing as the hinge
+
+**Housing is where the two economies meet, and it is the largest single gap between Greek living conditions and the EU's. Policy has leaned on buyers and owners while the burden falls on tenants.**
+
+### The burden
+
+In 2025, 26.4% of people in Greece lived in households spending 40% or more of disposable income on housing, the highest rate in the EU, against an EU average of 7.7%.⁴⁰ The rate was 28.9% a year earlier,⁴¹ so it has eased, but it remains more than three times the EU level. Tenants carry the heaviest load. In 2024, 37.4% of those paying market rent were overburdened, about twice the EU rate of 19.2%, and among people below the poverty threshold the rate was 88.9%.⁴²
+
+Rents rose about 10% in 2025 on Eurostat's measure, the second-fastest increase in the EU after Croatia, against an EU average of 3.1–3.2%.⁴³ ELSTAT's September index puts them 5.9% above a year earlier. Greek households spent on average 35.5% of disposable income on housing in 2024, homeownership is still about 70% but has fallen roughly eight points since 2010, and two thirds of young adults live with their parents. Greece also has one of the highest vacancy rates in Europe and has historically spent very little public money on housing.⁴⁴
+
+### What the state does
+
+Policy has leaned on demand and on owners. The Spiti mou programmes have helped more than 20,000 young people and families buy homes with subsidised loans, according to the social cohesion minister, and the draft 2027 budget adds a third round, Spiti mou III, with €2bn of resources.⁴⁵ The tax side tilts the same way, through the 25% rental income bracket, the extended suspensions of VAT on new buildings and of capital gains tax on property, and the wider property tax exemption in small settlements.
+
+Supply measures exist but are small and slow. Social antiparochi starts with 2,500 homes, 20 public properties are to be auctioned for it in 2026, and the first 700 homes in disused military camps are due by 2029.⁴⁶ The Social Climate Plan adds 2,800 energy-efficient social homes. One TIF measure cuts the other way and deserves credit, the 15% transfer tax on homes bought by buyers from outside the EU and EEA from July 2027.
+
+### Why housing is the hinge
+
+This part is interpretation. Rent capture is the shortest route by which the rated economy's success becomes the wage economy's cost. Tourism, short-term letting and foreign demand raise what a flat can earn. Higher rents feed the price index, prices feed VAT receipts, and VAT receipts feed the surplus that funds early repayment and the rating. In a market where supply barely responds, a subsidy to buyers is partly capitalised into prices and ends with sellers. Owners are about seven in ten households, while many tenants are young, urban and on lower incomes. A policy mix that taxes landlords less, exempts owners and subsidises buyers is electorally coherent for a governing party with an older, owner-occupying base. It is regressive for the cohort the welfare state already misses.
+
+### 6. Greece in the EU
+
+**Greece is best in class on the numbers creditors watch and worst in class on the numbers households live. In most member states the two move together. In Greece they have come apart.**
+
+[![](picture-3.png){.tall fig-alt="Table of public finances, taxes and banks. Debt: 146.1 per cent of GDP in 2025. Primary balance: plus 4.9. Interest: about 1.9. Consumption taxes: 37.8 per cent of tax revenue against 26.8 in the EU. Implicit tax rate on labour: 44.8, highest in the EU. Bank net interest margin: 2.67 against 1.54. Current account deficit: about 5.7 per cent of GDP."}](picture-3.png)
+
+[![](picture-4.png){.tall fig-alt="Table of incomes, prices and living conditions in Greece against the EU. GDP per head is 68 where the EU is 100, price level about 84, real median income down 22.3 per cent since 2010 while the EU rose 25.4, difficulty making ends meet 87.1 per cent against 42.5, housing cost overburden 26.4 against 7.7, and six further indicators."}](picture-4.png)
+
+### What the tables means
+
+This part is interpretation. The debt is large but cheap. Most of it is long-dated official lending, so interest costs about 1.9% of GDP. That lowers the value of repaying faster than the rules require and raises the value of what the same cash could buy at home.
+
+The external deficit limits relief through cash. With a deficit near 5.7% of GDP, part of any boost to spending leaks into imports and part into prices. Relief that lowers costs, through housing, energy efficiency and public services, does more per euro than relief that raises spending power across the board.
+
+The tax mix is the most movable part of the picture. Greece takes far more of its revenue from consumption and labour than the EU average, which leaves room to shift the load towards rents, windfalls and top incomes without raising the overall burden.
+
+Greece's standing in Brussels is unusually high and unusually binding. Finance Minister Kyriakos Pierrakakis has chaired the Eurogroup since December 2025.⁶⁵ The credibility that won him the post is also why Athens asks for flexibility in the language of prudence, and why it cannot be seen to break the rules it now helps to administer.
+
+### 7. The political field
+
+**Nea Demokratia holds first place by a wide margin. The contest is over the distance to 151 seats, the shape of the right flank and who could govern with whom.**
+
+### Where the parties stand
+
+Voting intention in the four national polls published in the week of 13 October:
+
+[![Once the undecided are allocated, Nea Demokratia reaches 29.6% (Interview) and 30.3% (Opinion Poll).⁷⁰](picture-5.png){.tall fig-alt="Table of four national polls, October 2026, for Nea Demokratia, ELAS and PASOK. ALCO: 23.8, 13.8 and 11.2 per cent. Marc: 27.0, 13.8 and 10.5. Opinion Poll: 25.5, 13.3 and 10.4. Interview: 27.0, 14.3 and 13.3."}](picture-5.png)
+
+### The seat arithmetic
+
+The election is due under the law used in 2023.⁷¹ The first party receives 20 bonus seats at 25% of the vote, plus one seat for each half point above that, up to 50 seats at 40%. The bar for a majority therefore depends on how much of the vote goes to parties below 3%. Analysts put it at about 37.5% in a five-party parliament, 38.4% with six parties and 39.3% with seven, and higher still with eight or nine.⁷² Opinion Poll's October projection gives Nea Demokratia 122 of 300 seats in a nine-party parliament, about 30 short of a majority. Affordability matters less for first place than for those seats, and for whether price-sensitive voters on the right stay home, stay loyal or scatter.
+
+### Nea Demokratia
+
+The government's option is to run as the prudent manager, with the permanent TIF package, fortnightly energy relief and a frame of stability against "adventure". If the 26 November summit opens room, it can front-load winter relief without touching the TIF calendar. It can also lean on security and migration to hold voters tempted by the parties to its right. Its risks are mostly about time. The heaviest heating bills fall between November and February, "temporary" relief becomes an expectation the longer it runs, and rents are a grievance the energy track does not touch. A party launched by former prime minister Antonis Samaras, or a Kasidiaris-backed party in parliament, would split the right further. The handover at the European Public Prosecutor's Office keeps the Greek cases on EU funds in the news.⁷³
+
+### ELAS
+
+Alexis Tsipras's party has taken the cost-of-living space with concrete promises: heating oil at €1.40 a litre and diesel at €1.80, VAT on fuel cut from 24% to 13%, fuel excise halved, a windfall tax on refiners and a cap on refinery margins. The Finance Ministry replied that halving the excise alone would cost about €2bn a year and that EU law limits a reduced VAT rate on fuel.⁷⁴ With the VAT cut, the static cost comes to roughly €3bn a year on this article's estimate, about eight times the 2026 energy VAT windfall. Under the EU rule a tax cut uses the same room as spending unless it is offset, which exposes the party to the "adventure" frame and the memory of 2015. Interview's respondents rate PASOK's programme ahead of ELAS's by 40% to 21%.
+
+### PASOK
+
+PASOK offers the social democratic alternative: a variable excise mechanism on fuel, a comprehensive social housing programme⁷⁵ and a rule-of-law agenda. It is the party most often seen as a possible coalition partner. Its risks are the squeeze between Nea Demokratia and ELAS, a vote share well below the regard for its programme, and the coalition dilemma itself, since junior partnership with Nea Demokratia has historically cost social democratic parties dearly.
+
+### The right flank and the smaller parties
+
+Elliniki Lysi polls at 5.8–6.9%, with Voice of Reason and the Alliance of Greeks at 2.9–3.8% each, close to the 3% threshold. Ilias Kasidiaris has backed the Alliance of Greeks, although constitutional lawyer Nikos Alivizatos argues he is personally barred from standing until October 2033. Samaras has said he will found a party but has not yet launched it.⁷⁶ Together these forces hold about 12–14% of voting intention and threaten Nea Demokratia's majority more than its first place. On the left, KKE holds about 6% and rules out coalitions, Plefsi Eleftherias polls at 2.7–4.3%, Maria Karystianou's Elpida gia ti Dimokratia at about 4% after a wave of departures,⁷⁷ and SYRIZA at 1.5–2%.
+
+### Who could govern with whom
+
+No two-party majority exists on the opposition side. ELAS and PASOK together reach only 24–28% of voting intention, and KKE will not join. The realistic outcomes are a Nea Demokratia majority won on a repeat ballot that squeezes the small parties, a Nea Demokratia and PASOK coalition, a Nea Demokratia government leaning on a right-wing partner, or repeated elections running into the Greek EU presidency in the second half of 2027. This part is interpretation: a Nea Demokratia and PASOK coalition is the outcome most likely to change the government's policy mix, and the one that would most test PASOK's survival.
+
+### 8. Winter scenarios
+
+**Two things outside Athens's control will shape the winter more than anything in the TIF bill: whether energy prices ease before the heaviest billing months, and whether the 26 November summit gives Greece room for temporary support.**
+
+[![Winter scenarios · energy prices against the EU decision of 26 November; risk ratings are this article's judgement The government's exposure rises towards the top left, where every option carries a visible cost.](picture-6.png){.tall fig-alt="Four winter scenarios. Prices stay high and no new EU room: the grind, highest risk to the government. Prices high with EU room: an expensive winter, permitted, moderate risk. Prices ease without room: a quiet squeeze, low to moderate risk. Prices ease with room: a managed winter, lowest risk."}](picture-6.png)
+
+**Prices ease, room granted: a managed winter.** The government's best case. Relief is generous and cheap, the TIF calendar carries the campaign, and the opposition is pushed onto housing and accountability, issues that move votes more slowly.
+
+**Prices ease, room refused: a quiet squeeze.** Fortnightly relief tapers as prices fall and the government argues it held the line. Rents keep rising regardless. The governing party probably holds its level without gaining the points it needs for a majority.
+
+**Prices stay high, room granted: an expensive winter, permitted.** Brussels lets Greece exclude temporary support from the ceiling and the government spends heavily on heating and fuel. The danger is that "temporary" hardens into expectation before a spring vote, while northern governments watch a surplus country loosen.
+
+**Prices stay high, room refused: the grind.** The most dangerous case. The government must ration relief, displace TIF promises or raise new revenue. Rationing feeds the right flank and ELAS, displacement breaks a headline promise, and new revenue means a windfall levy it has so far avoided. In this quadrant a levy on refining or bank windfalls becomes attractive even for Nea Demokratia.
+
+### Wild cards
+
+Further ECB rate rises would squeeze floating-rate borrowers and lift bank margins at the same time, sharpening the contrast at the heart of the Double Economy. A Samaras launch would split the right. Trial dates in the Tempi case and the European Public Prosecutor's Office could return accountability to the front pages. A weaker 2027 tourism season would hit the islands first.
+
+### What decides the spring
+
+The heating season sets the mood. Rents set the grievance that no energy package reaches. The credibility of "temporary" decides whether the government's line between prudent relief and populist promises survives. The right flank decides the majority. And the opposition's ability to show that its sums fit the EU rule decides whether "stability against adventure" still works.
+
+### 9. Calendar and indicators to watch
+
+**The decisive stretch runs from the end of October to February, when relief decisions, the EU summit, the budget vote and the heaviest bills all fall together.**
+
+[![Calendar · dates from the TIF bill, the 14 October energy package and the EU calendar; election timing as reported, not announced](picture-7.png){.tall fig-alt="Calendar from 31 October 2026 to 16 December 2027 in three parts: before the vote, the vote expected in spring 2027, and after the vote."}](picture-7.png)
+
+The TIF bill vote, the €400 pensioner payment and the 2027 budget vote also fall in November and December, on dates not yet fixed. The civil servants' allowance, at the far right, is first paid only after the vote.
+
+The indicators that will move the picture:
+
+•         Eurostat's flash inflation estimate at the start of each month and ELSTAT's index, especially the rent and energy lines.
+
+•         The retail price of heating oil, and whether pump subsidies are renewed after 31 October.
+
+•         Monthly budget execution bulletins, for the tax overshoot.
+
+•         The Fiscal Council's next estimate of net expenditure growth and the Commission's opinion on the 2027 draft budget.
+
+•         The ten-year spread over Germany and the ECB's next rate decisions.
+
+•         Third-quarter results of the two refiners and the four systemic banks.
+
+•         Nea Demokratia's vote estimate against the 37.5–39% majority bar, the number of parties above 3% and any Samaras launch.
+
+•         The number of collective agreements signed and extended under the 2026 law.
+
+### A note on evidence and estimates
+
+Figures are as of 20 October 2026. The article keeps three kinds of statement apart. Sourced facts carry a numbered note giving the page they come from. Estimates are marked as this article's own: the 2026 energy VAT windfall, from a monthly model of fuel prices and volumes against pre-war prices; the share of the VAT overshoot explained by energy prices; the rough sizing of 2027 fiscal room; the static cost of the ELAS fuel tax cuts; the median income in euros; and the current account deficit as a share of GDP. Interpretation is flagged where it begins.
+
+Four caveats matter most. The Fiscal Council's 2026 estimate of net expenditure predates the summer and October energy packages and will be superseded by the final 2027 budget. The Gini decomposition rests on medians over the 2006–2017 survey waves and predates later benefit reforms. Eurostat's 2025 rent figure and ELSTAT's September reading imply rent inflation slowing from about 10% to 5.9%, which the monthly series should confirm. And polls, energy prices and the EU's position may all have moved by the time this is read.
+
+### Notes
+
+1.       Eurostat flash estimate via [To Vima](https://www.tovima.com/finance/inflation-in-greece-jumps-to-5-1-in-september/); final release of 16 October 2026 via [Eunews](https://www.eunews.it/en/2026/10/16/euro-area-and-eu-september-inflation-confirmed-up-at-3-8-per-cent/).
+
+2.       ELSTAT, consumer price index for September 2026, via [Skai](https://www.skai.gr/news/finance/plithorismos-sto-5-i-katagrafi-tis-elstat-gia-ton-septemvrio).
+
+3.       Draft 2027 budget, chapter 3, via [TaxRevenue Times](https://taxrevenue.gr/dimosio-xreos-proypologismos-2027/), 7 October 2026.
+
+4.       [The Press Project](https://thepressproject.gr/mitsotakis-sti-deth-paketo-metron-22-dis-evro-gia-to-2027-kai-35-dis-evro-eos-to-2030), on the prime minister's TIF speech.
+
+5.       [TaxRevenue Times](https://taxrevenue.gr/forologiko-nomoschedio-2026-2027-allages/), summary of the 2026–2027 tax bill, 19 October 2026.
+
+6.       [Powergame](https://www.powergame.gr/forologia/1250516/poso-meionontai-oi-foroi-sta-eisodimata-apo-akinita-poioi-idioktites-kerdizoun/), on the rental income bracket.
+
+7.       [TaxRevenue Times](https://taxrevenue.gr/epistrofi-enoikiou-2026/), on the 2026 rent refund.
+
+8.       [To Vima](https://www.tovima.com/politics/pm-mitsotakis-touts-eu-fiscal-win-as-summit-splits-over-energy/), 18 October 2026.
+
+9.       [To Vima](https://www.tovima.com/finance/greek-government-announces-fuel-subsidies-but-heating-oil-still-up-41/), on the 14 October fuel subsidies.
+
+10.   Council of the EU, [Recommendation endorsing Greece's medium-term fiscal-structural plan](https://data.consilium.europa.eu/doc/document/ST-5013-2025-INIT/en/pdf).
+
+11.   European Commission, [opinion on Greece's 2026 draft budgetary plan](https://www.iefimerida.gr/sites/default/files/2025-11/Opinion%20-%20Greece.pdf).
+
+12.   Hellenic Fiscal Council, [assessment of 29 April 2026](https://www.hfisc.gr/sites/default/files/hfisc_2026_04_29_assessment_apr_2026_2_1.pdf).
+
+13.   [To Vima](https://www.tovima.com/finance/greece-wins-eu-approval-to-spend-more-on-energy-resilience/), 10 October 2026.
+
+14.   [Euro2day](https://www.euro2day.gr/en/article/2357102/bank-of-greece-sounds-alarm-over-10-billion-from-t), on the Bank of Greece warning on RRF funds.
+
+15.   [ESG Today](https://www.esgtoday.com/eu-approves-5-6-billion-greek-clean-transition-plan/), on the Commission's approval of the Social Climate Plan.
+
+16.   [To Vima](https://www.tovima.com/politics/mitsotakis-calls-for-more-eu-flexibility-on-support-measures), 15 October 2026.
+
+17.   [To Vima](https://www.tovima.com/politics/pm-mitsotakis-touts-eu-fiscal-win-as-summit-splits-over-energy/), 18 October 2026.
+
+18.   Ministry figures on extraordinary energy measures, via [Skai](https://www.skai.gr/news/finance/sta-40-lepta-i-epidotisi-sto-petrelaio-thermansis).
+
+19.   Draft 2027 budget, chapter 3, via [TaxRevenue Times](https://taxrevenue.gr/dimosio-xreos-proypologismos-2027/).
+
+20.   [Naftemporiki](https://www.naftemporiki.gr/finance/economy/2034398/chreos-i-ellada-svinei-apo-tora-doseis-toy-2033-2041-proexoflei-529-dis-ton-dekemvrio/), on the December 2025 repayment.
+
+21.   Draft 2027 budget, chapter 3, via [TaxRevenue Times](https://taxrevenue.gr/dimosio-xreos-proypologismos-2027/).
+
+22.   European Commission, Annual Report on Taxation 2026, via [To Vima](https://www.tovima.com/finance/greece-bucks-eu-trend-leaning-ever-harder-on-vat/).
+
+23.   European Commission, Annual Report on Taxation 2026, via [Naftemporiki](https://www.naftemporiki.gr/english/2137347/greece-records-eus-highest-labour-tax-rate-in-2024-commission-report-shows/).
+
+24.   Finance Ministry, provisional budget execution for January to September 2026, via [Taxheaven](https://www.taxheaven.gr/news/74881/pleonasma-76-dis-peripoy-sto-enneamhno-symfwna-me-ta-proswrina-stoixeia-toy-kratikoy-proypologismoy).
+
+25.   [Naftemporiki](https://www.naftemporiki.gr/english/2140535/greek-banks-seen-posting-2-3-billion-euro-profit-in-h1/) and [Cyprus Mail](https://cyprus-mail.com/2026/08/14/strong-cyprus-performance-supports-upgraded-targets-for-major-greek-banks).
+
+26.   ECB, [supervisory banking statistics for the second quarter of 2026](https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr260915~7917ca1416.en.html); the Greek figure is from the country tables.
+
+27.   [RE+D](https://ered.gr/?p=84014), on HELLENiQ ENERGY's first-half results.
+
+28.   [Euro2day](https://www.euro2day.gr/en/article/2353103/motor-oils-profitability-soars-in-the-first-quarte), on Motor Oil's first-quarter results.
+
+29.   Eurostat, via the [Bulgarian statistical institute](https://www.nsi.bg/en/press-release/actual-individual-consumption-per-capita-in-the-eu-2025-9363) and its [PPP table](https://www.nsi.bg/en/statistical-data/112/370).
+
+30.   Eurostat, [Key figures on European living conditions, 2026 edition](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+31.   ELSTAT via [Skai](https://www.skai.gr/news/finance/elstat-to-275-tou-plithysmou-dietrexe-kindyno-ftoxeias-to-2025); EU figure from Eurostat, [Key figures 2026](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+32.   Bank of Greece interest rate statistics for August 2026, via [Dnews](https://www.dnews.gr/eidhseis/oikonomia/613733/trapezes-anoigei-i-psalida-sta-epitokia-katatheseon-kai-daneion), 1 October 2026.
+
+33.   Finance Ministry statement on the draft 2027 budget, via [OENET](https://www.oenet.gr/%CF%84%CE%B5%CE%BB%CE%B5%CF%85%CF%84%CE%B1%CE%AF%CE%B1-%CE%BD%CE%AD%CE%B1/%CF%86%CE%BF%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BF%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AC/item/139021-katatethike-sti-diarki-epitropi-oikonomikon-ipotheseon-tis-voulis-to-prosxedio-tou-kratikou-proipologismou-2027), 5 October 2026.
+
+34.   [WhereWeWork](https://www.wherewework.gr/en/news-and-articles/greece-collective-agreements-2026-signed-extended-compliance-490), on collective agreements in 2026.
+
+35.   Rafael Carranza, Marc Morgan and Brian Nolan, [Top Income Adjustments and Inequality: An Investigation of the EU-SILC](https://wid.world/document/top-income-adjustments-and-inequality-an-investigation-of-the-eu-silc-world-inequality-lab-working-paper-2021-17/), World Inequality Lab working paper 2021/17, figure 11.
+
+36.   Council of the EU, [tax annex for Greece](https://data.consilium.europa.eu/doc/document/ST-16801-2025-ADD-12/en/pdf).
+
+37.   Eurostat, health care expenditure by financing scheme (hlth_sha11_hf).
+
+38.   [GreekReporter](https://greekreporter.com/2026/04/18/greek-banks-thrive-while-workers-struggle/), on bank profits and sector concentration.
+
+39.   ALCO poll, via [To Vima](https://www.tovima.gr/2026/10/15/politics/dimoskopisi-alco-mikri-ptosi-gia-nd-kai-el-a-s-meiose-tin-psalida-to-pasok/), 15 October 2026.
+
+40.   Eurostat, [Key figures on European living conditions, 2026 edition](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+41.   Eurostat, [Living conditions in Europe: housing](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/67027.pdf), 2024 data.
+
+42.   Eurostat data via Trading Economics, for [market-rent tenants](https://tradingeconomics.com/european-union/housing-cost-overburden-rate-tenant-rent-at-market-price-eurostat-data.html) and for [people below 60% of median income](https://tradingeconomics.com/european-union/housing-cost-overburden-rate-below-60percent-of-median-equivalised-income-eurostat-data.html).
+
+43.   Eurostat via [Euronews](https://www.euronews.com/business/2026/04/15/europe-rent-surge-which-countries-saw-the-biggest-increases-in-2025); KEFiM study via [To Vima](https://www.tovima.com/society/study-greece-rent-prices-skyrocket-in-2025-2nd-highest-rise-in-eu/).
+
+44.   [RE+D](https://ered.gr/en/the-greek-housing-affordability-problem-in-a-comparative-perspective/), the Greek housing affordability problem in comparative perspective, January 2026.
+
+45.   Finance Ministry statement on the draft 2027 budget, via [OENET](https://www.oenet.gr/%CF%84%CE%B5%CE%BB%CE%B5%CF%85%CF%84%CE%B1%CE%AF%CE%B1-%CE%BD%CE%AD%CE%B1/%CF%86%CE%BF%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BF%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AC/item/139021-katatethike-sti-diarki-epitropi-oikonomikon-ipotheseon-tis-voulis-to-prosxedio-tou-kratikou-proipologismou-2027).
+
+46.   [Alfavita](https://www.alfavita.gr/politiki/493901_domna-mihailidoy-xekiname-me-2500-katoikies-gia-koinoniki-antiparohi) and [Aftodioikisi](https://www.aftodioikisi.gr/ipourgeia/erchetai-programma-me-epidotisi-36-000-eyro-gia-anakainisi-katoikion/).
+
+47.   Draft 2027 budget via [TaxRevenue Times](https://taxrevenue.gr/dimosio-xreos-proypologismos-2027/); Reuters via [To Vima](https://www.tovima.com/world/italy-to-overtake-greece-as-eurozones-most-indebted/).
+
+48.   Hellenic Fiscal Council, [assessment of 29 April 2026](https://www.hfisc.gr/sites/default/files/hfisc_2026_04_29_assessment_apr_2026_2_1.pdf).
+
+49.   Draft 2027 budget via [TaxRevenue Times](https://taxrevenue.gr/dimosio-xreos-proypologismos-2027/).
+
+50.   Eurostat via the [Bulgarian statistical institute](https://www.nsi.bg/en/press-release/actual-individual-consumption-per-capita-in-the-eu-2025-9363).
+
+51.   Eurostat purchasing power parities via the [Bulgarian statistical institute](https://www.nsi.bg/en/statistical-data/112/370).
+
+52.   Eurostat, [Key figures 2026](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+53.   Eurostat, [Key figures 2026](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+54.   ELSTAT via [Skai](https://www.skai.gr/news/finance/elstat-to-275-tou-plithysmou-dietrexe-kindyno-ftoxeias-to-2025); Eurostat, [Key figures 2026](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+55.   Eurostat, [Key figures 2026](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+56.   Eurostat, [Key figures 2026](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf).
+
+57.   Eurostat via [Euronews](https://www.euronews.com/business/2026/04/15/europe-rent-surge-which-countries-saw-the-biggest-increases-in-2025).
+
+58.   Eurostat via [To Vima](https://www.tovima.com/finance/inflation-in-greece-jumps-to-5-1-in-september/).
+
+59.   Annual Report on Taxation 2026 via [To Vima](https://www.tovima.com/finance/greece-bucks-eu-trend-leaning-ever-harder-on-vat/).
+
+60.   Annual Report on Taxation 2026 via [To Vima](https://www.tovima.com/finance/greece-bucks-eu-trend-leaning-ever-harder-on-vat/).
+
+61.   [WhereWeWork](https://www.wherewework.gr/en/news-and-articles/greece-collective-agreements-2026-signed-extended-compliance-490); Eurofound data via [Friends of Europe](https://www.friendsofeurope.org/events/a-european-model-for-social-dialogue-greeces-national-social-agreement/).
+
+62.   Eurostat, health care expenditure by financing scheme (hlth_sha11_hf).
+
+63.   ECB, [supervisory banking statistics for the second quarter of 2026](https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr260915~7917ca1416.en.html).
+
+64.   Bank of Greece data via [Trading Economics](https://tradingeconomics.com/greece/current-account/forecast); the share of GDP is this article's calculation.
+
+65.   [To Vima](https://www.tovima.com/politics/first-reax-to-greek-finmin-pierrakakis-election-as-eurogroup-head), on Pierrakakis's election as Eurogroup president.
+
+66.   ALCO via [To Vima](https://www.tovima.gr/2026/10/15/politics/dimoskopisi-alco-mikri-ptosi-gia-nd-kai-el-a-s-meiose-tin-psalida-to-pasok/).
+
+67.   Marc via [Kefalonia Magazine](https://kefaloniamagazine.gr/politiki/dimoskopisi-marc-oktovrios-2026-prothesi-psifou-sygkrisi/).
+
+68.   Opinion Poll via [Odigos tou Politi](https://www.odigostoupoliti.eu/nea-dimoskopisi-tis-etaireias-opinion-poll-13-10-2026/), 13 October 2026.
+
+69.   Interview via [Odigos tou Politi](https://www.odigostoupoliti.eu/nea-dimoskopisi-tis-etaireias-interview-13-10-2026/), 13 October 2026.
+
+70.   Interview via [Newpost](https://newpost.gr/eidiseis/dimoskopisi-interview-provadisma-gia-ti-nd-me-29-6-skliri-machi-el-a-s-pasok-gia-ti-deyteri-thesi/); Opinion Poll via [Efsyn](https://www.efsyn.gr/politiki/1487630/dimoskopisi-opinion-poll-sto-25-5-i-nd-sto-13-3-i-elas-sto-10-4-to-pasok-entos-voylis-o-kasidiaris/).
+
+71.   [Hellenic Parliament](https://www.hellenicparliament.gr/UserFiles/c0d5184d-7550-4265-8e0b-078e1bc7375a/12929771.pdf), question and reply on the electoral law for 2027.
+
+72.   [Powergame](https://www.powergame.gr/politiki/453144/ekloges-2023-pos-psifizoume-stis-25-iouniou-analytikos-odigos/), guide to the 2023 seat bonus.
+
+73.   [To Vima](https://www.tovima.com/politics/european-prosecutor-change-puts-greeces-open-cases-in-focus/), on the change at the European Public Prosecutor's Office.
+
+74.   Finance Ministry press office, 22 September 2026, via [OENET](https://www.oenet.gr/%CF%84%CE%B5%CE%BB%CE%B5%CF%85%CF%84%CE%B1%CE%AF%CE%B1-%CE%BD%CE%AD%CE%B1/%CF%86%CE%BF%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BF%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AC/item/138727-triti-xora-stin-europi-i-ellada-se-metra-stiriksis-apenanti-stin-energeiaki-krisi).
+
+75.   [The Press Project](https://thepressproject.gr/pasok-says-greece-faces-uncontrolled-housing-crisis/), on PASOK and the housing crisis.
+
+76.   [in.gr](http://in.gr), on the planned Samaras party.
+
+77.   [iefimerida](https://www.iefimerida.gr/politiki/aygerinos-gia-komma-karystianoy-i-elpida-pethainei), on departures from Elpida gia ti Dimokratia.
+
+### Sources
+
+**Fiscal framework, budget and EU**
+
+•         [Hellenic Fiscal Council, assessment of April 2026](https://www.hfisc.gr/sites/default/files/hfisc_2026_04_29_assessment_apr_2026_2_1.pdf)
+
+•         [Council Recommendation endorsing Greece's medium-term fiscal-structural plan](https://data.consilium.europa.eu/doc/document/ST-5013-2025-INIT/en/pdf)
+
+•         [European Commission opinion on Greece's 2026 draft budgetary plan](https://www.iefimerida.gr/sites/default/files/2025-11/Opinion%20-%20Greece.pdf)
+
+•         [TaxRevenue Times, the draft 2027 budget on public debt (7 October 2026)](https://taxrevenue.gr/dimosio-xreos-proypologismos-2027/)
+
+•         [OENET, Finance Ministry statement on the draft 2027 budget (5 October 2026)](https://www.oenet.gr/%CF%84%CE%B5%CE%BB%CE%B5%CF%85%CF%84%CE%B1%CE%AF%CE%B1-%CE%BD%CE%AD%CE%B1/%CF%86%CE%BF%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BF%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AC/item/139021-katatethike-sti-diarki-epitropi-oikonomikon-ipotheseon-tis-voulis-to-prosxedio-tou-kratikou-proipologismou-2027)
+
+•         [Finance Ministry, budget execution January to September 2026, via Taxheaven](https://www.taxheaven.gr/news/74881/pleonasma-76-dis-peripoy-sto-enneamhno-symfwna-me-ta-proswrina-stoixeia-toy-kratikoy-proypologismoy)
+
+•         [TaxRevenue Times, the 2026–2027 tax bill in consultation](https://taxrevenue.gr/forologiko-nomoschedio-2026-2027-allages/) and [rent refund 2026](https://taxrevenue.gr/epistrofi-enoikiou-2026/)
+
+•         [The Press Project, the TIF package costs](https://thepressproject.gr/mitsotakis-sti-deth-paketo-metron-22-dis-evro-gia-to-2027-kai-35-dis-evro-eos-to-2030)
+
+•         [Powergame, the new rental income bracket](https://www.powergame.gr/forologia/1250516/poso-meionontai-oi-foroi-sta-eisodimata-apo-akinita-poioi-idioktites-kerdizoun/)
+
+•         [Naftemporiki, the December 2025 repayment and its interest saving](https://www.naftemporiki.gr/finance/economy/2034398/chreos-i-ellada-svinei-apo-tora-doseis-toy-2033-2041-proexoflei-529-dis-ton-dekemvrio/)
+
+•         To Vima on [energy resilience flexibility (10 October)](https://www.tovima.com/finance/greece-wins-eu-approval-to-spend-more-on-energy-resilience/), [the request for EU flexibility (15 October)](https://www.tovima.com/politics/mitsotakis-calls-for-more-eu-flexibility-on-support-measures), [the summit split (18 October)](https://www.tovima.com/politics/pm-mitsotakis-touts-eu-fiscal-win-as-summit-splits-over-energy/), [heating oil prices](https://www.tovima.com/finance/greek-government-announces-fuel-subsidies-but-heating-oil-still-up-41/) and [the Eurogroup presidency](https://www.tovima.com/politics/first-reax-to-greek-finmin-pierrakakis-election-as-eurogroup-head)
+
+•         [Skai, ministry figures on extraordinary energy support](https://www.skai.gr/news/finance/sta-40-lepta-i-epidotisi-sto-petrelaio-thermansis)
+
+•         [Euro2day, Bank of Greece warning on the remaining RRF funds](https://www.euro2day.gr/en/article/2357102/bank-of-greece-sounds-alarm-over-10-billion-from-t)
+
+•         [ESG Today on the Social Climate Plan](https://www.esgtoday.com/eu-approves-5-6-billion-greek-clean-transition-plan/)
+
+•         [Reuters via To Vima, Italy to overtake Greece as the most indebted](https://www.tovima.com/world/italy-to-overtake-greece-as-eurozones-most-indebted/)
+
+**Prices, living conditions and taxation**
+
+•         [Eurostat, Key figures on European living conditions, 2026 edition](https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf)
+
+•         [Eurostat, Living conditions in Europe: housing (2024 data)](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/67027.pdf)
+
+•         Eurostat housing cost overburden via Trading Economics, [market-rent tenants](https://tradingeconomics.com/european-union/housing-cost-overburden-rate-tenant-rent-at-market-price-eurostat-data.html) and [people below 60% of median income](https://tradingeconomics.com/european-union/housing-cost-overburden-rate-below-60percent-of-median-equivalised-income-eurostat-data.html)
+
+•         [To Vima on the September 2026 flash inflation](https://www.tovima.com/finance/inflation-in-greece-jumps-to-5-1-in-september/) and [Eunews on the final release](https://www.eunews.it/en/2026/10/16/euro-area-and-eu-september-inflation-confirmed-up-at-3-8-per-cent/)
+
+•         [Skai on ELSTAT's September 2026 CPI](https://www.skai.gr/news/finance/plithorismos-sto-5-i-katagrafi-tis-elstat-gia-ton-septemvrio) and [on ELSTAT's 2025 poverty figures](https://www.skai.gr/news/finance/elstat-to-275-tou-plithysmou-dietrexe-kindyno-ftoxeias-to-2025)
+
+•         [Euronews on Eurostat rent data for 2025](https://www.euronews.com/business/2026/04/15/europe-rent-surge-which-countries-saw-the-biggest-increases-in-2025) and [KEFiM via To Vima](https://www.tovima.com/society/study-greece-rent-prices-skyrocket-in-2025-2nd-highest-rise-in-eu/)
+
+•         [RE+D, the Greek housing affordability problem in comparative perspective](https://ered.gr/en/the-greek-housing-affordability-problem-in-a-comparative-perspective/)
+
+•         [Eurostat via NSI, consumption and GDP per head 2025](https://www.nsi.bg/en/press-release/actual-individual-consumption-per-capita-in-the-eu-2025-9363) and [the PPP table](https://www.nsi.bg/en/statistical-data/112/370)
+
+•         [To Vima](https://www.tovima.com/finance/greece-bucks-eu-trend-leaning-ever-harder-on-vat/) and [Naftemporiki](https://www.naftemporiki.gr/english/2137347/greece-records-eus-highest-labour-tax-rate-in-2024-commission-report-shows/) on the Commission's Annual Report on Taxation 2026
+
+•         [Council of the EU, tax annex for Greece](https://data.consilium.europa.eu/doc/document/ST-16801-2025-ADD-12/en/pdf)
+
+•         [Carranza, Morgan and Nolan, Top Income Adjustments and Inequality, World Inequality Lab working paper 2021/17](https://wid.world/document/top-income-adjustments-and-inequality-an-investigation-of-the-eu-silc-world-inequality-lab-working-paper-2021-17/)
+
+•         [Bank of Greece current account data via Trading Economics](https://tradingeconomics.com/greece/current-account/forecast)
+
+**Labour, banks and energy companies**
+
+•         [WhereWeWork, collective agreements in 2026](https://www.wherewework.gr/en/news-and-articles/greece-collective-agreements-2026-signed-extended-compliance-490) and [Friends of Europe on Eurofound coverage data](https://www.friendsofeurope.org/events/a-european-model-for-social-dialogue-greeces-national-social-agreement/)
+
+•         [ECB, supervisory banking statistics for the second quarter of 2026](https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr260915~7917ca1416.en.html)
+
+•         [Bank of Greece interest rate data via Dnews (1 October 2026)](https://www.dnews.gr/eidhseis/oikonomia/613733/trapezes-anoigei-i-psalida-sta-epitokia-katatheseon-kai-daneion)
+
+•         [Naftemporiki, bank profits in the first half of 2026](https://www.naftemporiki.gr/english/2140535/greek-banks-seen-posting-2-3-billion-euro-profit-in-h1/), [Cyprus Mail on second-quarter results](https://cyprus-mail.com/2026/08/14/strong-cyprus-performance-supports-upgraded-targets-for-major-greek-banks) and [GreekReporter on sector concentration](https://greekreporter.com/2026/04/18/greek-banks-thrive-while-workers-struggle/)
+
+•         [RE+D on HELLENiQ ENERGY](https://ered.gr/?p=84014) and [Euro2day on Motor Oil](https://www.euro2day.gr/en/article/2353103/motor-oils-profitability-soars-in-the-first-quarte)
+
+**Housing policy and politics**
+
+•         [Alfavita on social antiparochi](https://www.alfavita.gr/politiki/493901_domna-mihailidoy-xekiname-me-2500-katoikies-gia-koinoniki-antiparohi) and [Aftodioikisi on homes in disused camps](https://www.aftodioikisi.gr/ipourgeia/erchetai-programma-me-epidotisi-36-000-eyro-gia-anakainisi-katoikion/)
+
+•         Polls: [ALCO via To Vima](https://www.tovima.gr/2026/10/15/politics/dimoskopisi-alco-mikri-ptosi-gia-nd-kai-el-a-s-meiose-tin-psalida-to-pasok/), [Marc via Kefalonia Magazine](https://kefaloniamagazine.gr/politiki/dimoskopisi-marc-oktovrios-2026-prothesi-psifou-sygkrisi/), Opinion Poll via [Efsyn](https://www.efsyn.gr/politiki/1487630/dimoskopisi-opinion-poll-sto-25-5-i-nd-sto-13-3-i-elas-sto-10-4-to-pasok-entos-voylis-o-kasidiaris/) and [Odigos tou Politi](https://www.odigostoupoliti.eu/nea-dimoskopisi-tis-etaireias-opinion-poll-13-10-2026/), Interview via [Odigos tou Politi](https://www.odigostoupoliti.eu/nea-dimoskopisi-tis-etaireias-interview-13-10-2026/) and [Newpost](https://newpost.gr/eidiseis/dimoskopisi-interview-provadisma-gia-ti-nd-me-29-6-skliri-machi-el-a-s-pasok-gia-ti-deyteri-thesi/)
+
+•         [Hellenic Parliament on the electoral law for 2027](https://www.hellenicparliament.gr/UserFiles/c0d5184d-7550-4265-8e0b-078e1bc7375a/12929771.pdf) and [Powergame's guide to the seat bonus](https://www.powergame.gr/politiki/453144/ekloges-2023-pos-psifizoume-stis-25-iouniou-analytikos-odigos/)
+
+•         [Finance Ministry reply to the ELAS fuel proposals, via OENET (22 September 2026)](https://www.oenet.gr/%CF%84%CE%B5%CE%BB%CE%B5%CF%85%CF%84%CE%B1%CE%AF%CE%B1-%CE%BD%CE%AD%CE%B1/%CF%86%CE%BF%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BF%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%BC%CE%B9%CE%BA%CE%AC/item/138727-triti-xora-stin-europi-i-ellada-se-metra-stiriksis-apenanti-stin-energeiaki-krisi)
+
+•         [The Press Project, PASOK on the housing crisis](https://thepressproject.gr/pasok-says-greece-faces-uncontrolled-housing-crisis/)
+
+•         [To Vima, the European Prosecutor change](https://www.tovima.com/politics/european-prosecutor-change-puts-greeces-open-cases-in-focus/)
+
+•       [**in.gr**](http://in.gr) [**on the planned Samaras party**](https://www.in.gr/2026/06/06/politics/o-kyvos-errifthi-kai-episimos-pro-ton-pylon-to-komma-samara/) and [**iefimerida on departures from Elpida gia ti Dimokratia**](https://www.iefimerida.gr/politiki/aygerinos-gia-komma-karystianoy-i-elpida-pethainei)
+
+## A note on AI use
+
+**T**he article and was drafted through an outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.

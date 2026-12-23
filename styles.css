@@ -703,3 +703,10 @@ body.home header#title-block-header { display: none; }
 }
 .data-table.stacked tbody th { white-space: nowrap; }
 @media (max-width: 640px) { .data-table.stacked tbody th { white-space: normal; } }
+
+/* Only in private previews, until the pictures arrive. */
+.picture-to-come { border: 1px dashed var(--mh-accent); color: var(--mh-muted); padding: 1.4rem 1.2rem; margin: 1.4rem 0; font-size: 0.92rem; }
+.picture-to-come p { margin: 0; }
+
+/* Long web addresses wrap instead of widening the page on a phone. */
+main p, main li, main td { overflow-wrap: anywhere; }

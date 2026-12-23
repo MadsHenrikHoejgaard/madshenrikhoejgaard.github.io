@@ -1,0 +1,106 @@
+---
+title: "A Recovery of Banks, Not by Banks"
+description: "How the Greek banking turnaround works, and who is paying for it"
+date: 2026-07-21
+categories: [Double Economy, Inequality]
+series: [double-economy]
+image: opening.jpg
+image-alt: "Flags of the four large Greek banks in front of euro notes and a keyboard."
+linkedin: "https://www.linkedin.com/pulse/recovery-banks-mads-henrik-h%C3%B8jgaard-jbkje/"
+---
+
+![(Image source: To Vima)](opening.jpg){fig-alt="Flags of the four large Greek banks in front of euro notes and a keyboard."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/recovery-banks-mads-henrik-h%C3%B8jgaard-jbkje/) on 21 July 2026.
+:::
+
+## How the Greek banking turnaround works, and who is paying for it
+
+In one week of July 2026, four facts about Greek banks appeared in the news, each in its own article, none referring to the others:
+
+[https://www.dnews.gr/eidhseis/news-in-english/600567/greece-s-banks-cleaned-up-their-books-the-75-billion-bad-debt-problem-never-left-the-economy](https://www.dnews.gr/eidhseis/news-in-english/600567/greece-s-banks-cleaned-up-their-books-the-75-billion-bad-debt-problem-never-left-the-economy)
+
+[https://www.dnews.gr/eidhseis/news-in-english/599758/greek-finance-minister-urges-banks-to-put-deposits-to-work](https://www.dnews.gr/eidhseis/news-in-english/599758/greek-finance-minister-urges-banks-to-put-deposits-to-work)
+
+[https://www.dnews.gr/eidhseis/news-in-english/598863/housing-crisis-drives-more-greeks-into-renting-as-homeownership-declines](https://www.dnews.gr/eidhseis/news-in-english/598863/housing-crisis-drives-more-greeks-into-renting-as-homeownership-declines)
+
+[https://www.dnews.gr/eidhseis/oikonomia/600565/kokkina-daneia-oi-trapezes-katharisan-o-logariasmos-ton-75-dis-evro-emeine-stin-oikonomia](https://www.dnews.gr/eidhseis/oikonomia/600565/kokkina-daneia-oi-trapezes-katharisan-o-logariasmos-ton-75-dis-evro-emeine-stin-oikonomia)
+
+The banks are highly profitable. They made 4.7 billion euros after tax in 2025, their best year since the crisis, and they are paying billions of it out to their shareholders. The bad loans they famously got rid of have not gone away: debts of roughly 75 billion euros, owed by about a million and a half people and businesses, are still out there, unresolved or fallen back into arrears, in the hands of debt-management companies. The banks lend remarkably little: for every 100 euros Greeks deposit with them, they lend out about 62, the second-lowest share in the eurozone, so low that the Finance Minister publicly asked them, at their own annual dinner, to please lend more. And fewer Greeks own their homes every year: ownership has fallen from just over 75 percent of households in 2019 to under 70 percent, three times faster than the European average, while nearly one household in three now rents.
+
+Read separately, these are four stories. Read together, they are one story, and it answers the question that the official celebration of the Greek banking recovery never asks: recovered for whom? The short version is this. The banks were saved three times, and each time the problem was not solved but moved, always onto the same people, the households and small businesses of what this project calls the waged economy. The banks that emerged from this treatment now sit between the two Greeces, the one that earns wages and pays rents, and the one that owns assets and collects returns, and they work like a one-way valve between them. Money, debt and even houses flow through the banks from the first Greece to the second. That is why the banks' recovery and the country's non-recovery are not a paradox. They are the same event.
+
+## The first rescue: capital made of a tax holiday
+
+A bank must hold a cushion of its own capital against losses; that is what makes it safe to hold your deposits. After the crisis wiped out the Greek banks' cushions, the state faced a choice: refill them with cash it did not have, or find another way. The other way was an accounting invention. The banks' enormous crisis losses were converted, by law, into a promise from the state, usable in place of real capital: the banks would not pay corporate income tax for many years to come, and if anything went wrong, the state would make up the difference. Those promises still make up 43.5 percent of the big four banks' capital cushion, by the Bank of Greece's own count, and the banks are not expected to pay income tax before the 2030s, even in years, like the last three, when they earn billions. In plain terms, nearly half the foundation of the Greek banking system is an IOU from the taxpayer. Remember the shape of this fix, because it repeats: the bank's problem became the public's promise.
+
+## The second rescue: the debt moved next door
+
+The banks' other famous problem was the mountain of loans that people and firms could no longer repay. At the worst point, in 2016, almost half of all loans in Greece were not being paid. Today the banks' loan books are clean, and this is celebrated as the sector's great achievement. But the debt was not forgiven, and mostly it was not repaid. It was moved.
+
+Here is how, in ordinary language. The banks bundled the bad loans into packages and sold them, mostly to foreign investment funds. To persuade the funds to buy, the state guaranteed the safest slice of each package, under a scheme called Hercules, with guarantee envelopes of 12 billion euros in 2019, 12 billion more in 2021, and further top-ups since. And here is the detail almost never mentioned in the celebrations: according to the European Central Bank's own research, the banks generally kept that safe, state-guaranteed slice for themselves and sold the risky slices to the funds. The banks kept the protected part; the funds took the gamble; the state signed for it; and the debtors stayed exactly where they were.
+
+The result, in the Bank of Greece's aggregate figures for the end of 2025: about 92 billion euros of these loans now sit with specialised debt-management companies, the servicers, acting for the funds, covering more than 2.2 million borrowers and guarantors. Around 750,000 loans have been restructured since 2020. But an estimated 75 billion euros' worth remain unresolved or have fallen back into default after an earlier arrangement, a figure that should be read as an order of magnitude rather than an audited fact, but one consistent with the hard numbers around it. The banks were cured. The million and a half people behind those loans were not. As the reporting that surfaced these figures put it, the balance sheets were cleaned; the bill stayed in the economy.
+
+## The third rescue: profit without lending
+
+The classical job of a bank is simple: gather savings, lend them out, live on the difference. This is the job the Greek banks have quietly stopped doing at scale. For every 100 euros of deposits, they lend about 62; the eurozone average is 93; only Cyprus is lower; and the Greek figure has been stuck near 60 for four years, back where it stood in 1998, before the euro. When the Finance Minister, who also chairs the eurozone's council of finance ministers, told the assembled bankers this month that they have plenty of room to lend, the central bank's data showed he was, if anything, understating it.
+
+So where do the record profits come from? From three places, none of which is the classical job. From paying savers almost nothing, the biggest bank prices its entire deposit base below a third of one percent, while earning much more on what it holds. From fees, which the Bank of Greece itself identifies as a main driver of the 2025 profit growth. And from no longer suffering losses, because the losses were moved next door in rescue number two. A Greek economist, Costas Lapavitsas, gave this model a name years before his own country perfected it: profiting without producing.
+
+One correction is needed to keep this honest, because the crude accusation, the banks refuse to lend, is out of date. Lending did grow in 2025, strongly. But look at where it went. Business lending to large companies grew at double-digit rates; home loans barely moved. One big bank added 3.9 billion euros of net new credit last year, of which mortgages were about 100 million, one fortieth. The tap is not closed. It is pointed, at the corporate side of the economy, at energy, construction and tourism, and away from the households whose only historical route to owning anything was a mortgage.
+
+![(Source: Article from MEER - https://www.meer.com/en/94196-how-greeces-economic-recovery-cost-thousands-their-homes)](picture-1.jpg){fig-alt="A boarded-up old house in Greece with a For Sale sign across its facade."}
+
+## The auction pipeline: where the houses go
+
+Follow the debt that moved next door and it eventually arrives at a very concrete place: the online auction platform where seized property is sold. The numbers have been climbing steadily. Notaries conducted 7,291 auctions in 2023, up 27 percent on the year before; the market expected around 8,500 for 2024; and in the first ten months of 2025 the pace rose by a further 21 percent. Auctions now run three days a week, hundreds per auction day, about a third of them in Attica.
+
+Two features of this pipeline matter for our story. First, most auctions fail. Six, sometimes seven in ten attract no buyer, and each failed round can restart at a price cut by up to 35 percent, so a property can grind through the system for years, its price falling as it goes. Second, and this is the number that explains the machine: of the auctions that do succeed, roughly half end with the property awarded not to any outside buyer but to the creditor itself, the fund or its vehicle, bidding for the asset it is foreclosing on. The house does not return to the housing market of ordinary families. It moves onto the books of the same financial ecosystem that bought the debt, to be resold, rented out, or held.
+
+Now connect this to the third rescue. The households losing homes at auction cannot be replaced by households buying homes with mortgages, because the mortgage channel is nearly shut. Into that gap step the buyers who need no Greek bank at all: foreign purchasers, short-term-rental investors, funds with cash. This, more than any single policy, is how a country loses four and a half points of homeownership in a decade while the EU loses one and a half. The family home was the one asset the waged economy reliably owned. The pipeline moves it, house by house, across the ledger.
+
+## The debt industry: a new institution of the Greek economy
+
+It would be a mistake to see the servicers as a temporary clean-up crew. In the space of six years they have become a permanent institution, with all the fittings institutions have. They are licensed and supervised by the Bank of Greece, which publishes quarterly statistics on them the way it does for banks. Their profession has been written into European law, through a 2021 EU directive on credit servicers that Greece transposed in 2023, giving the industry a legal identity across the single market. They have their own trade association, which speaks for them in public, and their own answer to every criticism: by their account, eight out of ten cases end in consensual arrangement, only a fifth of recoveries come from auctions, and the target is a tenth. They manage, on their own reporting, new mandates in the billions each year. And they have now acquired the surest sign of institutional permanence: a state body built around them. The government has created an acquisition-and-leaseback organisation whose function is to buy foreclosed primary residences at auction and rent them back to the very debtors who lost them, so that the end point of the pipeline, for the most protected category of debtor, is the former owner paying rent to stay in the former home. A society does not build such an organ for a passing emergency. It builds it for a settled arrangement.
+
+The industry's self-description deserves to be heard, and its strongest numbers, the 600,000 properties standing as collateral, half of them not homes but shops, warehouses and industrial sites, the preference for restructuring over repossession, come from its own association and should be weighed as such: true, self-interested, and beside the central point. The central point is not that the servicers behave worse than banks did. It is that an entire profession now exists whose business model is the long administration of the waged economy's unresolved past, and that this profession, its funds, its fees and its auction pipeline are as much a part of the Greek financial system as the marble branches on Panepistimiou.
+
+## What this means for the recovery
+
+Put the three rescues and the pipeline together and the valve is complete. Into the banks, from the waged economy: deposits paid almost nothing, fees, and the taxpayer's standing guarantee behind both the capital and the old securitisations. Out of the banks, to the rated economy: dividends to shareholders, credit to large corporates, and, through the funds and the auctions, the houses themselves. The recovery of the banking system is real, but it is not an engine of the country's recovery. It is a claim on it, serviced monthly by the same households who are told to celebrate it.
+
+And this is, finally, why the fourth fact of that July week, the Deutsche Bank survey finding Athens wages at a quarter of New York's while Athens prices converge on the rich world's, belongs in a banking story. Prices in Greece are increasingly set by the side of the economy the banks finance, tourism, investor-owned housing, foreign purchasing power. Wages are earned on the side the banks ration. The distance between the two is the Double Economy as people live it, at the till and in the rent, and the banking system is one of the principal instruments holding the two apart.
+
+## The other side, taken seriously
+
+The bankers' answer to all this is demand: a decade of crisis destroyed creditworthy borrowers, and no prudent bank lends to the over-indebted. It is partly true, and it is the most revealing sentence in the whole debate. The households that cannot demand mortgages are largely the same households whose old debts sit unresolved at the servicers, whose taxes weigh heaviest at the bottom of the income scale, and whose savings earn nothing while their rents rise. The weak demand the banks cite is, in meaningful part, the product of the system's own history. The valve defends its setting by pointing at the pressure difference the valve itself maintains.
+
+## A note on sources
+
+The reporting that assembled several of these facts in one week came largely from a single outlet, DNews, and partly from a single journalist whose earlier work also anchors the companion piece on bank taxation. That concentration is a reason for care, not dismissal, and the method here has been to verify every load-bearing figure against primary or institutional sources and to widen the base. The profit figures and their composition are the Bank of Greece's, from its May 2026 Financial Stability Report, which is also the source for the 92 billion under management. The lending ratios are European Central Bank data. The Hercules guarantee amounts come from the Hellenic Financial Stability Fund and state budget documents, and the finding that banks retained the guaranteed slices is from an ECB research paper. The homeownership series is Eurostat's. The auction figures rest on the notarial statistics published by ELSTAT and on convergent reporting across several unconnected Greek outlets, and the failure and repeat-auction rates are consistent across them. The servicers' institutional status rests on the Bank of Greece's supervisory framework, the EU Credit Servicers Directive of 2021 and its Greek transposition of 2023. The industry's own claims are cited as such, as is the funds' association's rebuttal on collateral. Two figures carry explicit caution: the 75 billion of unresolved exposures is an estimate of loose attribution, and the Deutsche Bank city survey is a bank research product built on an expatriate consumption basket, useful as illustration of a divergence that official Greek and European statistics confirm independently, not as a precision instrument.
+
+------------------------------------------------------------------------
+
+*Principal sources: Bank of Greece, Financial Stability Report (May 2026) and quarterly servicer statistics; ECB banking statistics Q1 2026 and Occasional Paper No 292 on NPL securitisation; Hellenic Financial Stability Fund, HAPS/Hercules documentation; IMF, Greece Article IV Concluding Statement (March 2026); Eurostat, EU-SILC housing series; ELSTAT, notarial statistics 2022–2023; Directive (EU) 2021/2167 and Law 5072/2023; DNews reporting of 10–19 July 2026; auction reporting 2024–2025 in Insider, Sofokleousin, HuffPost Greece and irealestate; the servicers' association and NPL investors' public statements (2023); Deutsche Bank, Mapping the World's Prices 2026; C. Lapavitsas, Profiting Without Producing (2013).*
+
+*Also my own articles:*
+
+***The Receipt:***
+
+[*https://www.linkedin.com/pulse/receipt-mads-henrik-højgaard-sglme*](https://www.linkedin.com/pulse/receipt-mads-henrik-højgaard-sglme)
+
+***Café Neon Revisited:***
+
+[https://www.linkedin.com/pulse/caf%C3%A9-neon-revisited-so-short-story-hypothesis-greek-h%C3%B8jgaard-ls9we](https://www.linkedin.com/pulse/caf%C3%A9-neon-revisited-so-short-story-hypothesis-greek-h%C3%B8jgaard-ls9we)
+
+***The Anatomy of a Selective Success Story:***
+
+[https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f](https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f)
+
+***Greece's Dual Economy and Dual Investment. Who Is the Recovery Really For?:***
+
+[https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e](https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e)
+
+![(Source: Time magazine)](picture-2.jpg){fig-alt="The marble front of the Bank of Greece in Athens, with three people walking past."}

@@ -1,0 +1,224 @@
+---
+title: "Café Neon: An Allegory of the Greek Economy"
+description: "A fictional Athens café, with its owner, staff, regulars and tourists, as an allegory of how the Greek economy came to rest on low-productivity services."
+date: 2025-10-23
+categories: [Double Economy, Inequality]
+series: [cafe-neon]
+place: [athens]
+image: opening.jpg
+image-alt: "Painting of the front of a cafe with the sign Neon at night, with guests at the lit windows."
+linkedin: "https://www.linkedin.com/pulse/caf%C3%A9-neon-allegory-greek-economy-mads-henrik-h%C3%B8jgaard-a2ilf/"
+---
+
+![Yiannis Tsarouchis. “Neon” Cafe (Night), 1965 - 1966 (National Gallery, Athens)](opening.jpg){fig-alt="Painting of the front of a cafe with the sign Neon at night, with guests at the lit windows."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/caf%C3%A9-neon-allegory-greek-economy-mads-henrik-h%C3%B8jgaard-a2ilf/) on 23 October 2025.
+:::
+
+## An allegory of a nation that learned to keep the lights on by turning itself into a café.
+
+## 1. The Reopening
+
+At the corner of a sun-blinded square stands **Café Neon**, newly renovated after the long crisis. Its terrazzo tables gleam, the espresso machine hums like a promise, and tourists stream in from the cruise buses. The owner, *Nikos*, once a mechanical engineer, now runs the café with the precision of a small factory. But unlike a factory, his product is not tangible; it evaporates in steam.
+
+Café Neon, like Greece itself, has been “restructured.” The old industrial workshop he once operated closed during the austerity years. EU recovery funds helped him refit the building as a “modern hospitality venture.” Grants paid for the chrome counter and the tablet-based order system. The structural shift from making things to serving things happened almost overnight.
+
+> *Macro-parallel: post-crisis Greece shifted from production to services — especially Accommodation and Food Service Activities (AFSA) — financed by EU recovery inflows rather than domestic capital formation.*
+
+------------------------------------------------------------------------
+
+## 2. The Menu of Low Margins
+
+Neon’s menu is deceptively full: cappuccino, toast, frappé, local beer. Prices are high by local standards, yet profit margins are razor-thin. Everything depends on volume and season. In summer, the café bursts with life; in winter, half the chairs are stacked.
+
+Nikos calculates daily: ten employees for three months, three for the rest of the year. Productivity per hour? Declining. But wages are low, so the arithmetic works — just.
+
+> **Macro-parallel:** Greece’s service expansion absorbs labour through low productivity and low wages. The *LSE Café Economy* study estimates a 16 % drop in national productivity since 2009, with one-third of that fall rooted in AFSA.
+
+------------------------------------------------------------------------
+
+## 3. The Waiters’ Paradox
+
+Most staff are overqualified. *Eleni*, with a degree in biology, serves iced coffees; *Petros*, an architect, arranges pastries. They are polite, efficient, multilingual, exactly the flexible labour force reformers once imagined. Yet each pays rent equal to half their income. When tourism ebbs, they drift to other cafés, other islands.
+
+> **Macro-parallel:** the labour market “miracle” hides underemployment and skill mismatches. Youth unemployment remains near 19 %; high education attainment coexists with precarious service work.
+
+------------------------------------------------------------------------
+
+## 4. The Tax Inspector
+
+Every morning, the card machine prints receipts in triplicate, VAT included. The inspector passes by often, scanning QR codes. Compliance has improved, they say; digitalisation curbs evasion. Still, Nikos mutters that indirect taxes swallow his profit.
+
+> **Macro-parallel:** Greece’s fiscal recovery is built on digital compliance and indirect taxation. VAT provides nearly 60 % of revenue, but burdens low-income earners and small firms.
+
+------------------------------------------------------------------------
+
+## 5. The Suppliers and the Credit Line
+
+The coffee beans come from Milan, the milk from Thessaly, the furniture from Bulgaria. When prices rise, Nikos cannot pass the cost to customers, as tourists will simply have their coffee elsewhere. He relies on short-term credit from a local bank, recently merged under the new “fifth pillar” of financial stability. The interest rate bites, but at least loans are available again.
+
+> **Macro-parallel:** external dependency persists. Greece imports intermediate goods, while bank credit, although revived, mainly finances consumption and tourism infrastructure, not industrial expansion.
+
+------------------------------------------------------------------------
+
+## 6. The Investment Grade Plaque
+
+Above the bar hangs a small bronze sign: *“Certified Excellence – European Resilience Fund 2023.”* Customers rarely notice, but Nikos beams with pride, as the sign proves that he belongs to Europe’s success stories.
+
+> **Macro-parallel:** Greece regained investment-grade status, symbolising restored credibility. Yet, like the plaque, it doesn’t raise real productivity, but reassures investors that debts will be repaid.
+
+------------------------------------------------------------------------
+
+## 7. The Invisible Costs
+
+As rents climb across the neighbourhood, fuelled by Airbnb short-term rentals and tourist conversions, Eleni moves back with her parents. Petros considers leaving for Germany. The locals complain that they can’t find housing near their own jobs. But in a recent feature in Kathimerini, Café Neon was praised as “a beacon of recovery.”
+
+> **Macro-parallel:** over-tourism and real-estate speculation create housing crises. Greece now records the **EU’s highest housing-cost overburden rate**.
+
+------------------------------------------------------------------------
+
+## 8. The End-of-Season Audit
+
+In September, Nikos tallies the year’s results. Turnover looks good; taxes are paid and the debt slightly reduced. Yet the espresso machine needs repair, the staff are exhausted, and savings remain non-existent. He has grown, but really not advanced anywhere.
+
+> **Macro-parallel:** Greece’s GDP grows (\~2.3 % in 2024) while capital formation and productivity stagnate. The economy expands horizontally, not vertically.
+
+------------------------------------------------------------------------
+
+## 9. The Economist’s Visit
+
+A professor from the LSE sits one afternoon with a notebook. He watches the stream of cups, the rhythm of labour, the constant circulation of small money. “It’s remarkable,” he says, “how efficiently you are creating motion without accumulation.” Nikos smiles. “That’s the Greek Odyssean way,” he replies. “Always moving, rarely arriving.”
+
+> **Macro-parallel:** the *LSE Café Economy* paper itself is a study of motion without momentum, where growth occurs through the endless repetition of low-value activity.
+
+------------------------------------------------------------------------
+
+## 10. Closing Time
+
+At dusk, the square empties. Neon lights flicker on, glowing softly against the marble facades. Café Neon survives another year, solvent, stable, and tired. From afar, it looks prosperous; from within, it feels fragile.
+
+The owner counts his coins and wonders whether to expand next season or finally build something again, not just serve.
+
+> **Final Analogy:** Greece stands at the same threshold. It has rebuilt confidence but not capacity; balanced books but not opportunity. The espresso machine hums, but no new factory is built.
+
+\
+
+![Yiannis Tsarouchis. "Neon" Cafe (Daytime), 1956 - 1966 (National Gallery, Athens)](picture-1.jpg){fig-alt="Painting of the same cafe by day, grey and still."}
+
+## CAFÉ NEON: The Mirage of Prosperity in Greece’s Service Economy
+
+**1. Mirrors in the Steam**
+
+The London School of Economics’ Hellenic Observatory recently released the study *The Café Economy: Structural Transformation in Greece in the Wake of Austerity and “Reforms”* (Nikiforos, Missos, Pierros & Rodousakis, 2025).
+
+The study is a highly detailed and intersting analysis of the economic Odyssey of Greece through the crisis years, the effects of the austerity policies and the Memoranda. It is also an elegant analytical tour de force of economic and developmental theories and experience. It is a highly recommendable and inspiring read for everyone with a deeper interest in macroeconomic theory and practise and in the complexity of economic and fiscal policy. This post is by no means an exhaustive account of the depth of the LSE study, but an attempt of illustrating and contextualising some of the main points and conclusions.
+
+The study gave a name to what Greeks already sensed. The post-crisis recovery had not been built on production, but on cappuccinos.
+
+According to the study, the sector officially labelled *Accommodation and Food Service Activities* (AFSA) expanded dramatically during and after the bailout years.
+
+Behind the terraces of new cafés and boutique hotels lies a quiet shift in Greece’s economic model. Between 2009 and 2024, employment in the Accommodation and Food Service sector exploded, while productivity collapsed by almost 40%. Real wages fell by more than half. Across the whole economy, productivity remains 16% below 2009 levels, lower than at the worst point of the debt crisis.
+
+As the LSE team writes, “a dualized growth model has emerged,” where employment expands, but value creation declines. Greece has become, in their words, a “Lewis-type dual economy,” a façade of dynamism hiding a drift into low-wage, low-productivity survival, referring to a famous study by Lewis from 1954.
+
+Factories closed. Cafés opened. Growth arrived, but is has been the kind that makes a nation tired rather than rich.
+
+------------------------------------------------------------------------
+
+**2. From Reform to Regression**
+
+The irony is bitter. The three Economic Adjustment Programmes promised competitiveness and efficiency. What followed was erosion.
+
+By 2023, 16 out of 20 major sectors had lower productivity than before austerity began. The highly praised shift toward tradables turned out to be tourism, food service, and short-term rentals. A Café economy, not an industrial one.
+
+Reforms meant flexibility. Flexibility meant precarity. Precarity meant that the Greek growth story became a sociological condition in which millions are serving millions, but with no one truly advancing.
+
+Meanwhile, Eurostat data tell the story of Greece having the highest housing-cost overburden in Europe, with one in three tenants spending over 40% of their income on rent and utilities. Tourism pushes rents up, wages down, and the patience thin. The country that once produced ships and philosophy now produces cappucino for the wealthy.
+
+------------------------------------------------------------------------
+
+**3. The Mirage of Macroeconomic Success**
+
+On paper, everything is a success. Bank of Greece celebrates a growth at 2.3%, unemployment below 10%, debt falling, credit ratings restored.
+
+But growth is not the same as progress. The OECD’s 2024 report confirms that the engine of expansion is powered by EU recovery funds and tourism receipts. Productivity remains weak, wage growth slower than inflation. As the OECD notes, “Further gains in living standards hinge on higher productivity and employment.”
+
+Inflation persists, not because Greece is booming and consuming, but because it is trapped in a low-efficiency service cycle. Bank of Greece itself concedes that rising labour costs in unproductive sectors are now feeding a sticky inflation, where prices are adjusting slowly, caught in a trap of structures.
+
+------------------------------------------------------------------------
+
+**4. A Nation of the Exhausted**
+
+The macroeconomic recovery has not reached the kitchen table. According to many accounts, the nation lives a “dual-track reality with fiscal discipline abroad, but fragility at home.
+
+One in four Greeks remains at risk of poverty. Disposable income is still one-third below the EU average. Youth unemployment hovers around 19%. Indirect taxes like VAT on food and essentials are financing almost 60% of the revenue of the state, while rents and prices of groceries are rising faster than wages.
+
+The math is simple, and showing that the Greek state is solvent, but the citizens increasingly not.
+
+------------------------------------------------------------------------
+
+**5. The Hatzidakis Narrative**
+
+In June 2025, Deputy Prime Minister Kostis Hatzidakis told the IMF's Finance and Development Magazine that Greece’s “remarkable recovery” made it now a part of the solution, no longer the problem. The text listed investment, digital reforms, and green transition as triumphs of the government.
+
+But the boasting and imagined applause in Washington contrasts with the silence in Patras, Chania, or Lamia. The same reforms that balanced the state budget also hollowed out the Greek middle class. The same fiscal credibility that reassured Brussels and the Credit raters also reduced Greece’s ability to protect its own citizens.
+
+Both truths coexist. One belongs to PowerPoint slides in the Finance Ministry, the other to the pay slips of the Greek workers.
+
+------------------------------------------------------------------------
+
+**6. When Growth and Poverty Shake Hands**
+
+Greece today performs a delicate tightrope act of growing and stagnating at the same time. GDP rises, yet households strain. Jobs multiply, yet productivity falls.
+
+This is not some divine mystery, but simple mechanics. In the café economy, each new table adds employment, not efficiency. It raises output, not prosperity. The OECD and IMF warn of the same pattern: labour shortages, weak skills, and chronic underinvestment.
+
+The paradox is visible on every Aegean island. Tourists fill the restaurants and hotels while the locals pack up their homes. Growth here does not ensure that everyone gets a seat in the boat, it rents out the boats.
+
+------------------------------------------------------------------------
+
+**7. Beyond the Espresso Trap**
+
+The solutions are neither abstract nor impossible.
+
+First, shift from consumption-led to production-led growth. Direct EU recovery funds toward industries that create value — manufacturing, renewables, logistics, digital infrastructure — rather than subsidising consumption and cafés. Ensure that Foreign investment (FDI) benefits the local economy and growth, not the mulitinational companies and wealthy Golden Visa holders.
+
+Second, rebuild productivity through skills, R&D and firm consolidation. Small businesses employ nearly half the workforce but drive little innovation. Support must scale up, not spread thin.
+
+Third, correct the fiscal imbalance. Reliance on indirect taxes like VAT for continuous primary surplus punishes the poor in a spiral of inequality A fairer, broader taxation system would strengthen purchasing power and social cohesion.
+
+Fourth, it is imperative to address the cost-of-living crisis that corrodes trust. Over-tourism, speculative housing, and short-term rentals have turned prosperity into displacement. Greece cannot sustain a model that depends on serving others while displacing its own.
+
+------------------------------------------------------------------------
+
+**8. The Reflection in the Cup**
+
+Two truths define Greece’s present moment. One is macroeconomic, the charts, the ratings, the recovery. The other is the lived experience, the long hours, the shrinking pay, the evaporating dreams.
+
+The Café economy captures the paradox. Constant movement, little real growth and prosperity for the people. A country working hard without moving forward together. Greeks working the longest hours in the EU and now 13-hours workdays must not be in vain from a productivity that remains among the lowest.
+
+Growth from serving cappucinos instead of producing goods in demand is not a path to dignity. Greece stands at a crossroads: to remain the waiter of Europe, or to reclaim the role of builder, innovator, and creator.
+
+The next chapter will not be written in the aroma of espresso but in the sound of machines starting again. The destiny of the Greeks not read in a cup, but formed in a shared demand of another and more fair social contract.
+
+## Sources
+
+- Nikiforos M., Missos V., Pierros C. & Rodousakis N. (2025). *The Café Economy: Structural Transformation in Greece in the Wake of Austerity and “Reforms”*. LSE Hellenic Observatory 2025.
+- Lewis, W. Arthur. 1954. *Economic Development with Unlimited Supplies of Labour.*
+- *OECD Economic Survey: Greece 2024*, OECD Publishing, Paris.
+- *Bank of Greece Annual Report 2024*, April 2025.
+- *International Monetary Fund Article IV Report 2024 – Greece*.
+- *ELSTAT Quarterly Data 2025*.
+- *EAPN Greece Poverty Report 2025*.
+- Hatzidakis K. (2025). *Greece’s Remarkable Recovery*, IMF Ministerial Statement.
+
+Figures from *The Café Economy: Structural Transformation in Greece in the Wake of Austerity and “Reforms”*:
+
+[![](picture-2.jpg){fig-alt="Table 1: key reforms of the three Economic Adjustment Programmes in Greece, 2010, 2012 and 2015, in three rows: labour market, product market and other reforms. Source: authors' elaboration based on European Commission documents."}](picture-2.jpg)
+
+[![](picture-3.jpg){fig-alt="Table 2: sectoral changes in real gross value added, employment, hours worked, productivity and real mean wage, 2009 to 2023, in per cent. For all activities the real wage fell 25.67 per cent on one measure and 34.02 per cent on the other. Sources: Eurostat Industry Accounts, authors' calculations."}](picture-3.jpg)
+
+[![](picture-4.jpg){fig-alt="Table 3: sectoral changes in occupational characteristics, 2009 to 2023, in per cent, with part-time work, involuntary part-time work, high-skilled and low-skilled work for each sector. Sources: Eurostat Labour Force Surveys, authors' calculations."}](picture-4.jpg)
+
+\

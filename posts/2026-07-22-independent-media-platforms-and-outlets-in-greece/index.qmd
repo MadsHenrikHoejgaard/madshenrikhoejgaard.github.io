@@ -1,0 +1,154 @@
+---
+title: "Independent Media Platforms and Outlets in Greece - A Working List"
+description: "A personal selection of Greek news outlets funded by readers, cooperatives and grants rather than large media groups, with each one's focus and political leaning."
+date: 2026-07-22
+categories: [Media]
+series: [accountability]
+image: opening.jpg
+image-alt: "Greek newspapers hung side by side at a kiosk, held down by stones."
+linkedin: "https://www.linkedin.com/pulse/independent-media-platforms-outlets-greece-working-list-h%C3%B8jgaard-rsm5e/"
+---
+
+![(Athens. Exarcheia. Personal photo)](opening.jpg){fig-alt="Greek newspapers hung side by side at a kiosk, held down by stones."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/independent-media-platforms-outlets-greece-working-list-h%C3%B8jgaard-rsm5e/) on 22 July 2026.
+:::
+
+Understanding Greece today, its politics, its economy, its social fractures, takes more than a single news source. A small number of large media groups, many tied to shipping, construction and banking interests, still dominate the country's television and press, and the line between journalism and the commercial or political interests of an owner is not always easy to see. Alongside them, a resilient ecosystem of independent outlets has grown over the past decade and a half, funded by readers, cooperatives, grants and subscriptions rather than oligarch capital or state patronage. Reading these outlets, and supporting them where you can, is one of the more reliable ways to build a fuller, more balanced picture of Greek society, its political stage and its economic direction.
+
+This list is an introduction, not exhaustive, and it doesn't try to be. Greece has many more independent platforms than fit here, at the national level and, just as importantly, at the regional and local one, where some of the country's most committed reporting happens far from Athens. What follows is a personal selection of outlets that I read regularly and find valuable, with their focus areas and, where relevant, their political or ideological leaning noted so readers can judge the mix for themselves.
+
+None of this is meant to dismiss the mainstream press. Greece's larger outlets produce plenty of well-written, genuinely interesting journalism, and ignoring them would be its own kind of distortion. The point is not to swap one set of sources for another, but to read widely and read critically. That matters more than ever in a media environment increasingly shaped by grey zones, half-truths and outright fake news, where the most useful thing a reader can bring is not loyalty to any single outlet, but a habit of questioning, cross-checking and thinking for themselves.
+
+Below is a working list of national, editorially independent outlets. Platforms funded through cooperatives, subscriptions, grants, or reader support rather than by the handful of shipping and construction magnates who own most of Greece's private television and press. Purely local or regional papers and openly party-owned press (Avgi/Syriza, Rizospastis/KKE) are left out. Ownership and editorial details reflect current public reporting. Always verify and approach your media use curiously and critically, as ownership in the Greek media market shifts often.
+
+The order used for the list is not a prioritization.
+
+## 1. Alterthess
+
+- **Link:** <https://alterthess.gr/>
+- **Description:** Independent journalists' cooperative active since 2010, run on a not-for-profit, reader-supported basis. Thessaloniki-based rather than Athens-based, included here as an exception to the national-portal rule because its reporting carries national weight: it was the target of a SLAPP suit from an executive at Hellenic Gold (the Skouries mine operator), a case Amnesty International and the UN raised concerns about, and press freedom groups condemned as an attempt to silence independent reporting through costly litigation.
+- **Focus areas:** Investigative and social-movement reporting, environmental and mining conflicts, migration, labor issues, opinion pieces from residents and collectives underrepresented in national media.
+- **Leaning:** Left-wing.
+
+## 2. ThePressProject
+
+- **Link:** <https://thepressproject.gr/>
+- **Description:** Founded in 2010, during the debt crisis, by journalist Kostas Efimeros (died 2017), funded through reader subscriptions and crowdfunding. Produces daily reporting, radio programming, and a print magazine; was among the first Greek outlets funded solely by online subscriptions.
+- **Focus areas:** Political analysis, investigative reporting, economic and social affairs, international collaborations.
+- **Leaning:** Left-leaning, anti-austerity orientation.
+
+## 3. Solomon
+
+- **Link:** <https://wearesolomon.com/>
+- **Description:** Athens-based nonprofit founded in 2016, funded by grants (including Open Society Foundations) and reader memberships. Described as Greece's only women-led investigative newsroom; publishes in Greek and English and runs a media-training lab.
+- **Focus areas:** Migration and refugee rights, government and institutional accountability, environment and climate, food systems, cross-border investigations.
+- **Leaning:** No party affiliation; public-interest and human-rights orientation.
+
+## 4. Reporters United
+
+- **Link:** <https://www.reportersunited.gr/>
+- **Description:** Nonprofit network of investigative reporters founded in 2020 or 2021, the first Greek member of the Global Investigative Journalism Network. Co-broke the 2022 Predatorgate spyware scandal alongside Inside Story.
+- **Focus areas:** Government and corporate accountability, surveillance, cross-border collaborative investigations.
+- **Leaning:** No party affiliation; accountability-focused.
+
+## 5. Inside Story
+
+- **Link:** <https://www.insidestory.gr/>
+- **Description:** Digital, subscription-funded outlet with no advertising, founded by Dimitris Xenakis. Reporters Eliza Triantafillou and Tasos Telloglou did much of the original Predatorgate wiretapping reporting here.
+- **Focus areas:** Investigative and slow journalism across politics, society, and culture; long-form features.
+- **Leaning:** No party affiliation; liberal-investigative orientation.
+
+## 6. iMEdD Lab
+
+- **Link:** <https://lab.imedd.org/>
+- **Description:** Content and data-journalism platform of iMEdD (Incubator for Media Education and Development), a nonprofit established in 2018 with support from the Stavros Niarchos Foundation.
+- **Focus areas:** Data journalism, investigative collaborations, journalism training resources, and the annual iMEdD International Journalism Forum in Athens.
+- **Leaning:** Nonpartisan; foundation-funded rather than politically aligned.
+
+## 7. Documento
+
+- **Link:** <https://www.documentonews.gr/>
+- **Description:** Investigative weekly published by journalist Kostas Vaxevanis, known for publishing the 2012 "Lagarde list" of Greek account holders at HSBC Geneva and for repeated legal battles, fines, and threats tied to its reporting on corruption.
+- **Focus areas:** Corruption, elite and government accountability, links between organized crime and politics.
+- **Leaning:** Left-wing.
+
+## 8. Unfollow
+
+- **Link:** <https://www.unfollow.com.gr/>
+- **Description:** Independent monthly print-and-online magazine established around 2011, part of the same crisis-era wave of journalist-led alternative media as EfSyn and ThePressProject.
+- **Focus areas:** Political journalism, investigative features, social and economic commentary.
+- **Leaning:** Left-leaning, critical of establishment power.
+
+## 9. TVXS (TV Χωρίς Σύνορα, "TV Without Borders")
+
+- **Link:** <https://tvxs.gr/>
+- **Description:** Independent online news portal, active since the late 2000s, self-described as providing "independent information" outside the major media groups.
+- **Focus areas:** Politics, human rights, media criticism, culture, health and social policy.
+- **Leaning:** Left-leaning.
+
+## 10. MacroPolis
+
+- **Link:** <https://www.macropolis.gr/>
+- **Description:** English-language analysis service launched in 2013 by journalists Nick Malkoutzis and Yiannis Mouzakis, self-funded through a subscription paywall and explicitly structured to stay unaffiliated with any corporate or political institution. More analytical than narrative: strong on data and policy tracking, lighter on ground reporting.
+- **Focus areas:** Greek and eurozone political and economic analysis, statistical indicators, policy commentary.
+- **Leaning:** Centrist, technocratic; no party affiliation.
+
+## 11. Athens Voice
+
+- **Link:** <https://www.athensvoice.gr/>
+- **Description:** Free weekly newspaper and website launched in 2003, distributed across Athens, Thessaloniki, and other cities, with an affiliated radio station (102.5 FM).
+- **Focus areas:** Socio-political commentary, culture, arts, urban life; blends current-affairs journalism with lifestyle content.
+- **Leaning:** Liberal-progressive, non-party.
+
+## 12. LiFO
+
+- **Link:** <https://www.lifo.gr/>
+- **Description:** Free alternative weekly and web portal founded in 2005, known for its long-running "The Athenians" interview column.
+- **Focus areas:** Culture, current affairs, city life, opinion and features.
+- **Leaning:** Progressive, socially liberal.
+
+## 13. Marginalia
+
+- **Link:** <https://marginalia.gr/>
+- **Description:** Monthly online magazine of criticism and essays, independent of party or corporate ownership. Closer to a review of ideas than a news outlet.
+- **Focus areas:** Book and cultural criticism, political economy and theory essays, long-form intellectual commentary rather than daily news.
+- **Leaning:** Left-leaning, critical-theory oriented.
+
+## 14. Protagon.gr
+
+- **Link:** <https://www.protagon.gr/>
+- **Description:** Opinion-and-analysis site launched in the mid-2000s, originally co-founded by journalist Stavros Theodorakis. He later founded the centrist To Potami party and left the site in 2014; it passed to new ownership in 2015 and has run independently of him since.
+- **Focus areas:** Political and social commentary, opinion columns, current-affairs analysis.
+- **Leaning:** Centrist-liberal.
+
+## 15. Popaganda
+
+- **Link:** <https://popaganda.gr/>
+- **Description:** Online multimedia magazine founded in 2013 as an independent media startup, one of the first Greek outlets of its kind.
+- **Focus areas:** Culture, society, arts, and music, with growing coverage of politics and current affairs.
+- **Leaning:** Liberal-progressive, non-party.
+- **Note:** Acquired in 2026 by Only Media, the media arm of businessman Dimos Stasinopoulos (hospitality, energy, real estate interests). Relaunched in July 2026 with new staff and editorial direction. Worth watching for how this affects its independence and editorial line; included here on observation rather than as a settled case.
+
+## 16. AthensLive
+
+- **Link:** <https://athenslive.gr/>
+- **Description:** Nonpartisan, nonprofit "hybrid journalism" organization founded in 2016, launched through a crowdfunding campaign that drew more than 500 supporting members across 30 countries.
+- **Focus areas:** On-the-ground reporting on Athens and Greece aimed at an international audience, sitting at the intersection of journalism, technology, and democracy.
+- **Leaning:** Nonpartisan, no party affiliation.
+
+## 17. DNews.gr
+
+- **Link:** <https://www.dnews.gr/>
+- **Description:** Founded in 2011 in Kalamata as [Dikaiologitika.gr](http://dikaiologitika.gr/), originally focused on citizens' legal and administrative dealings with the state, then broadened into general news and rebranded as Dnews in 2021. Owned by OpinionPost S.A., a private digital-media group outside the handful of conglomerates that dominate Greek TV and press. Has repeatedly topped the Reuters Institute Digital News Report's Greek trust rankings, a result the outlet itself promotes prominently.
+- **Focus areas:** Politics, economy, society, health, and media, with an English-language edition.
+- **Leaning:** No clear party affiliation; general-interest and centrist in tone.
+
+------------------------------------------------------------------------
+
+**Always be most welcome to contact me with new inspiration, additional information and knowledge. Consider the list above as a work in progress, aiming to be inclusive and based on my personal curiosity and experience.**
+
+![(Athens. Ambelokipi. Personal photo)](picture-1.jpg){fig-alt="A man looking at second-hand books at a street stall in Athens."}
+
+\

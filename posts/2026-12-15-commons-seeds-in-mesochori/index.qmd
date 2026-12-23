@@ -1,0 +1,369 @@
+---
+title: "Common(s) Seeds in Mesochori"
+description: "How a volunteer network in the mountains of Drama has given away traditional seed for three decades, and some perspectives on the commons."
+date: 2026-12-15
+categories: [Environment and commons, Society]
+series: [commons]
+place: [mesochori]
+image: opening.jpg
+image-alt: "Hands sorting small paper packets of seeds in wooden boxes."
+linkedin: "https://www.linkedin.com/pulse/commons-seeds-mesochori-mads-henrik-h%C3%B8jgaard-s2r7f/"
+---
+
+![From Seed to Seed - Image: peliti.gr](opening.jpg){fig-alt="Hands sorting small paper packets of seeds in wooden boxes."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/commons-seeds-mesochori-mads-henrik-h%C3%B8jgaard-s2r7f/) on 15 December 2026.
+:::
+
+*How a volunteer network in the mountains of Drama has given away traditional seed for three decades, and some perspectives on the commons.*
+
+## Monuments that are alive
+
+When Greeks think of what has survived from antiquity, they think of the Parthenon. Few think of seeds, although some of the crops still grown in Greece are far older than any temple on the Acropolis. Einkorn wheat has been cultivated for about 9,000 years, and Santorini fava is traced back to 1500 BC.¹
+
+Panagiotis Sainatoudis made this comparison in an interview with the Greek-Australian newspaper Neos Kosmos on 11 December 2026. In his view, the duty of care that Greece accepts for its monuments extends to its traditional seeds, with one difference. The seeds are alive.²
+
+![Panagiotis Sainatoudis - Image: peliti.gr](picture-1.jpg){fig-alt="A bearded man holding dark cobs of corn towards the camera."}
+
+Sainatoudis is the founder of Peliti, a volunteer network based in Mesochori, a village in the municipality of Paranesti in Drama, northern Greece. Since 1995 Peliti has collected traditional varieties and given them away free of charge.³ By Sainatoudis's own estimate, more than 500,000 amateur and professional growers have received its seed.⁴
+
+This article attempts to do two things. Its first part presents Peliti and its founder, following the Neos Kosmos interview. Its second part looks at Peliti as a commons. The question that is guiding both parts is what kind of commons a network of free seed is, and what holds it together when nothing is sold.
+
+![Mesochori](picture-2.png){width=691 fig-alt="Map of Greece with Mesochori marked in the north-east."}
+
+## Part I. Peliti and Panagiotis Sainatoudis
+
+## A festival built on sharing
+
+![Seed Festival - Image: peliti.gr](picture-3.jpg){fig-alt="People around tables with packets of seeds at an outdoor festival."}
+
+Peliti is best known for its seed festival, first held in 1999. Sainatoudis describes its rule simply. Food, music and seed are all free, and what most surprises visitors from Greece and abroad is that the whole event runs without money changing hands.⁵
+
+The festival falls on the Saturday after Orthodox Easter, and entry is free. At the 26th edition, on 18 April 2026, each visitor received coupons at the gate worth four seed sachets.⁶ A 2012 report counted 10,000 seed envelopes and more than 8,000 plants given away in a single festival.⁷
+
+Around the seeds sits a wider economy of gifts. The 2026 programme included a free bazaar, a collection of food and household goods for vulnerable groups, and fertility customs performed by a cultural association from Pagoneri in Drama. Since 2014 Peliti has also collected men's clothes and shoes for people held at the migrant detention centre in Paranesti.⁸
+
+Free does not mean costless. Sponsors and volunteers cover the festival's costs with their expertise, time and labour.⁹ In 2026 the supporters included the municipality of Paranesti, its environmental education centre and organisations in Germany, Switzerland, Bulgaria and Brazil.¹⁰ Money is kept away from the point of exchange rather than out of the system.
+
+Sainatoudis frames the aim in political terms. Farmers and growers should be able to keep their own seed, and at a time when control over food is widely recognised, he regards that as a revolutionary act.¹¹
+
+The festival has drawn international attention. Neos Kosmos reports that Australia's Seed Savers' Network described it in 2013 as the world's largest seed exchange, that the Indian environmental activist Vandana Shiva attended the same year, and that President Karolos Papoulias honoured Peliti at the Presidential Mansion in 2013 for its work on agricultural biodiversity.¹² Shiva returned to speak in 2015.¹³
+
+Peliti's work has also crossed borders. It lists volunteer teams in Bulgaria since 2014, in Cyprus since 2017 and in Idaho in the United States since 2019.¹⁴ In 2014 it joined Navdanya International and the French association Kokopelli in a seed caravan that travelled more than 4,000 km from Greece through Italy to France.¹⁵
+
+At a citizens' assembly in The Hague in October 2016, Peliti proposed an Olympic Seed Festival, which it then ran alongside its own festival from 2017 to 2022.¹⁶ The Halki Theological School, on an island off Istanbul, supported the first of these in 2017 and agreed to co-organise a seed festival at the school itself, planned for 24–25 June that year.¹⁷ Neos Kosmos presents the Halki festival as the outcome of a four-year partnership between Peliti and the school.¹⁸
+
+## From black corn to five years of hitchhiking
+
+![Black Corns - Image: peliti.gr](picture-4.jpg){.tall fig-alt="A palm full of dark blue corn kernels."}
+
+Peliti's story begins with seeds from outside Greece. In January 1991, when he was no more than 22, Sainatoudis bought a mixed collection of varieties from a Greek living in Costa Rica. Among them were edible roots he had never seen before and a black corn grown by Indigenous peoples of the Americas. The corn moved him, he says, and he formed a first group of aunts, uncles and friends to keep it going.¹⁹
+
+A second encounter turned an interest into a method. While delivering invitations to his brother's wedding, he met an elderly woman who grew black corn to make popcorn for her grandchildren. From then on he asked villagers what they grew and which seed they saved.²⁰
+
+Before there was any festival, Sainatoudis spent about five years travelling around Greece to find growers and collect seed. He lived without electricity or a telephone, got around mostly by hitchhiking, and taught himself along the way, since he had started with neither knowledge nor experience.²¹
+
+For a time he lived in the Pomak villages of the Rhodope mountains. In later years his search for seed, and his giving of it, took him to Mount Athos, Saint Catherine's Monastery in Sinai, Essex in England and Arizona in the United States.²²
+
+Peliti's own history places its beginning in Dasoto, a village near Kato Nevrokopi in the north of Drama.²³ The network was formally founded in 1995,²⁴ and its name means oak in Pontic Greek.²⁵ In 2009 Peliti acquired land at Mesochori, in the municipality of Paranesti, and moved its festival there.²⁶
+
+[![Figure 1. Peliti from 1991 to 2026.](picture-5.png){fig-alt="Timeline of Peliti from 1991 to 2026, from a first group around one black corn, through its founding in 1995 and the first seed festival in 1999, to the 26th festival on 18 April 2026."}](picture-5.png)
+
+The years on the road gave Sainatoudis more than a collection. They also showed him that seed is a political matter, which is where the next section begins.
+
+## Democracy in food: the clover of Agrafa
+
+Sainatoudis gives an example from 1997. Visiting Agrafa, in the mountains of central Greece, he found a clover that grew a metre tall and could be cut four times a year. Local growers had given it up. To receive subsidies, they told him, they had been obliged to buy seed from companies.²⁷
+
+The pressure he met in Agrafa was not a local accident. EU seed law has long required a variety to be registered and its seed certified before it can be marketed, and registration tests for uniformity and stability that variable landraces often fail.²⁸ Greece's Common Agricultural Policy (CAP) Strategic Plan for 2023–2027, which sets out how EU farm subsidies are paid in Greece, still ties coupled support for durum wheat, soft wheat and barley to the use of certified seed.²⁹ A new EU regulation, approved by the Council in December 2026 and awaiting the European Parliament's final vote, allows farmers to exchange small quantities of seed locally without payment. Seed passed between private persons for private use falls outside its scope altogether.³⁰
+
+For Sainatoudis, the lesson of Agrafa is that a country needs seed of its own. Being able to save your own seed is, in his phrase, "democracy in food".³¹
+
+## Growers, consumers and the case for old varieties
+
+![Image: peliti.gr](picture-6.jpg){fig-alt="Hands holding glass jars with golden lids."}
+
+Peliti's purpose, Sainatoudis says, goes beyond keeping seed. It also connects growers with one another and with the people who eat what they grow. The festivals serve that end, and Peliti holds events in Thessaloniki, Athens, the Cyclades and Crete where growers present their work.³² Since 2000 it has organised a network of farms that keep traditional varieties and native breeds, Kata Topous Agroktimata, whose printed catalogue exists in more than 24,000 copies.³³
+
+Sainatoudis also makes the case for old varieties on grounds of nutrition and farming. Traditional varieties, he argues, are more nutritious because they hold less water, while modern varieties need more water and contain more of it. For growers, local varieties are steadier in the field than hybrids, which he describes as more prone to disease and more demanding of energy.³⁴
+
+The evidence supports part of this. A 2004 study by Donald Davis and colleagues found declines in several nutrients in US garden crops between 1950 and 1999, from 6 per cent for protein to 38 per cent for riboflavin, and named changes in cultivated varieties as the most likely cause.³⁵ The study does not confirm the explanation through water content, and none of the sources reviewed for this article shows that hybrids are in general more prone to disease. The strength of landraces lies elsewhere, in the diversity within each population, which keeps changing and needs careful stewardship to stay useful.³⁶
+
+![Seed Varieties - Image: peliti.gr](picture-7.jpg){fig-alt="A wooden case with many small compartments of different seeds."}
+
+That diversity is being lost. A survey of 53 villages in Arcadia in 2018–2021 estimated 62.2 per cent genetic erosion in wheat landraces since 1942. The landraces that remained were kept mostly by elderly farmers on small plots.³⁷
+
+The baseline for that figure has a history of its own. It comes from a German collecting mission during the occupation, one of two led by the geneticist Hans Stubbe, to northern Greece in 1941 and to the Peloponnese and Crete in 1942. About 1,600 Greek accessions from these missions are still held at the German gene bank in Gatersleben, whose Greek collection is the third largest holding of Greek crops anywhere.³⁸
+
+Peliti is not alone in this work. Aegilops, a network based in Thessaly, works with the Greek Gene Bank and universities to evaluate landraces for organic farming, and has run seed schools for farmers since 2012.³⁹ The case of Kaploutzas wheat shows how these efforts combine. The landrace had nearly disappeared in the 1990s until the Gene Bank released seed to seed-saver networks, Aegilops and Peliti among them, and to a few pioneer farmers. It is now grown on 50–70 hectares, mainly in Central Macedonia.⁴⁰
+
+Sainatoudis ends with the consumer. Companies and governments carry responsibility, he says, but so does everyone who buys food. Once people accept their share, they become co-creators of the food system, and the practical step is to find growers and support them.⁴¹
+
+## Part II. A commons reading
+
+![Peliti - Image: shareable.net](picture-8.jpg){fig-alt="Crowd at a festival field behind a wooden fence with a sign reading Peliti in Greek."}
+
+## Two ways of seeing the commons
+
+A commons, in Elinor Ostrom's sense, is a resource managed by the people who use it, through rules they make and enforce themselves. Her study of fisheries, pastures and irrigation systems that had lasted for centuries identified eight design principles shared by long-enduring commons, starting with clear boundaries around who may use the resource.⁴²
+
+Angelos Varvarousis looks at a different kind. His liminal commons are short-lived ventures born in crisis, such as occupied squares, social clinics, solidarity food structures and self-organised refugee camps. He reads them as modern rites of passage, through which people who have lost their former place in society pass and come out changed.⁴³ Liminality, from the Latin word for threshold, is the anthropologists' term for that in-between phase.
+
+An earlier article that I wrote, [Living Well With Little. Ikaria, Degrowth and Two Perspectives on the Commons](https://www.linkedin.com/pulse/living-well-little-ikaria-degrowth-two-perspectives-commons-h%C3%B8jgaard-wb3se/), set the two readings side by side.⁴⁴ Ostrom explains commons that last, through rules, boundaries and monitoring built up over generations. Varvarousis explains commons that transform. On Ikaria the two meet in the panigyri, the village festival. Each festival night works as a liminal event that suspends ordinary hierarchy and redistributes what it raises, while the institution itself has lasted for generations.
+
+That answered a question Varvarousis leaves open at the end of his book, whether liminality can be chosen and repeated rather than only suffered in crisis.⁴⁵ Peliti offers a second and somewhat harder test of that answer. The panigyri belongs to bounded villages with a shared territory. Peliti has no territory beyond its land in Mesochori, no membership list, and a resource that leaves the organisation the moment it is shared.
+
+## A good that grows with use
+
+Ostrom's classic cases share one feature. What one user takes, another cannot, so the central danger is overuse. Seeds behave differently. A packet of seed can be used up, but the variety it carries cannot, because one packet sown and saved becomes many. The danger for a traditional variety is not that too many people use it. It is that too few do.
+
+The legal scholar Carol Rose called goods whose value rises with participation a Comedy of the commons, the cheerful counterpart to the better-known tragedy.⁴⁶ Michael Halewood shows that plant genetic resources can behave as public, private, club or common goods, depending on how law and technology treat them. They also sit between natural and cultural resources, since they are the product of both natural and human selection.⁴⁷
+
+This changes what counts as a problem. Ostrom distinguished appropriation, taking units out of a resource, from provision, maintaining or producing it.⁴⁸ In a seed commons the hard part is provision. The free rider is not someone who takes too much seed but someone who takes seed and never grows it out, saves it or passes it on.
+
+Sainatoudis states the rule that is matching this challenge. Seeds are given free because they belong to everyone, he says, but whoever receives them shares a responsibility to reproduce them and share them in turn, and that obligation binds people more firmly than money does.⁴⁹ Peliti adds a principle that runs against the instinct of most institutions. It aims to make people independent of the market and even of Peliti itself.⁵⁰
+
+This gives material ground to one of Varvarousis's critical points of Ostrom. He argues that her insistence on clear boundaries rests on an assumption of scarcity and on a picture of people as narrowly self-interested.⁵¹ For seeds the scarcity assumption fails for material reasons, not only political ones. An open door is not a weakness in a seed commons. It is how the resource multiplies.
+
+## Rhizome at the edge, network at the core
+
+Varvarousis and the ecological economist Giorgos Kallis describe the spread of the Greek commons after 2011 as rhizomatic. Like the root systems of some plants, it had no centre or periphery and no fixed starting or end point. They distinguish this from a network, which has more stable nodes and some check on whether new nodes fit the existing structure.⁵²
+
+Peliti is both. Its core is a network. It has a seat in Mesochori, regional teams of gardeners who grow seed crops and bring them to the festival in small packets, and partners abroad.⁵³ Its edge is a rhizome. Most of its seed lives with gardeners the centre does not know, who pass it on to neighbours and friends without reporting back.
+
+For a period the two layers also met in local groups. The first opened on Aegina in 2005, and by 2016 there were about twenty.⁵⁴ A 2018 report counted fifteen local groups, cooperating with one another while operating autonomously.⁵⁵ In March 2015 the local group of Perateia hosted the annual gathering of seed keepers, attended by coordinators from eight other Greek groups and one in Bulgaria.⁵⁶
+
+The arrangement explains how Peliti can stay open without dissolving. The rhizome gives a reach that no central office could manage. The network gives the rhizome a place to return to once a year, and a stock of seed to start from.
+
+## The festival as ritual
+
+![Festival - Image: peliti.gr](picture-9.jpg){fig-alt="The word Peliti in Latin and Greek letters laid in seeds around a spiral."}
+
+Varvarousis built his concept on short episodes. Peliti was founded in 1995, before the crisis, and has outlasted the crisis decade. Ritual explains the difference, as it did on Ikaria.
+
+The festival falls on the Saturday after Orthodox Easter, a week after the feast of the resurrection, in the spring planting season. The 2026 programme included fertility customs performed by a cultural association from Pagoneri.⁵⁷ It is a calendrical rite of the kind anthropologists have long studied.
+
+Arnold van Gennep showed that rites of passage move through three phases, beginning with separation from ordinary life, passing through a liminal phase on the threshold, and ending in reincorporation.⁵⁸ Victor Turner called the bond that forms in the liminal phase communitas, a sense of equality and shared humanity outside ordinary roles. He distinguished spontaneous communitas, which arises unplanned, from normative communitas, in which a group organises that bond so that it can recur.⁵⁹
+
+Peliti's festival is normative communitas built around a living resource. For one day the usual roles of buyer and seller are suspended. Visitors take seed without paying, growers give without being paid, and strangers leave with the same packets. Then everyone goes home, and the seed carries the bond into gardens across Greece until the next year.
+
+This is the answer the panigyri gave to Varvarousis's question. Liminality can be chosen and repeated when it is tied to the calendar. What differs is the material that holds the rite together. The panigyri circulates food, wine, music and money for the village fund. Peliti circulates something organic that keeps growing after the festival ends.
+
+## Ikaria and Peliti: who makes whom
+
+![Image: peliti.gr](picture-10.jpg){fig-alt="The round logo of Peliti with a tree and the year 1995."}
+
+Read together, the two cases show Ostrom and Varvarousis sharing the work in opposite proportions. In Ikaria the community makes the commons. In Peliti the commons makes the community.
+
+The panigyri renews a group that already exists through place and kinship. The village is there before the festival and after it, and the festival is one of the ways it holds together. Peliti's festival works the other way round. It assembles, for one day a year, a community that otherwise exists only as seed passing between gardens. Without the seeds there would be nothing to gather around.
+
+This gives a compact way of placing the two cases. Ikaria is Ostrom's world with liminal nights. Its durable institutions, the village associations and festival funds, are bounded and rule-governed, and the festival nights open them up for a while. Peliti instead can be viewed as Varvarousis's world with an Ostromian spine. Its open and shifting edge is held in place by a small, stable core made up of the Mesochori site, the festival and the regional seed teams.
+
+Both cases support the conclusion of the Ikaria article, that the two frameworks describe different layers of one institution rather than rival explanations.⁶⁰ Peliti adds a material condition. Open boundaries can last where the resource itself multiplies when it is shared. The panigyri shares out food and drink that are consumed on the night, and money that goes to the village fund. Peliti's festival hands out a resource that comes back larger the following year if it is sown and saved.
+
+Figure 2 sets the two cases side by side.
+
+[![Figure 2. Ikaria and Peliti compared.](picture-11.png){fig-alt="Table comparing Ikaria's panigyri and Peliti's festival by community, what circulates, recurrence, boundaries, durable core and main external threat."}](picture-11.png)
+
+## A reservoir for crisis, and the risks of recognition
+
+Peliti may also work as a reservoir that crisis-born commoning draws on. Demand for its seed rose during the COVID-19 lockdowns. After the war in Ukraine began, Peliti was asked to help organise cultivation at facilities for displaced people in Poland, and opened its seed reserves for the first time.⁶¹ In Varvarousis's cases crisis comes first and the commons follows. Here the commons came first and crises drew on it. Two episodes do not make a pattern, but they suggest a hypothesis worth testing. Liminal commons may need standing infrastructures of this kind to spring from.
+
+The second theme is protection. In his doctoral thesis Varvarousis argues that the long debate over whether commons should be open or closed has run its course, and that the real question is how they protect themselves. The Greek ventures he studied combined strategies that fit neither side. They stayed open while recording contributions, multiplied their activities, built networks with shared criteria for joining, kept their guiding principles minimal and adopted tools for handling conflict.⁶² Several also declared their independence from the state, the church and private companies.⁶³
+
+Peliti's strategies look similar. Openness is itself its protection, since seed multiplies by being given away, and its principle of independence even from Peliti echoes the independence principles of Varvarousis's cases. What his chapter does not address is legal recognition. The new EU seed rules give conservation networks a formal place, on condition that they report, keep their seed traceable and stay within volume limits.⁶⁴
+
+Recognition can domesticate as well as protect. Guntra Aistara found in Costa Rica and Latvia that rules on intellectual property in seed replace the kin networks through which seed moved with the tracing of documented lineage.⁶⁵ A gift economy knows a seed by who gave it. A regulated system knows it by its pedigree. For Peliti the open question is whether a network that knows its seed by its givers can document itself for Brussels without becoming a different kind of institution.
+
+## Heritage that survives by being used
+
+![Image: peliti.gr](picture-12.jpg){fig-alt="A glass jar with seeds in water in front of icons."}
+
+Sainatoudis's comparison with the Parthenon holds, but it cuts in an unexpected direction. Monuments are protected by limiting their use. Visitors are kept off the marble, and restoration aims to keep the stone as it is. Seeds survive only by being sown, saved and passed on. Seed kept in storage must be regrown from time to time to stay alive, while a variety in circulation keeps adapting to the places it reaches.
+
+Peliti has built a commons on that fact. For three decades it has given traditional seed away on a condition enforced only by conscience, that those who receive it grow it and pass it on. Its festival turns that condition into a yearly rite, and its network of growers carries the seed between rites. This is what Sainatoudis means by democracy in food, the freedom of growers to save their own seed.
+
+What such a commons needs in order to last is less obvious than what a pasture or a fishery needs. It does not need fences. It needs people who keep sowing, a recurring occasion that brings them together, and some record of what has been passed on, so that a name still describes the seed it travels with. Peliti has shown that it can sustain the first two. The third, and the question of how far it will document itself for the law, will shape its next thirty years.
+
+## Glossary
+
+**Accession.** A sample of seed or plant material entered into a gene bank collection under its own number, usually from one place and one collecting event.
+
+**Certified seed.** Seed that an official authority has checked for varietal identity, purity and germination. Commercial seed of most agricultural crops in the EU must be certified before it can be sold.
+
+**Common pool resource.** Ostrom's term for a resource such as a fishery or a pasture, from which it is hard to exclude users and where what one user takes reduces what is left for others.
+
+**Commons.** A resource together with the community that uses it and the rules that community makes to manage it.
+
+**Communitas.** Victor Turner's term for the bond of equality and shared humanity that forms among people in a liminal phase, outside their ordinary roles.
+
+**Coupled support.** Payments under the EU's Common Agricultural Policy that are tied to producing a particular crop or keeping particular livestock, rather than paid per hectare whatever is grown.
+
+**Gene bank.** An institution that stores seed and other plant material, usually dried and kept cold, for conservation, research and breeding. Stored seed must be regrown from time to time to stay alive.
+
+**Hybrid.** A variety produced by crossing two selected parent lines. Its seed does not reliably reproduce the same plant, so growers buy new seed each season.
+
+**Landrace.** A traditional local variety shaped by farmers' selection over generations. It is adapted to local conditions and more variable than a modern variety.
+
+**Liminal commons.** Varvarousis's term for short-lived commons born in crisis that work as rites of passage, through which people who have lost their former place in society form new identities.
+
+**Liminality.** The in-between phase of a rite of passage, when participants have left one status and not yet entered another. The word comes from the Latin limen, threshold.
+
+**Panigyri.** A Greek village festival, usually held on a saint's feast day, with food, music and dancing. On Ikaria the money it raises often goes to the village fund.
+
+**Rhizome.** A root system that spreads sideways without a centre. Varvarousis and Kallis use the term for movements that grow through unplanned connections and have no centre or periphery.
+
+**Rite of passage.** A ritual that marks a move from one social status to another. In van Gennep's account it passes through separation, a liminal phase and reincorporation.
+
+![Drying seeds in the Sun - Image: peliti.gr](picture-13.jpg){fig-alt="Seeds drying in a wooden tray with a net, marked Peliti."}
+
+## Notes
+
+1.  Thomaidou 2026.
+2.  Thomaidou 2026.
+3.  Kinkaid 2015; Peliti 2026.
+4.  Thomaidou 2026.
+5.  Thomaidou 2026.
+6.  Peliti 2026.
+7.  ARC2020 2012.
+8.  Peliti 2026.
+9.  Thomaidou 2026.
+10. Peliti 2026.
+11. Thomaidou 2026.
+12. Thomaidou 2026.
+13. Peliti 2022.
+14. Peliti 2022.
+15. Seed Freedom 2014.
+16. Pantzou 2017; Peliti 2024.
+17. Pantzou 2017.
+18. Thomaidou 2026.
+19. Thomaidou 2026.
+20. ARC2020 2012.
+21. Thomaidou 2026.
+22. Thomaidou 2026.
+23. Sainatoudis 2020.
+24. Kinkaid 2015.
+25. Davies, Rut and Feeney 2022.
+26. Sainatoudis 2020.
+27. Thomaidou 2026.
+28. Council of the EU 2026a; Meshaka 2026.
+29. GEOTEE 2022.
+30. European Perspectives 2026; Council of the EU 2026b.
+31. Thomaidou 2026.
+32. Thomaidou 2026.
+33. Sainatoudis 2020.
+34. Thomaidou 2026.
+35. Davis, Epp and Riordan 2004.
+36. Tokatlidis and Vlachostergios 2016.
+37. Thanopoulos et al. 2021.
+38. Knüpffer 2010.
+39. IFOAM n.d.; Aegilops n.d.
+40. ECPGR n.d.
+41. Thomaidou 2026.
+42. Ostrom 1990.
+43. Varvarousis 2022.
+44. Højgaard 2026.
+45. Varvarousis 2022, p. 186.
+46. Rose 1986.
+47. Halewood 2013.
+48. Ostrom 1990.
+49. Lorenzen 2017.
+50. Peliti 2024.
+51. Varvarousis 2018, pp. 107–108.
+52. Varvarousis and Kallis 2017.
+53. McCabe 2019.
+54. Sainatoudis 2020.
+55. Sotirchou 2018.
+56. FortsaLefkada 2015.
+57. Peliti 2026.
+58. van Gennep 1909.
+59. Turner 1969.
+60. Højgaard 2026.
+61. CNN Greece 2023.
+62. Varvarousis 2018, pp. 116–127.
+63. Varvarousis 2018, p. 125.
+64. Meshaka 2026.
+65. Aistara 2011.
+
+## References
+
+Aegilops (n.d.) [*Seed school manual 2*](https://orgprints.org/id/eprint/37561/1/AEG-Manual%202.pdf). Aegilops Network for Biodiversity and Ecology in Agriculture.
+
+Aistara, G. (2011) 'Seeds of kin, kin of seeds: the commodification of organic seeds and social relations in Costa Rica and Latvia', *Ethnography*, 12(4), pp. 490–517. [doi:10.1177/1466138111400721](https://doi.org/10.1177/1466138111400721).
+
+ARC2020 (2012) '[Reaping what we sow: interview with Panagiotis Sainatoudis](https://arc2020.eu/?p=12826)', ARC2020, 10 July.
+
+CNN Greece (2023) '[Δράμα: Τράπεζα διάσωσης σπάνιων ποικιλιών στο Πελίτι](https://www.cnn.gr/ellada/story/378285/drama-trapeza-diasosis-spanion-poikilion-sto-peliti)' \[Drama: a bank to save rare varieties at Peliti\], report by the Athens-Macedonian News Agency, 20 August.
+
+Council of the EU (2026a) [*Draft statement of the Council's reasons*](https://data.consilium.europa.eu/doc/document/ST-11693-2026-ADD-1/en/pdf)[, 11693/26 ADD 1](https://data.consilium.europa.eu/doc/document/ST-11693-2026-ADD-1/en/pdf). Brussels: Council of the European Union.
+
+Council of the EU (2026b) [*Information note with the final compromise text*](https://data.consilium.europa.eu/doc/document/ST-10853-2026-INIT/en/pdf)[, 10853/26](https://data.consilium.europa.eu/doc/document/ST-10853-2026-INIT/en/pdf), 30 June. Brussels: Council of the European Union.
+
+Davies, A.R., Rut, M. and Feeney, J.K. (2022) 'Seeds of change? Social practices of urban community seed sharing initiatives for just transitions to sustainability', *Local Environment*, 27(6), pp. 784–799. [doi:10.1080/13549839.2022.2077714](https://doi.org/10.1080/13549839.2022.2077714).
+
+Davis, D.R., Epp, M.D. and Riordan, H.D. (2004) 'Changes in USDA food composition data for 43 garden crops, 1950 to 1999', *Journal of the American College of Nutrition*, 23(6), pp. 669–682.
+
+ECPGR (n.d.) [*In situ landraces database: Kaploutzas*](https://www.ecpgr.org/in-situ-landraces-best-practice-evidence-based-database/landrace?landraceUid=13526). European Cooperative Programme for Plant Genetic Resources.
+
+European Perspectives (2026) '[Can forgotten seed varieties make Europe's harvests more resilient?](https://euperspectives.eu/2026/12/can-forgotten-seed-varieties-make-europes-harvests-more-resilient/)', European Perspectives, December.
+
+FortsaLefkada (2015) '[Το Πελίτι γιόρταζε και μοίρασε ενημέρωση, σπόρους και …κέφι!](https://www.fortsalefkada.gr/events/13955/)' \[Peliti celebrated and handed out information, seeds and good cheer\], [FortsaLefkada.gr](http://fortsalefkada.gr/), 2 March.
+
+GEOTEE (2022) [*Notice of 14 October 2022 on coupled support for cereals and the use of certified seed*](https://geotee.gr/lnkFiles/20221017123353_4.pdf). Geotechnical Chamber of Greece.
+
+Halewood, M. (2013) 'What kind of goods are plant genetic resources for food and agriculture? Towards the identification and development of a new global commons', *International Journal of the Commons*, 7(2), pp. 278–312. [doi:10.18352/ijc.412](https://doi.org/10.18352/ijc.412).
+
+Højgaard, M.H. (2026) '[Living Well With Little. Ikaria, Degrowth and Two Perspectives on the Commons](https://www.linkedin.com/pulse/living-well-little-ikaria-degrowth-two-perspectives-commons-h%C3%B8jgaard-wb3se/)', LinkedIn.
+
+IFOAM (n.d.) [*Aegilops: Network for Biodiversity and Ecology in Agriculture*](https://directory.ifoam.bio/affiliates/5318-aegilops-network-for-biodiversity-and-ecology-in-agriculture), IFOAM Organics International directory.
+
+Kinkaid, E. (2015) '[Peliti Festival Celebrates Freedom of Seeds, Food, and Earth](https://foodtank.com/?p=9497)', Food Tank, 30 August.
+
+Knüpffer, H. (2010) 'The Balkan collections 1941–1942 of Hans Stubbe in the Gatersleben Gene Bank', *Czech Journal of Genetics and Plant Breeding*, 46 (Special Issue), pp. S27–S33. [doi:10.17221/2675-CJGPB](https://doi.org/10.17221/2675-CJGPB).
+
+Lorenzen, H. (2017) '[Seeds of System Change: Peliti and Greece's Olympic Spirit](https://arc2020.eu/?p=34253)', ARC2020, 26 April.
+
+McCabe, S. (2019) '[World's Largest Seed Swap](https://www.motherearthgardener.com/profiles/worlds-largest-seed-swap-zm0z19fzbut/)', Mother Earth Gardener, 27 August.
+
+Meshaka, D. (2026) '[Controversial "seeds" regulation set for adoption](https://infogm.org/generate-pdf/31070)', Inf'OGM, 10 August, updated 27 August.
+
+Ostrom, E. (1990) *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge: Cambridge University Press.
+
+Pantzou, C. (2017) '[Πελίτι: 1η Ολυμπιακή Γιορτή Σπόρων](https://www.efsyn.gr/?p=969921)' \[Peliti: 1st Olympic Seed Festival\], EfSyn, 23 April.
+
+Peliti (2022) [*Peliti Community*](https://peliti.gr/peliti-community/). Mesochori: Peliti.
+
+Peliti (2024) [*24th Peliti Seed Festival 2024*](https://peliti.gr/?p=22152). Mesochori: Peliti.
+
+Peliti (2026) [*26th Peliti Seed Festival 2026*](https://peliti.gr/26th-peliti-seed-festival-2026/) and [festival programme](https://peliti.gr/?p=27043). Mesochori: Peliti.
+
+Rose, C.M. (1986) 'The comedy of the commons: custom, commerce, and inherently public property', *University of Chicago Law Review*, 53(3), pp. 711–781.
+
+Sainatoudis, P. (2020) '[Το Πελίτι από μια τοπική δράση σε παγκόσμια](https://peliti.gr/peliti_international/)' \[Peliti from a local action to a global one\], Peliti, 9 February, modified 21 February 2024.
+
+Seed Freedom (2014) [*International Solidarity Caravan for Seeds 2014*](https://seedfreedom.info/campaign/international-solidarity-caravan-for-seeds-2014/).
+
+Sotirchou, I. (2018) '[Ο παραδοσιακός σπόρος περνά από χέρι σε χέρι και από γενιά σε γενιά](https://www.efsyn.gr/?p=1001916)' \[Traditional seed passes from hand to hand and from generation to generation\], EfSyn, 2 April.
+
+Thanopoulos, R., Chatzigeorgiou, T., Argyropoulou, K., Kostouros, N.-M. and Bebeli, P.J. (2021) 'State of crop landraces in Arcadia (Greece) and in-situ conservation potential', *Diversity*, 13(11), 558. [doi:10.3390/d13110558](https://doi.org/10.3390/d13110558).
+
+Thomaidou, Z. (2026) 'The Greek man who saved more than 4,000 traditional seed varieties and the "revolutionary" act of sharing', *Neos Kosmos*, 11 December.
+
+Tokatlidis, I. and Vlachostergios, D. (2016) 'Sustainable stewardship of the landrace diversity', *Diversity*, 8(4), 29. [doi:10.3390/d8040029](https://doi.org/10.3390/d8040029).
+
+Turner, V. (1969) *The Ritual Process: Structure and Anti-Structure*. Chicago: Aldine.
+
+van Gennep, A. (1909) *Les rites de passage*. Paris: Émile Nourry. English edition: *The Rites of Passage*. Chicago: University of Chicago Press, 1960.
+
+Varvarousis, A. (2018) [*Crisis, Commons & Liminality: Modern Rituals of Transition in Greece*](https://ddd.uab.cat/pub/tesis/2018/hdl_10803_664037/anva1de1.pdf). PhD thesis. Universitat Autònoma de Barcelona, Institut de Ciència i Tecnologia Ambientals.
+
+Varvarousis, A. (2022) *Liminal Commons: Modern Rituals of Transition in Greece*. London: Bloomsbury Academic.
+
+Varvarousis, A. and Kallis, G. (2017) 'Commoning against the crisis', in Castells, M. et al., *Another Economy Is Possible: Culture and Economy in a Time of Crisis*. Cambridge: Polity, chapter 6. Excerpt on rhizomatic expansion via [P2P Foundation](https://p2pfoundation.net/Commons_as_a_Rhizomatic_Movement).
+
+!["Seeds to the Saint" - Image: peliti.gr](picture-14.jpg){.tall fig-alt="Packets of seeds placed before a painted icon of a saint."}
+
+## A note on AI use
+
+The article and was drafted through a manually made outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.

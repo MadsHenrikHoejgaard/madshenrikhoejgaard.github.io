@@ -1,0 +1,288 @@
+---
+title: "Is There an Expiry Date on Historical Justice? German debts to Greece, 1941–2026"
+description: "On German war reparations to Greece"
+date: 2026-07-27
+categories: [History, International relations]
+series: [memory]
+image: opening.jpg
+image-alt: "Women in black standing in the graveyard of Distomo."
+linkedin: "https://www.linkedin.com/pulse/expiry-date-historical-justice-german-debts-greece-h%C3%B8jgaard-zahee/"
+---
+
+![(Women standing In the graveyard of Distomo, Greece, where victims of a 1944 Nazi massacre are buried Photograph: AP)](opening.jpg){fig-alt="Women in black standing in the graveyard of Distomo."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/expiry-date-historical-justice-german-debts-greece-h%C3%B8jgaard-zahee/) on 27 July 2026.
+:::
+
+In June 2026, in a hall on Karytsi Square in Athens, a room full of mayors, historians and former parliamentarians spent an evening arguing about money owed since 1944. The event at the Parnassos Hall was organised by ESDOGE, the National Council for the Claiming of German Debts, together with an association that carries the name of Manolis Glezos, the man who climbed the Acropolis in May 1941 and tore down the swastika, and who spent the rest of his long life insisting that Germany had never settled its account with Greece.
+
+![](picture-1.jpg){.tall width=399 fig-alt="Portraits of Manolis Glezos and Apostolos Santas, with a text on how they tore down the swastika flag from the Acropolis on 30 May 1941."}
+
+The Greek journalist Despina Papageorgiou, writing afterwards in *Popaganda*, opened her report with the objection everyone in the room had heard a hundred times. The world is on fire, so why are you still stuck on this? Gaza, Ukraine, international law shredded, and here we are talking about debts that were incurred eighty-five years ago. Her answer, and the answer of the speakers she quoted, was that the burning world is precisely the point. If those who commit atrocities never pay, the argument runs, the atrocities recur:
+
+[**https://popaganda.gr/stories/reportage/germanikes-ofeiles-yparchei-imerominia-lixis-stin-istoriki-dikaiosyni/**](https://popaganda.gr/stories/reportage/germanikes-ofeiles-yparchei-imerominia-lixis-stin-istoriki-dikaiosyni/)
+
+That article is the reason this one exists, and it sets out the Greek claimants' case with clarity and passion, and it arrives at a moment when the file has genuinely moved for the first time in years. In April 2026 an Italian court reopened an enforcement route that had been closed since 2022. The German President Frank-Walter Steinmeier had asked forgiveness on Crete in 2024. Poland's reparations campaign has collapsed and mutated into something else. And Germany, in its own parliament's research service, has quietly conceded that its legal position is arguable rather than obvious.
+
+What follows is an attempt to lay out what is actually established, what is claimed, and by whom. It is written for readers in both countries. Legal arguments are kept apart from moral and political ones throughout, because they yield different answers and mixing them produces the two characteristic failures of this debate. On one side, a moral certainty that assumes the law must follow. On the other, a legal formalism that behaves as though a procedural bar settles a question of conscience.
+
+------------------------------------------------------------------------
+
+## The occupation
+
+Germany attacked Greece on 6 April 1941, after Mussolini's invasion the previous October had failed. The country fell in weeks and was carved into German, Italian and Bulgarian zones with the movement of goods between them restricted, which mattered more than it sounds, because it broke the supply lines that fed the cities.
+
+The occupiers took what they wanted. Fuel, transport, food stocks, strategic industry. The costs of occupation were charged to the Greek state at levels far beyond what was imposed elsewhere in occupied Europe. Combined with the Allied naval blockade and a collapsing distribution system, this produced the great famine of the winter of 1941–42. German army records put mortality in Athens at around three hundred deaths a day in December 1941. Violetta Hionidou's demographic study, the most careful work on the subject, establishes that the dying went on well past that winter and across the whole occupation, and that the figures most often quoted in public debate sit at the upper end of a wide range. The often-cited three hundred thousand is a ceiling, not a consensus.
+
+Then came the reprisals. Kondomari on Crete in June 1941, ten days after the airborne invasion. Kandanos destroyed on 3 June 1941. Viannos in September 1943, more than five hundred killed on the orders of Friedrich-Wilhelm Müller. Kommeno in August 1943, around three hundred and seventeen villagers, some seventy-five of them children under ten. Kalavryta on 13 December 1943, where the 117th Jäger Division executed the male population of the town. Distomo on 10 June 1944, where Waffen-SS troops of the 4th SS Polizei Panzergrenadier Division killed two hundred and eighteen people, infants among them.
+
+![(German Fallschirmjager paratroopers executing civilians in the Greek village of Kondomari, Crete. 02. June 1941. Source: Bundesarchiv Deutschland)](picture-2.jpg){fig-alt="German paratroopers aiming rifles in an olive grove in Kondomari."}
+
+And the Jews of Greece, roughly sixty thousand of them, more than ninety per cent of the pre-war community. Thessaloniki, which had been one of the great Jewish cities of Europe for four and a half centuries, lost something close to ninety-six per cent of its Jewish population. A personal story from one of the few surviving Jews of the Greek islands can be read here:
+
+<https://www.nytimes.com/2019/11/15/nyregion/holocaust-survivor-stella-levi.html?unlocked_article_code=1.01A.cRdT.eRR8ql2wIXG0&smid=url-share>
+
+None of this is disputed between the two governments. German presidents have stood in these villages and said so. What is disputed is what follows from it.
+
+Yiannis Stathas, the mayor of Distomo, said something worth keeping in view before any of the arithmetic starts. He does not give numbers of victims, for Distomo or anywhere else, because the dead of that day were not the only victims. Families were destroyed afterwards. People ended in psychiatric hospitals. And in the ossuary at Distomo, during conservation work now under way with the University of West Attica, they have found new things. One woman was carrying the bones of a three-month foetus in her pelvis. She was pregnant when they killed her.
+
+![(Nitsa Nikolaou-Sfountouri holds a composite photograph showing some of her family members who were killed during the Nazi massacre in the Greek village of Distomo during the Second World War. Photo: Ellen Mauro/CBC News )](picture-3.jpg){width=647 fig-alt="An elderly woman holding a framed composite photograph of her family."}
+
+[![](picture-4.jpg){fig-alt="List of six reprisals: Kondomari, June 1941. Kandanos, June 1941. Kommeno, August 1943. Viannos, September 1943. Kalavryta, December 1943. Distomo, June 1944."}](picture-4.jpg)
+
+## What is being claimed
+
+Glezos divided the German debts into two families, those owed to the Greek state and those owed to Greek citizens, and the division has held ever since.
+
+[![](picture-5.jpg){fig-alt="Four heads of claim: reparations for destruction, the forced occupation loan, looted cultural property and individual victim compensation."}](picture-5.jpg)
+
+The first head is reparations for the destruction of the economy. At the Paris reparations conference in 1945–46 Greece was allocated 2.7 per cent of one category of German assets, covering cash, gold and industrial shares, and 4.35 per cent of another, covering industrial equipment and shipping. Those percentages are documented. What Greece actually received against them is not, at least not reliably. Dollar figures circulate widely, and the sources carrying them contradict themselves badly enough that no honest account can use them. The present-value figure of about €108 billion that appears in Greek debate for this head comes from a confidential study published by *To Vima* in 2013. It is a Greek calculation, and should be read as one.
+
+The second head is the forced occupation loan, and it is the strongest part of the case. Greece, starving, was compelled to bankroll the armies occupying it. Glezos put the arithmetic bluntly in an interview in 2014. Half a million German troops, a quarter of a million Italians, sixty thousand Bulgarians, and, uniquely among occupied nations, Greece was also made to feed the Afrika Korps fighting in another continent. A country that had been borrowing since 1824 became, once, a lender, at the worst moment in its history, while Attica alone buried four hundred people a day.
+
+What matters legally is not the rhetoric but the paperwork. From April 1943 Germany began repaying part of the sum in monthly instalments. A German Foreign Office document sent to the Reichsbank on 12 April 1945, three weeks before the end, recorded a remaining German debt of 476 million Reichsmarks. The Reich itself booked this as a debt and paid against it. That is what distinguishes it from a reparations claim, and it is why German opposition parties have at times been willing to concede the loan while rejecting everything else.
+
+The valuations of that loan diverge by a factor of more than a hundred, which is itself the most instructive fact about them. Deputy Finance Minister Dimitris Mardas told a parliamentary committee on 7 April 2015 that the General Accounting Office put the total German debt at €278.7 billion, of which €10.3 billion was the loan. The cross-party parliamentary committee that reported the same year arrived at just under €269.5 billion, rising past €300 billion with interest, and €289 billion is the figure that has since travelled into German press coverage and into a question tabled in the European Parliament in 2025. Glezos worked with different numbers entirely, €54 billion for the loan, €162 billion for loan and reparations together without interest, and €1.5 trillion once 3 per cent compound interest is applied. A confidential expert commission of the Greek Court of Audit reportedly reached about €11 billion in total.
+
+These are not competing measurements of one quantity. They are the outputs of different assumptions about interest rates, base years and currency conversion, applied to a set of underlying facts that nobody disputes. Any figure quoted without its method is close to meaningless, and figures are quoted without their method constantly, in both countries and for opposite purposes.
+
+The third and fourth heads are looted antiquities and compensation for individual victims. Yiannis Stathas puts the looted objects at around twelve thousand pieces with more than three thousand returned. Those numbers come from the Network of Martyred Cities rather than from any independent inventory, and they convey a scale rather than a count. What is documented is that restitution has happened in fragments. In June 2014 Germany handed back 10,626 Neolithic artefacts in a single ceremony at the Pfahlbaumuseum on Lake Constance.
+
+------------------------------------------------------------------------
+
+## The law, and where it ran out
+
+The legal history is a series of doors closing.
+
+It began in Livadia in 1995, when the Prefecture of Voiotia and 257 individuals sued the Federal Republic of Germany. The court found for them in 1997 and awarded 9,448,105,000 drachmas, roughly €28 million, of which about €23.5 million went to the relatives of the dead. On 4 May 2000 the Areios Pagos - The Greek Supreme Court - upheld the judgment by the narrowest of margins, reasoning that a state forfeits its immunity for acts that were not necessary to maintain an occupation.
+
+The judgment has never been enforced in Greece, and the reason is a single article of the Code of Civil Procedure. Article 923 requires the Minister of Justice to authorise enforcement against a foreign state. No minister has signed. In March 2015, at the height of the debt crisis, Justice Minister Nikos Paraskevopoulos (SYRIZA) said publicly that he was ready to. Nothing followed. This is the point at which Greek criticism turns inward rather than outward, and Papastratis made it sharply at the Parnassos event: the consistent behaviour of Greek governments since Liberation has been to keep the claims formally alive rather than to press them. The movement's own summary is that the history of the German debts is rich in declarations and poor in acts.
+
+Two years after the Areios Pagos ruling, the Greek Special Supreme Court decided the opposite way in the *Margellos* case, holding that Germany was entitled to immunity. That closed the domestic route for anyone who came after. The same year, the European Court of Human Rights declared the Distomo claimants' application inadmissible, finding that state immunity is a legitimate restriction on the right of access to a court and that Article 923 did not breach the Convention. The German Federal Supreme Court rejected the claimants in 2003, and the Federal Constitutional Court declined to hear them afterwards.
+
+Which left Italy. Italian courts, following the *Ferrini* line from 2004, had begun allowing enforcement against German assets, including a charge over the Villa Vigoni on Lake Como, and they extended this to the Greek Distomo judgment. Germany took Italy to the International Court of Justice, and Greece intervened. On 3 February 2012 the Court found against Italy on all three counts, by twelve votes to three on the civil claims and by fourteen to one on both the Villa Vigoni and the enforcement of the Greek judgments.
+
+The reasoning matters more than the result, and it is routinely misdescribed on both sides. The Court held that immunity is a procedural rule which does not collide with substantive peremptory norms, because the two address different things. It did not hold that Germany owes nothing. It did not consider the question. Nobody has ever adjudicated whether reparations are owed, because Germany declines to submit the question and Greece has never compelled it. What looks from a distance like a settled legal answer is an unlitigated question sitting behind a procedural bar.
+
+Italy then refused to accept its own defeat. In judgment 238/2014 the Italian Constitutional Court declined to give domestic effect to the ICJ ruling, holding that access to justice for victims of crimes against humanity is a supreme principle of the Italian constitutional order. Germany returned to The Hague in April 2022. The next day the Draghi government legislated, terminating enforcement against German assets and creating a compensation fund of somewhere between €55 million and €61 million, depending on which source you read.
+
+But the fund covered crimes committed on Italian soil or against Italian citizens. Greek victims of a massacre in Boeotia fell into the gap between the two: barred from enforcing, and ineligible for the fund. In 2023 the Constitutional Court returned to the problem, holding that the fund was the only thing preventing the extinction of such claims from becoming an arbitrary erasure of a right.
+
+------------------------------------------------------------------------
+
+## Good Friday, 2026
+
+On 10 April 2026 the Region of Central Greece and the Municipality of Distomo announced that an Italian court had rejected Germany's appeal, and Governor Fanis Spanos called it a strategic step. The news travelled through the Greek press as a decision of the Italian Constitutional Court.
+
+It was not. The Italian record identifies it as judgment 8785 of the Court of Cassation, in which the Third Civil Section rejected the principal appeal of Deutsche Bahn AG together with an incidental appeal by the Presidency of the Council of Ministers. The judgment runs to fifty-eight pages, and its holding is precise. Foreign creditors excluded from the compensation fund because their crimes were committed abroad retain the right to continue enforcement against the commercial assets of the Federal Republic of Germany in Italy. The chain of authority runs from 238/2014 through the 2023 ruling to this one, so the Constitutional Court is in the story, but earlier and differently than the reporting suggested.
+
+The target is German railway property, on the argument advanced by the claimants' lawyer Joachim Lau that under German constitutional law the railways form part of federal state property. Yiannis Stathas stated in the *Popaganda* article that the accounts of the German railways in Italy have been frozen, which reflects the attachment proceedings, though a completed freeze could not be independently confirmed. He also said, with the weariness of someone who has watched this for decades, that he expects the case to end up back in The Hague, and that in any event what happens in Italy is not really the point. What he wants is for Greece to enforce its own judgment.
+
+Nothing here is finished. Germany may litigate again. Italy may legislate again. No seizure has yet been upheld on final appeal.
+
+------------------------------------------------------------------------
+
+## Two vocabularies
+
+[![](picture-6.jpg){fig-alt="Three pillars of the German legal position: the London Debt Agreement, the Two Plus Four Treaty and the bilateral agreement."}](picture-6.jpg)
+
+Germany's legal case rests on three pillars. The 1953 London Debt Agreement, which cut West Germany's external debts from DM 29.7 billion to DM 14.5 billion and deferred reparations until a final settlement. The 1990 Two Plus Four Treaty, which Berlin treats as that final settlement even though the word reparations does not appear in it. And the bilateral agreement of 18 March 1960, under which Germany paid 115 million Deutschmarks for Greek nationals persecuted on grounds of race, faith or ideology, which is to say, in practice, the surviving Greek Jews. That agreement was one of a series concluded with Western European states between 1959 and 1964. It remains the only money that has ever been paid.
+
+Germany's moral position is separate and, on its own terms, unequivocal. Johannes Rau expressed shame at Kalavryta in 2000. Frank-Walter Steinmeier went to Kandanos on 31 October 2024, asked for forgiveness in Greek, called the village a place of German shame, and apologised that Germany had waited decades before punishing the crimes. In the same visit he restated that reparations are closed as a matter of international law, and Kyriakos Mitsotakis replied that the issue is very much alive. Steinmeier was met by crowds calling for justice.
+
+![(The German President Frank-Walter Steinmeier in Kandanos, Crete in 2024. Photo: Bernd von Jutrczenka / dpa)](picture-7.jpg){fig-alt="Two people seen from behind in front of the memorial stone of Kandanos, with its German and Greek text."}
+
+The pattern is deliberate and it is not confined to Greece. Germany has consistently chosen moral instruments over legal ones. Apologies, victim funds, development aid, gestures of recognition, all while avoiding the word reparations and denying legal liability. In 2000 the Remembrance, Responsibility and Future Foundation was capitalised at €5.2 billion by German industry and the federal government jointly, and by the time payments closed in June 2007 it had paid about €4.37 billion to more than 1.66 million former forced labourers in nearly a hundred countries. In 2021 Germany recognised the genocide of the Herero and Nama in Namibia and pledged roughly €1.1 billion in development aid over thirty years, explicitly as a gesture and explicitly not as reparations, a framing the affected communities rejected and the Namibian parliament never ratified.
+
+When Poland demanded €1.3 trillion in 2022, Berlin replied that the question is closed, citing Poland's 1953 renunciation. The Polish claim has since been abandoned by the Tusk government and replaced by quieter proposals for payments to surviving victims. The vocabulary is the strategy, and the strategy is the avoidance of precedent.
+
+This is exactly why Manolis Glezos refused the word reparations and insisted on debts. As Thanasis Papadopoulos, the mayor of Kalavryta, put it at the Parnassos event, the word is chosen because what is at stake is deeper than a financial demand. That refusal is not a rhetorical flourish. It is a direct assault on the German framing, and both sides understand it as such.
+
+The Greek legal case is the mirror image. The claims has never been waived or forfeited. The London Debt Agreement deferred reparations rather than extinguishing them. The Two Plus Four Treaty says nothing about reparations and cannot bind a state that was not a party to it. And the occupation loan is a contractual debt that the Reich itself acknowledged.
+
+Parliament acted on this in 2019. A twenty-one member cross-party committee, established in 2015, produced a 348-page report, and on 17 April 2019 the chamber debated it for close to twelve hours and voted by a large majority to instruct the government to pursue all appropriate diplomatic and legal action. Athens delivered a verbal note that June, Berlin rejected it in October, and the incoming Mitsotakis government sent another in January 2020. There the matter has rested. The resolution adopted at Parnassos in June 2026 asks the Greek Parliament to declare 2027 a Year of Claiming German Debts and, more pointedly, to implement its own decision of April 2019.
+
+Germany's most interesting concession has come from inside its own institutions. In 2019 the Bundestag's Scientific Services examined the government's position and concluded that it is defensible under international law but *keineswegs zwingend*, by no means compelling. The same paper drew a distinction that Greek campaigners have not stopped quoting since. Greece, unlike Poland, never renounced its claims
+
+[![](picture-8.jpg){fig-alt="Arguable, not obvious. In 2019 the Bundestag's own Scientific Services found the government's position defensible under international law, but keineswegs zwingend, by no means compelling."}](picture-8.jpg)
+
+------------------------------------------------------------------------
+
+## What the two publics think
+
+The evidence here is lopsided, and the imbalance is itself worth reporting.
+
+German opinion is well measured and consistently against payment. A YouGov survey for the German Press Agency found that around two-thirds of Germans support the government's position that the matter is closed, and a separate YouGov finding put the share who believe Germany has fully atoned for its past at about seventy per cent. Crisis-era attitudes toward Greece were harsher still, though the hostility attached to bailout conditionality rather than to history. Elite opinion is more divided than the polling suggests. Die Linke and the Greens have tabled motions on the Greek and Polish claims, and in a Bundestag debate in April 2021 a Green member called the dismissal of the Greek claims humiliating while a vice-president of the chamber said she was ashamed of it. Still, the extent of public knowledge in Germany about the atrocities of WWII in Greece has not been measured directly.
+
+Greek opinion is universally assumed and barely measured. A figure of eighty or eighty-two per cent support for the claim circulates widely in Greek and English reporting, and it cannot be traced to any named pollster with a date, a sample size and a question wording. It should be treated as an impression, not a data point. What can be established is the surrounding climate. Pew found in 2021 that eighty-six per cent of Greeks thought Germany has too much influence in the European Union, the highest such figure recorded anywhere in Europe. The reparations question sits inside that resentment without being measured by it. In Parliament, support for the principle spans Nea Demokratia, SYRIZA, PASOK, KKE and others. What varies is not the principle but the intensity with which anyone is willing to act on it.
+
+The one honest cross-national reading is directional. Germans resist paying. Greeks are presumed to want the claim pursued. On the Greek side the magnitude is not known, and this article is not going to estimate it.
+
+------------------------------------------------------------------------
+
+## The argument, and a few words about checking
+
+Strip away the vocabulary and the arithmetic and four things remain.
+
+[![](picture-9.jpg){fig-alt="Four things remain: the law favours Germany, but narrowly; Berlin's finality argument is arguable; the loan stands apart; Italy is the only thing moving."}](picture-9.jpg)
+
+The legal position favours Germany, but for a narrower reason than is usually admitted. Immunity has been upheld everywhere it has been tested, in Athens, Karlsruhe, Strasbourg and The Hague. But nobody has ever ruled on the merits. The question of whether reparations are owed has never been put to a court, and the reason it has never been is that neither government wants the answer badly enough to risk it.
+
+The German finality argument is arguable rather than obvious, and this is not a Greek characterisation but the finding of Germany's own parliamentary research service. That single qualification locates the dispute where it belongs, in a zone of genuine interpretive disagreement rather than in a contest between a legal position and a moral complaint.
+
+The occupation loan should be assessed separately from everything else. It is documented, it was acknowledged by the Reich, it was partly repaid, and it looks like a contract rather than a claim. If a settlement is ever negotiated, it will almost certainly be built on the loan.
+
+The Italian track is the only thing currently moving. Whether it matters depends on three thresholds. Whether Germany goes back to The Hague. Whether Italy legislates again. And whether any asset is actually seized and the seizure survives appeal.
+
+![(The Massacre of Distomo, woodcut by Alexandros Korogiannakis, 1945. Source; Popaganda)](picture-10.jpg){fig-alt="Black and white woodcut of soldiers and dead villagers inside a house."}
+
+A few words about how this was assembled, because on this subject the gap between what is documented and what is repeated is unusually wide.
+
+Three kinds of sources have been treated differently throughout. Court judgments, treaty texts and parliamentary records are used as authoritative for what they contain. Scholarship and quality reporting are used for analysis, with the finding that the April 2026 error propagated through many outlets from a single regional press release, which is a reminder that repetition is not corroboration. And material from ESDOGE on one side, and from the German Foreign Office on the other, is used as reliable evidence of what each party asserts and nothing more. Where a figure could be traced only to unattributed aggregators, it has been excluded.
+
+The checking and the subsequent exclusion of unsubstantiated claims and popular and media judgements has been done rigorously and by several independent iterations in Anthropic's AI platform Claude Opus 5 as well as a thorough manual checking of sources and claims.
+
+Several claims that circulate freely in Greek debate, including the transfer of 51 per cent of Greek company shares to German ownership, the exact tallies of looted and returned antiquities, and the eighty per cent public support figure, are recorded here as assertions because no independent documentation for them was found.
+
+None of that touches the moral question, and it is not meant to. Germany concedes the moral question and has conceded it repeatedly, in the strongest available language, most recently on a hillside in Crete. The argument between the two countries has for a very long time not been about whether the crimes occurred. It is about what follows from acknowledgement, and no court has so far settled that.
+
+Yiannis Stathas, the mayor of Distomo stated a sentence that survives the arithmetic. Those dead, he said, are not only ours. And the question in the title of the and this article, whether historical justice has an expiry date, is not really a legal question at all. Eighty-two years after the massacre, in an ossuary in Boeotia, a conservator found the bones of an unborn child inside its mother. The dead keep finding ways to speak. Whether anyone is legally obliged to listen is a different matter from whether anyone should.
+
+[![](picture-11.jpg){fig-alt="Quotation by the mayor of Distomo, in Greek and English: These dead are not only ours. They are the dead of the whole planet."}](picture-11.jpg)
+
+------------------------------------------------------------------------
+
+## Bibliography
+
+## Legal instruments and judgments
+
+Anotato Eidiko Dikastirio \[Greek Special Supreme Court\] (2002) *Margellos v. Federal Republic of Germany*, Judgment No. 6/2002, 17 September.
+
+Areios Pagos (2000) *Prefecture of Voiotia v. Federal Republic of Germany*, Judgment No. 11/2000, 4 May.
+
+Bundesgerichtshof (2003) Judgment of 26 June 2003 (Distomo).
+
+Corte costituzionale (2014) *Sentenza n. 238/2014*, 22 October.
+
+Corte costituzionale (2023) *Sentenza n. 159/2023*.
+
+Corte di Cassazione, Sezione Terza Civile (2026) *Sentenza n. 8785/2026*.
+
+Deutscher Bundestag, Wissenschaftliche Dienste (2019) *Gutachten zu griechischen und polnischen Reparationsforderungen*. Berlin: Deutscher Bundestag.
+
+European Court of Human Rights (2002) *Kalogeropoulou and Others v. Greece and Germany*, Application No. 59021/00, Decision of 12 December.
+
+European Parliament (2025) *Question for written answer P-001024/2025*. Brussels: European Parliament.
+
+Federal Republic of Germany and Kingdom of Greece (1960) *Agreement on compensation for Greek nationals affected by National Socialist persecution measures*, 18 March.
+
+Federal Republic of Germany, German Democratic Republic, France, Union of Soviet Socialist Republics, United Kingdom and United States (1990) *Treaty on the Final Settlement with Respect to Germany*, Moscow, 12 September.
+
+Hellenic Parliament (2019) *Resolution on German reparations and the occupation loan*, 17 April.
+
+International Court of Justice (2012) *Jurisdictional Immunities of the State (Germany v. Italy: Greece intervening)*, Judgment of 3 February. The Hague: ICJ. Available at: <https://www.icj-cij.org/case/143> (Accessed: 27 July 2026).
+
+Italian Republic (2022) *Decreto-Legge n. 36/2022*, Article 43, converted into *Legge n. 79 del 29 giugno 2022*.
+
+Parties to the Agreement on German External Debts (1953) *London Debt Agreement*, London, 27 February.
+
+## Books, articles and scholarly commentary
+
+Aly, G. (2005) *Hitlers Volksstaat: Raub, Rassenkrieg und nationaler Sozialismus*. Frankfurt am Main: S. Fischer. ISBN 978-3-10-000420-8.
+
+Antoniou, G. and Moses, A.D. (eds.) (2018) *The Holocaust in Greece*. Cambridge: Cambridge University Press. ISBN 978-1-108-47467-2.
+
+Galofré-Vilà, G., Meissner, C.M., McKee, M. and Stuckler, D. (2019) 'The economic consequences of the 1953 London Debt Agreement', *European Review of Economic History*, 23(1), pp. 1–29.
+
+Guinnane, T.W. (2004) *Financial Vergangenheitsbewältigung: The 1953 London Debt Agreement*. Economic Growth Center Discussion Paper No. 880. New Haven: Yale University.
+
+Hionidou, V. (2006) *Famine and Death in Occupied Greece, 1941–1944*. Cambridge Studies in Population, Economy and Society in Past Time, 42. Cambridge: Cambridge University Press. ISBN 978-0-521-82932-8.
+
+Lillteicher, J. (2017) Review of *Reparationsschuld* by K.H. Roth and H. Rübner, *H-Soz-Kult*, 12 September. Available at: <https://www.hsozkult.de/publicationreview/id/reb-25680> (Accessed: 27 July 2026).
+
+Mazower, M. (1993) *Inside Hitler's Greece: The Experience of Occupation, 1941–44*. New Haven and London: Yale University Press. ISBN 0-300-05804-7.
+
+Meyer, A. (2020) Review of *Verdrängt – Vertagt – Zurückgewiesen* by K.H. Roth and H. Rübner, *Historische Zeitschrift*, 311(2), pp. 554–556.
+
+Nevradakis, M. (2014) 'Germany's unpaid debt to Greece: economist Albrecht Ritschl on WWII reparations that never were', *Truthout*. Available at: <https://truthout.org/articles/germany-s-unpaid-debt-to-greece-albrecht-ritschl-on-germany-s-war-debts-and-reparations/> (Accessed: 27 July 2026).
+
+Ritschl, A. (2011) 'Germany was biggest debt transgressor of 20th century', interview, *Spiegel Online*, 21 June.
+
+Roth, K.H. and Rübner, H. (2017) *Reparationsschuld: Hypotheken der deutschen Besatzungsherrschaft in Griechenland und Europa*. Berlin: Metropol Verlag. ISBN 978-3-86331-265-7.
+
+Roth, K.H. and Rübner, H. (2019) *Verdrängt – Vertagt – Zurückgewiesen: Die deutsche Reparationsschuld am Beispiel Polens und Griechenlands*. Berlin: Metropol Verlag. ISBN 978-3-86331-487-3.
+
+*American Journal of International Law* (n.d.) 'Simoncioni v. Germany'. Cambridge Core. Available at: <https://www.cambridge.org/core/journals/american-journal-of-international-law/article/abs/simoncioni-v-germany/B26168B778FD573ED0BC340AEB713AB2> (Accessed: 27 July 2026).
+
+Castellaneta, M. (2026) 'Corte di Cassazione: le vittime straniere hanno diritto di continuare le azioni esecutive contro i beni tedeschi presenti in Italia'. Available at: <https://www.marinacastellaneta.it/blog/corte-di-cassazione-le-vittime-straniere-hanno-diritto-di-continuare-le-azioni-esecutive-contro-i-beni-tedeschi-presenti-in-italia.html> (Accessed: 27 July 2026).
+
+*EJIL: Talk!* (n.d.) 'Jurisdictional immunities and reparation for WWII crimes: the impact of the Italian Constitutional Court's judgement no. 159/2023 on Greek victims' claims'. Available at: <https://www.ejiltalk.org/jurisdictional-immunities-and-reparation-for-wwii-crimes-the-impact-of-the-italian-constitutional-courts-judgement-no-159-2023-on-greek-victims-claims/> (Accessed: 27 July 2026).
+
+London School of Economics (2013) 'The politics of the German war reparations to Greece', *Euro Crisis in the Press*, 8 May. Available at: <https://blogs.lse.ac.uk/eurocrisispress/2013/05/08/the-politics-of-the-german-war-reparations-to-greece/> (Accessed: 27 July 2026).
+
+*Völkerrechtsblog* (n.d.) 'The law and politics of Greece's claims for German war reparations'. Available at: <https://voelkerrechtsblog.org/the-law-and-politics-of-greeces-claims-for-german-war-reparations/> (Accessed: 27 July 2026).
+
+## Institutional and survey sources
+
+Dianeosis (2025) *What Greeks Believe 2024*. Athens: Dianeosis. Available at: <https://www.dianeosis.org/en/2025/02/what-greeks-believe-2024/> (Accessed: 27 July 2026).
+
+Pew Research Center (2017) *Favorable views of Germany don't erase concerns about its influence within EU*. Washington DC: Pew Research Center. Available at: <https://www.pewresearch.org/global/2017/06/15/favorable-views-of-germany-dont-erase-concerns-about-its-influence-within-eu/> (Accessed: 27 July 2026).
+
+Pew Research Center (2021) *Internationally, Germany and Merkel viewed favorably in chancellor's last year in office*. Washington DC: Pew Research Center. Available at: <https://www.pewresearch.org/global/2021/09/22/germany-and-merkel-receive-high-marks-internationally-in-chancellors-last-year-in-office/> (Accessed: 27 July 2026).
+
+Stiftung Erinnerung, Verantwortung und Zukunft (n.d.) *Forced labour*. Berlin: EVZ. Available at: <https://www.stiftung-evz.de/eng/the-foundation/history/forced-labour.html> (Accessed: 27 July 2026).
+
+YouGov (n.d.) *70% of Germans say country has atoned for Nazi past*. Available at: <https://yougov.com/en-gb/articles/26131-70-germans-say-country-has-atoned-nazi-past> (Accessed: 27 July 2026).
+
+YouGov Deutschland (2015) *Griechenland: Mehrheit der Deutschen sieht Rettungspaket kritisch*. Available at: <https://yougov.de/politics/articles/12853-griechenland-mehrheit-der-deutschen-sieht-rettungs> (Accessed: 27 July 2026).
+
+## Press
+
+Papageorgiou, D. (2026) 'Γερμανικές Οφειλές: Υπάρχει ημερομηνία λήξης στην ιστορική Δικαιοσύνη;', *Popaganda*.
+
+*Athens Times* (2026) 'Distomo reparations ruling: what it means'. Available at: <https://athens-times.com/landmark-ruling-paves-way-for-german-reparations-to-distomo-victims/> (Accessed: 27 July 2026).
+
+*Avvocato Civilista* (2026) 'Per la Cassazione, sentenza n. 8785/2026, il pignoramento dei beni tedeschi in Italia resta possibile per chi non ha accesso all'indennizzo'. Available at: <https://www.avvocatocivilista.net/visualizza/news/2026/sentenza/per-la-cassazione-sentenza-n-8785-2026-il-pignoramento-dei-beni-tedeschi-in-italia-resta-possibile-per-chi-non-ha-accesso-all-indennizzo/21775> (Accessed: 27 July 2026).
+
+BBC News (2015) 'Greece Nazi occupation: Athens asks Germany for €279bn', 7 April. Available at: <https://feeds.bbci.co.uk/news/world-europe-32202768> (Accessed: 27 July 2026).
+
+*Berliner Zeitung* (n.d.) 'Weltkrieg-Jahrestag: Griechenland bekräftigt Reparationsansprüche'. Available at: <https://www.berliner-zeitung.de/article/weltkrieg-jahrestag-griechenland-bekraeftigt-reparationsansprueche-150478> (Accessed: 27 July 2026).
+
+Euronews (2019) 'Greece parliament demands Germany pay WWII reparations', 19 April. Available at: <https://www.euronews.com/2019/04/19/greece-parliament-demand-germany-pay-wwii-reparations> (Accessed: 27 July 2026).
+
+France 24 (2015) 'The debt write-off behind Germany's economic miracle', 29 January. Available at: <https://www.france24.com/en/20150129-london-agreement-1953-debt-write-germany-economic-miracle-greece-austerity> (Accessed: 27 July 2026).
+
+*Greek Reporter* (2021) 'Greece reopens issue of war reparations from Germany', 6 April. Available at: <https://greekreporter.com/2021/04/06/greece-re-opens-issue-of-war-reparations-from-germany/> (Accessed: 27 July 2026).
+
+*Il Sole 24 Ore* (2026) 'Foreign victims of the Third Reich can execute sentences on German property in Italy'. Available at: <https://en.ilsole24ore.com/art/foreign-victims-third-reich-can-attack-property-germany-present-italy-AIjuAtPC> (Accessed: 27 July 2026).
+
+*Jüdische Allgemeine* (n.d.) 'Griechenland bekräftigt vor Weltkrieg-Jahrestag Reparationsansprüche'. Available at: <https://www.juedische-allgemeine.de/politik/griechenland-bekraeftigt-vor-weltkrieg-jahrestag-reparationsansprueche/> (Accessed: 27 July 2026).
+
+*News 24/7* (n.d.) 'Το πόρισμα για τις Γερμανικές αποζημιώσεις: Πάνω από 300 δισ. αξιώνει η Ελλάδα από τη Γερμανία'. Available at: <https://www.news247.gr/politiki/to-porisma-gia-tis-germanikes-apozimioseis-pano-apo-300-dis-axionei-i-ellada-apo-ti-germania.6655534.html> (Accessed: 27 July 2026).
+
+*Rhein-Neckar-Zeitung* (n.d.) 'Milliardenforderungen: Große Mehrheit gegen Reparationen für Polen und Griechenland'. Available at: <https://www.rnz.de/home_artikel,-Milliardenforderungen-Grosse-Mehrheit-gegen-Reparationen-fuer-Polen-und-Griechenland-_arid,463280.html> (Accessed: 27 July 2026).
+
+*t-online* (n.d.) 'Milliardenforderungen: Große Mehrheit gegen Reparationen für Polen und Griechenland'. Available at: <https://www.t-online.de/nachrichten/deutschland/id_86357916/milliardenforderungen-grosse-mehrheit-gegen-reparationen-fuer-polen-und-griechenland.html> (Accessed: 27 July 2026).
+
+*The Times of Israel* (2022) 'Germany rebuffs Polish demand for huge WWII reparations: issue is closed'. Available at: <https://www.timesofisrael.com/germany-rebuffs-polish-demand-for-huge-wwii-reparations-issue-is-closed/> (Accessed: 27 July 2026).

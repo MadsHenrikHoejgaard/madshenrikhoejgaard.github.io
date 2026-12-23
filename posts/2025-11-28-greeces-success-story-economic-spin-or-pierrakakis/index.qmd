@@ -1,0 +1,89 @@
+---
+title: "Greece’s ‘Success Story’. Economic Spin or Pierrakakis’ Eurogroup Campaign Launch?"
+description: "The Greek “Success Story” and the Double Economy"
+date: 2025-11-28
+categories: [Double Economy, Inequality]
+series: [double-economy]
+image: opening.jpg
+image-alt: "Infographic in two halves. The official narrative shows surplus, falling debt and growth. The ground reality shows living costs, insecure jobs and gains that do not trickle down."
+linkedin: "https://www.linkedin.com/pulse/greeces-success-story-economic-spin-pierrakakis-launch-h%C3%B8jgaard-4hhpf/"
+---
+
+[![Infographic generated in Google NotebookLM](opening.jpg){fig-alt="Infographic in two halves. The official narrative shows surplus, falling debt and growth. The ground reality shows living costs, insecure jobs and gains that do not trickle down."}](opening.jpg)
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/greeces-success-story-economic-spin-pierrakakis-launch-h%C3%B8jgaard-4hhpf/) on 28 November 2025.
+:::
+Two very different accounts touching on the Greek economy was published on Wednesday. On one hand, the 2026 EU Commission’s Alert Mechanism Report (AMR), a sober, technical assessment of macro-economic vulnerabilities across Europe:
+
+[**https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2760**](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2760)
+
+On the other, an op-ed in the Thursday edition of Financial Times by Kyriakos Pierrakakis, Greece’s finance minister. Another variation of the often repeated "Success story" by the Greek Nea Demokratia government:
+
+[https://www.ft.com/content/965a000c-5ea1-4852-bf51-fdc2f7e00f51](https://www.ft.com/content/965a000c-5ea1-4852-bf51-fdc2f7e00f51)
+
+![The Greek Finance Minister, Kyriakos Pierrakakis, arriving at a Eurogroup meeting in Brussels (Source: Protothema)](picture-1.jpg){width=640 fig-alt="Kyriakos Pierrakakis walking past a row of European flags."}
+
+Pierrakakis claims that Greece has transformed: sustained primary surpluses, growth above Eurozone average, heavy digitalisation of public services, and foreign-investment deals that show Greece is no longer Europe’s “problem child”, in itself a noticable reuse of this highly discoursive loaded wording. The AMR, however, still flags structural risks.
+
+So the question is if the story is real this time? Or is this just another press release from a government eager to sell the often repeated "success story"? This post is digging into this, into the wide gaps between the official story and the lived reality for most Greeks.
+
+------------------------------------------------------------------------
+
+## Macro-numbers shine, but they hide micro-pain
+
+At the macro-level, Pierrakakis has reasons to smile: a \~4.8 % primary surplus in 2024, rising nominal growth, debt projected to decline below 120 % of GDP before 2030. Strong headline metrics. All fine.
+
+But what matters, and what the AMR demands, is whether that health trickles down. From multiple macroeconomic and sociological vantage points, the answer seems that this is not really the case. Greece still lives with high inflation, rising consumer prices, soaring living costs, and for many a precarious employment situation. The “success story” of state finances hasn’t translated into stable or improved everyday conditions for most ordinary Greeks.
+
+------------------------------------------------------------------------
+
+## Digital-governance and IT reforms don’t substitute for economic justice
+
+Pierrakakis proudly emphasises the government portal [gov.gr](http://gov.gr), digital IDs, and a digital transformation hailed by the European Commission itself. And indeed, some bureaucratic queues are shorter or eliminated, state offices modernised, services speeded up, a great progress on paper.
+
+But less bureaucracy in itself isn’t the same as economic empowerment. Faster tax filings and easier licensing don’t guarantee decent wages, secure jobs, or stable households. The AMR’s warnings about structural vulnerabilities as the demographic pressure, slow convergence, weak investment in human capital, remain valid even with digital upgrades. In other words digital speed does not equal social welfare or more secure jobs.
+
+------------------------------------------------------------------------
+
+## Foreign-investment and capital inflows, for whom exactly?
+
+One talking point in the FT article is that cross-border mergers in banking and capital markets, rising foreign investment (FDI), is a signal of Greece being on a forward-moving trajectory. Like the digital transformation, this is all fine, but does not automatically translate into genuine redistribution, broad-based job creation, or rising living standards for the majority of the people. There is still little evidence of that.
+
+The AMR is careful to highlight macro-financial stability, but also the necessity of inclusive growth, sustainable investment, structural reforms, over and beyond flashing headlines. Without these factors in place, capital inflows risk reinforcing the inequality and oligarchic structures rather than lifting broad segments of society.
+
+------------------------------------------------------------------------
+
+## The widening economic-inequality gap under spotlight
+
+Perhaps the most glaring omission in Pierrakakis’ narrative is exactly the inequality. Where is the claim that average living standards have improved across the board? None. Where is any evidence of declining income gaps, improved labour market security, genuine social mobility? Also none. This is telling volumes.
+
+In socioeconomic terms, and grounded in elementary notions of justice, macroeconomic recovery without a fair and equal distribution is cancerous. The AMR doesn’t in itself rely on inequality metrics like the Gini coefficient, but its structural vulnerability lens speaks with a clear message. A recovery that fails to address social stratification is fragile, unstable, and hollow in a socio-ethical perspective.
+
+[![Image generated in NotebookLM](picture-2.jpg){fig-alt="Drawing of a pyramid whose blue glass tip catches the light. Text: Who exactly is the investment for? Without structural reforms focused on inclusion, capital inflows risk reinforcing elite capture."}](picture-2.jpg)
+
+------------------------------------------------------------------------
+
+## Cautious optimism meets structural scepticism in the area of debt and growth forecasts
+
+A projected growth of 2.4 % in 2026, falling debt levels, improved borrowing costs. These are real data points. In an abstract sense, they suggest Greece might be on the verge of freeing itself from the worst of the post-2008 / post-crisis hangover.
+
+But still the structural risks linger. The demographics of a shrinking and ageing population, anaemic productivity growth, fragile labour market, lack of broad-based investment, continuing reliance on public sector reforms and on EU structural finding. All these remain unresolved. The AMR implicitly cautions that debt reduction and optimistic debt/GDP forecasts are fragile unless structural reforms are deepened and social vulnerabilities addressed.
+
+------------------------------------------------------------------------
+
+## The political backdrop. Why the Pierrakakis FT article may be more than just that
+
+We might read this article not just as a another "Success story" narrative, but as a strategic bid. It was just announced today that Pierrakakis is running as a contender for the prestigious position as chair of the Eurogroup. Framing Greece as a model of successful reform is a useful promotion of his candidature, and by extension of Nea Demokratia, with competence, European readiness, and responsible economic governance.
+
+In that light, the article feels more like a pre-emptive campaign move than a genuine and informative reflection. Which makes it all the more important to remain critical towards the shadows behind the gleaming numbers.
+
+------------------------------------------------------------------------
+
+## A Final Thought
+
+It is a fact that Greece’s macroeconomic revival is, to some extent, real. The debt levels look better, borrowing costs have dropped, bureaucratic digitalisation has removed some inefficiencies. But what the “success story” narrative omits is again and again the rising inequality, persistent social precarity, weak real-wage growth, demographic decline, and structural underinvestment in the part of economic activity that is being beneficial and noteable for the population as a whole.
+
+In short, the Pierrakakis story is not one of societal renewal, but a tale of financial housekeeping. Until growth becomes inclusive, until jobs become secure and wages decent, until inequality recedes, the Comeback story remains a glass-half-full seen from a government office in Athens or from Brussels. A compelling, but misleading narrative and a glass-half-empty for the many Greeks who still struggle to make ends meet.
+
+[![Image generated in NotebookLM](picture-3.jpg){fig-alt="Drawing of a globe with a skyline on top and struggling people below. The omissions listed are rising inequality, persistent social precarity, weak real-wage growth and structural underinvestment in people."}](picture-3.jpg)

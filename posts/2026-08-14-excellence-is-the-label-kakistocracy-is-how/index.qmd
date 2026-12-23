@@ -1,0 +1,65 @@
+---
+title: "Excellence Is the Label. Kakistocracy Is How You Get Incorporated."
+description: "An introduction to Katerina Mavridou's essay on Greece's manufactured self-image, and an imagination of what it looks like from inside one particular café in Athens."
+date: 2026-08-14
+categories: [Double Economy, Inequality, Sociology]
+series: [cafe-neon]
+place: [athens]
+image: opening.jpg
+image-alt: "Painting of a small coffee house with blue shutters and people standing outside."
+linkedin: "https://www.linkedin.com/pulse/excellence-label-kakistocracy-how-you-get-mads-henrik-h%C3%B8jgaard-xynse/"
+---
+
+![Yiannis Tsarouchis. Small coffee house in Athens (Kafeneion Mavrokefalou). 1955 (Source: Bonham's)](opening.jpg){fig-alt="Painting of a small coffee house with blue shutters and people standing outside."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/excellence-label-kakistocracy-how-you-get-mads-henrik-h%C3%B8jgaard-xynse/) on 14 August 2026.
+:::
+
+*An introduction to Katerina Mavridou's essay on Greece's manufactured self-image, and an imagination of what it looks like from inside one particular café in Athens.*
+
+<https://www.tovima.com/opinions/greeces-manufactured-image/>
+
+Katerina Mavridou's essay "Greece’s Manufactured Image" in To Vima, published on 7 August 2026, starts from a distinction most people already sense but rarely see spelled out this plainly. A government presenting its record favourably is politics as usual. A government using communication to replace scrutiny with reassurance is something else. The rest of the essay is an anatomy of that second thing, built through a chain of ideas that gets sharper as it goes.
+
+The starting complaint is a familiar one. Greeks hear about growth and rising wages and experience neither. Income doesn't stretch to the end of the month no matter what the media headlines say. But Mavridou doesn't stop at the complaint. She follows it into language and discourse, arguing that ***excellence***, a word meant to signal merit, has been hollowed into a communications label, because the system's actual filter rewards party loyalty and personal connection over ability.
+
+Against that hollow excellence she sets another concept, and takes care to redefine it. ***Kakistocracy*** isn't simply rule by the incompetent, the way the word usually gets used. It's a system that favours mediocrity because mediocrity is safer for whoever is responsible for the promotion. An independent, capable person is a risk to the people above them. Someone whose entire career depends on staying inside the machinery of power is not. Mavridou names the actual test in one line: selection runs not on who can contribute the most, but on who can be ***incorporated*** most easily, absorbed into the existing structure without friction, without a fight, without anyone above them having to explain themselves. The word kakistocracy stops working as an insult at that point and starts working as a mechanism, an actual account of why competence keeps losing to compliance.
+
+The same logic explains her figure of the political chameleon, someone who crosses party lines without ever quite accounting for or explaining why, and it feeds into a double exile. On one hand people who leave Greece because they can't get a fair hearing or meritocracy for their work, on the other people who choose to stay but live a quieter version of the same exclusion. Clientelism, in the account of the article, isn't only imposed from above. It's reproduced in small transactions, a favour here, a connection there, until citizens become both the system's victims and its minor participants in keeping it running.
+
+Mavridou backs the diagnosis with two external indicators rather than leaving it as impression, citing the 2026 RSF Press Freedom Index, where Greece sits near the bottom of the European Union, and the World Justice Project's 2025 Rule of Law Index, which ranks the country 48th of 143 globally and 29th of 31 in its regional comparison group, with a specific decline recorded on the indicators for judicial independence from the executive.
+
+And then the essay ends without a clear answer to the question it spends its whole length building toward, and it doesn't let the reader resolve it too easily either. ***Is responsibility held by a political system that controls the terms of entry and rewards conformity, or by the citizens who keep choosing the same people and tolerating the same practices?*** Mavridou doesn't pick a side. She redirects the question a level down, toward who actually gets to enter politics in the first place, and who decides that at the ballot box (or from staying home).
+
+That question, whether the fault sits with the system or with the people navigating it, is easier to argue about in the abstract than to see. For that, it helps to go somewhere smaller.
+
+Café NEON is a fictional café on a corner in the Athens neighborhood of Ambelokipi, built over the past year to make the Greek economy's headline numbers visible at the scale of a till, a pay slip, a phone call. It has three recurring figures: Nikos, the owner, a former mechanical engineer who now runs the place; Eleni, a biologist working the espresso machine while she decides whether to take a job in Hamburg; and Petros, an architect on a seasonal waiter's contract. The café has mostly been used to dramatise the country's Double Economy, the gap between the growth that shows up in the accounts and the wages that don't. If you have not yet visited Café NEON, you can start here:
+
+[https://www.linkedin.com/posts/mads-henrik-h%C3%B8jgaard_a-story-about-a-building-a-small-caf%C3%A9-business-activity-7480161261326929920-vP87](https://www.linkedin.com/posts/mads-henrik-h%C3%B8jgaard_a-story-about-a-building-a-small-caf%C3%A9-business-activity-7480161261326929920-vP87?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAEHYuUBxVz67KkVF2LOkcrkjobNv0dK6J8)
+
+Mavridou's essay in To Vima is about a different gap, a more political one, between what gets said and what gets decided. It's still the same café. Here is what her argument looks like from behind the counter:
+
+## Café Neon, Incorporated
+
+The neon sign switches on before the streetlights do. Above the bar, the television has been playing since five, low enough that nobody has to listen and nobody has to be seen not listening. A minister is explaining in the morning news, for the second time this month, that the recovery is real and broadening. He uses the word *excellence* twice in the same sentence. Nobody at Café Neon looks up.
+
+Nikos wipes the same four centimetres of counter he has wiped for twenty minutes. Above the door, the bronze plaque still reads *Investment Grade, All Agencies.* He had it polished for the anniversary. The café itself has been incorporated for three years now, papers filed, a tax number issued, a real and ratable thing in a way his old workshop, cash-only and unregistered half the time, never quite managed to be. He knows, better than most of the people who notice the plaque on their way in, the difference between something certified and something true. He spent eleven years machining parts to a tolerance of a tenth of a millimetre. A part either fit or it did not. Nobody wrote a statement about it either way.
+
+The outdoor seating permit came through in eleven days, quickly enough that Nikos still isn't entirely sure whom to thank, only that his cousin's husband sits two desks from the right signature. Across the square, the shoe repair shop has been waiting since March. Nobody at either counter would call it corruption. Everybody know this is how things work.
+
+The candidate comes in around seven, the way he does most weeks this close to an election, shaking hands he has shaken before when he was with another party. Three governments ago he stood on a very different platform. Nobody in the café brings this up, and he doesn't either. He orders a metrios, tells Nikos how the square has never looked better, and asks, in the same warm breath, whether that transfer at the tax office ever came through, the one somebody mentioned to him last month. He can make a call. He is always able to make a call. That thing about the call, more than any position he has held, is the one he has actually kept.
+
+Petros carries out three coffees and doesn't join the conversation. He applied in the spring for a position reviewing municipal building permits, the kind of work his degree as an architect was actually for. He didn't get it. The man who did had never drawn a section in his life, but he had gone to school with someone's nephew, and in eleven years of party meetings he had never once said anything anyone could hold against him later. Petros doesn't think of this as corruption exactly. He thinks of it as a kind of incorporation, not who could do the work, but who could be folded into the room without anyone having to make space.
+
+Eleni still has the email with the job offer from Hamburg open on her phone, three weeks old now, unanswered. She has stopped mentioning it to Nikos, who told her to go the last time she raised it and hasn't offered an opinion since, as though saying it once used up his right to one. At table four, the old pensioner Yannis, who has lived on this square for sixty-one years and has never once missed a vote, finished his coffee ten minutes ago and hasn't said a word since the minister came on the television screen. He isn't going anywhere. He isn't sure if anyone would notice if he did.
+
+On the television, a ranking is now shown, Greece somewhere on a list of other countries, up two places from last year and still last among its neighbours. Nobody cares to read it before it changes again. The visiting professor, when he comes through in the autumn, has a line ready for the money: *still moving, still not arriving.* Nobody has found the matching line yet for this, the distance between what gets said on the screen and what gets decided at the corner, between whose cousin knows whose signature and who is able to make a call.
+
+Someone at table four finally asks Yannis who he's voting for. He says the country gets the politicians it deserves, the way people say a thing when they want to close a conversation rather than open one. Nikos, wiping the counter, isn't sure this is true, and isn't sure it's false either. He knows exactly what it looks like when a part fits and what it looks like when it's been forced to. He's no longer certain the country runs on people who can tell the difference, or that it was ever built to ask them to.
+
+The till rings. Someone has ordered another coffee. Behind the glass, the neon sign keeps the street a little brighter than it would otherwise be, whether or not anyone outside believes what it's advertising.
+
+![Yiannis Tsarouchis. Le café de Mavrokefalos. 1971 (Source: Bonham's)](picture-1.jpg){fig-alt="Painting of a cafe front with dark windows, with groups of people talking in the sun."}
+
+**A note on AI use.** Both the introduction and the Café Neon chapter were drafted through dialogue with Antropic's Claude, v. Opus5. The statistical claims cited, including the press freedom and rule of law rankings, were both manually checked against the original index sources during that process. The Café Neon chapter is fiction and allegory, extending a device I have developed separately over many months. It is not a factual account. Subsequently I have thoroughly read through and manually edited the full piece, including headlines and specific wording, across several rounds of revision, and I take full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it.
