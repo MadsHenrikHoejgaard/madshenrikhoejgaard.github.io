@@ -33,6 +33,10 @@ const FIGURES = {
   "self-employment, poorer half, 2014":   26.4,
   "self-employment, poorer half, 2024":   17.4,
 
+  // Shares of all LABOUR INCOME (wages and self-employment together).
+  "labour, richest tenth, 2014": 30.5,
+  "labour, richest tenth, 2024": 30.1,
+
   // Everything else.
   "unemployment, 2014": 26.5,
   "unemployment, 2024": 10.1,

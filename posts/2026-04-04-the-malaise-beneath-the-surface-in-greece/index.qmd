@@ -213,7 +213,7 @@ GSEE: Γενική Συνομοσπονδία Εργατών Ελλάδας (Gen
 
 HRW: Human Rights Watch. Referenced for its reports on rule-of-law failings, media freedom, and the Predatorgate convictions.
 
-KKE: Κομμουνιστικό Κόμμα Ελλάδας (Communist Party of Greece). Appears in the polling data on slide 13.
+KKE: Κομμουνιστικό Κόμμα Ελλάδας (Communist Party of Greece). Appears in the polling data.
 
 ND: Nea Demokratia (Νέα Δημοκρατία). The governing center-right party led by PM Mitsotakis.
 

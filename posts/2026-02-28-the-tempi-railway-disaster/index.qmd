@@ -272,7 +272,7 @@ The following list of the fifty-seven victims is compiled from Greek-language ne
 
 The article aims to provide an overview and a thorough status on the three-years-day of the Tempi Railway disaster.
 
-I generated the data and the information for my own use, and I used articles, images and personal notes from my archives and have been using Anthopic's Claude to brainstorm and synthesise the material.
+I generated the data and the information for my own use, and I used articles, images and personal notes from my archives and have been using Anthropic's Claude to brainstorm and synthesise the material.
 
 The images for illustration art partly my own, partly taken from mainstream media like Balkan Insight, Kathimerini, To Vima and Guardian.
 

@@ -214,4 +214,4 @@ Alamy (2008) 'Athens Christmas tree, seen on fire in central Syntagma Square, Mo
 
 ## Declaration on the use of AI
 
-As a part of the process of brainstorming and research for the article, Anthopic Claude Sonnet 4.5 has been used. Google NotebookLM for quality assessments and for illustrations. Text by me.
+As a part of the process of brainstorming and research for the article, Anthropic Claude Sonnet 4.5 has been used. Google NotebookLM for quality assessments and for illustrations. Text by me.
