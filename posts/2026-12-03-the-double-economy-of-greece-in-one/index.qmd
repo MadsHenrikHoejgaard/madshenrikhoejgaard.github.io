@@ -1,0 +1,112 @@
+---
+title: "The Double Economy of Greece in one day - Luxembourg and Patision"
+description: "A Success Story told in Luxembourg and London - A Story of Coping in Athens"
+date: 2026-12-03
+categories: [Double Economy]
+series: [double-economy]
+place: [athens]
+image: opening.png
+image-alt: "Drawing: a speaker shows a falling curve to a full hall in Luxembourg, beside an Athens apartment block with people on the balconies. 1 December 2026."
+linkedin: "https://www.linkedin.com/pulse/double-economy-greece-one-day-luxembourg-patision-h%C3%B8jgaard-zn5of/"
+---
+
+![](opening.png){fig-alt="Drawing: a speaker shows a falling curve to a full hall in Luxembourg, beside an Athens apartment block with people on the balconies. 1 December 2026."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/double-economy-greece-one-day-luxembourg-patision-h%C3%B8jgaard-zn5of/) on 3 December 2026.
+:::
+
+## One day, two pictures
+
+On 1 December 2026 Greece was described twice. In the morning, finance minister Kyriakos Pierrakakis told the OT Forum in Athens that Greece is gradually becoming an international financial centre, and told Bloomberg TV that it will repay another €5.1 billion of loans early within 2027. In the evening, as President of the Eurogroup, he presented Greece to financial institutions at the European Stability Mechanism in Luxembourg as an example for Europe. Between those appearances, To Vima published five households describing how they will get through the winter.
+
+Both descriptions are accurate. That is what I have for some time named the Double Economy, a country in which the indicators that measure the state and its standing with investors improve while those that measure household living standards barely move, and gains in the first do not carry over into the second. The first set describes the rated economy of debt ratios, bond demand and investor confidence. The second describes the wage economy of pay, prices and household budgets.
+
+The question here is not which picture is right. It is what lies between them. The gap has two dimensions. It is practical, because the policies that produce the first picture barely reach the second. And it is discursive, because the language of the first picture has almost no words for the people in the second.
+
+![The two pictures of the Double Economy](picture-1.png){fig-alt="Drawing: the rated economy, where a tall stack of ordered bonds stands beside the small amount offered, and the wage economy, where the real wage bars for 2019 and 2025 are equally high."}
+
+## The first picture: the rated economy
+
+The Luxembourg speech tells the recovery as a story of credibility. Greece grows faster than the euro area. Public debt is projected to fall from around 136% of GDP this year to around 110% by 2030. In January a €4 billion bond drew €49 billion in orders, and more than 90% went to international investors. The minister's conclusion is that investor perceptions have changed, and that credible policies, sustained reforms and collective determination can change an economy's prospects. Europe, he says, can learn from this.
+
+The morning's message in Athens and on Bloomberg extends the same logic. Greece should become a financial centre, and hedge funds and their professionals should move there from London. The instrument is tax certainty. Since June, qualifying fund professionals who relocate pay 5% on bonuses and carried interest instead of 15%. Since 2019, under the so-called non-dom regime, wealthy newcomers have been able to pay a flat €100,000 a year on all their foreign income. Rokos and Millennium are among the funds now coming. The minister calls this attracting talent.
+
+This picture is real. Falling debt reduces exposure to the next crisis. Investor confidence lowers the cost of borrowing. Funds that bring real operations can hire Greek staff.
+
+## The second picture: the wage economy
+
+The five households in To Vima describe a different economy. A law student from Chania works weekend nights serving tables to afford Athens. A mother of two teenagers writes down every expense, down to a €2 coffee, and heats with the air conditioner because her building's central heating is off. A couple with four small children both work, spend at least €1,000 a month on food, and have had no working central heating for two or three years. Parents of two students have switched to pulses and store brands. A pensioner says his pension no longer covers the basics.
+
+These are not the poorest households. One owns her home, one lives rent-free, and none of them mentions rent. Yet all of them are cutting back. The national figures point the same way. In 2025, 87.1% of people in Greece reported some difficulty making ends meet, the highest share in the EU. The average real wage was only 0.3% higher in 2025 than in 2019.
+
+The households' answer is to cope. They count, cut, ration heat, work more and rely on family. Apart from a student canteen and a discounted electricity tariff for large families, the state does not appear in the stories they tell.
+
+## The practical void
+
+![](picture-2.png){fig-alt="Drawing: the state's accounts, a large screen with a falling curve, beside the household's accounts, a person with papers at a kitchen table. Between them, the words the practical void."}
+
+Put the minister's levers next to the household accounts. Early debt repayment, investment programmes, cheaper electricity by 2029, more fiscal room from Brussels, funds drawn from London, and growth whose dividend may eventually reach those who need it most. Each may be good a policy in its own right. None of them acts on a household budget this winter. They work on the state's balance sheet and on investor expectations, and whatever they do for households may come later and indirectly.
+
+The result is an asymmetry in what each side receives. Mobile capital is met by certainty, in the form of fixed rates set in law for years. Households receive relief, in the form of a higher heating allowance and a temporary fuel subsidy. These measures are small and short-lived, and none of the five households in To Vima mentions them. The state's most confident policies work where households cannot see them. The part of policy that reaches households is the weakest part.
+
+The public balance sheet has been repaired faster than any other in the euro area. The household balance sheet has not been repaired. That is the practical void.
+
+## The discursive void
+
+![](picture-3.png){fig-alt="Drawing: talent, with a plane and an open door with a carpet, beside cost of living, with a waiter in a cafe. Between them, the words the discursive void."}
+
+The second gap is in language. On the same day, the 1 December, the people of Greece changed shape and was described differently depending on the audience.
+
+In Luxembourg they appear as "human capital", as "demographic pressures", and as households holding €10 trillion in bank deposits that should be channelled into investment. Wages, prices, rents and jobs do not appear in the speech. The Greeks who carried a decade of adjustment appear only as "collective determination". The speech ends by calling Europe's task "a shared responsibility", shared between policymakers and the financial community.
+
+In Athens the minister does speak about citizens, but as consumers facing the price at the pump. Pay comes up once, as a concession. The minimum wage may have risen by more than 40% since 2019, he says, but the cost of living is still there. The remedy he offers is growth and cheaper electricity, wages are never mentioned. In the Bloomberg interview the people under discussion are talent, meaning fund professionals who can choose where to live.
+
+Only in To Vima's feature do people have names and speak for themselves, and their language does not resemble that of the finance minsiter. He speaks in percentage points of GDP, investor perceptions and capital flows. They speak in euros per kilo, hours worked and how warm the flat is. Neither language is false. On 1 December the two met only once, in the minister's remark at the OT Forum in Athens that the minimum wage may have risen by more than 40% since 2019, but the cost of living is still there. That is the one moment his language acknowledges theirs.
+
+The word "talent" shows the gap most clearly. The fund manager in London is talent, and his needs are anticipated before he arrives. The law student working nights to stay in Athens is, in the same vocabulary, a household facing the cost of living, and he is expected to cope.
+
+## Housing: where the two pictures touch
+
+![](picture-4.png){fig-alt="Drawing: part of the offer, a new building by the sea, beside not part of the speech, an old apartment block with a sign for rent."}
+
+Housing is where the two sides come closest. This text makes no claim about whether, or how far, policy aimed at the top of the market feeds into what ordinary residents pay for housing.
+
+The connection it draws lies in the design of policy. When the minister's adviser met around 30 London funds in September, Greek officials discussed where executives and their families could live and which international schools their children could attend. Housing was part of the offer. The wealthy newcomers already here buy at the top of the market. Among buyers using the non-dom regime, the flat €100,000 tax on foreign income described above, every purchase recorded by one leading agency cost more than €2.3 million, mostly on the Athens Riviera, where villas are giving way to luxury apartment blocks.
+
+At the same time, 26.4% of people in Greece spend more than 40% of their disposable income on housing. That is the highest rate in Europe and more than three times the EU average. In the minister's three appearances on 1 December, as reported, housing is not mentioned.
+
+Housing is part of the offer in one picture and absent from the other. Officials discuss where the arriving fund manager will live. The tenant's rent is not part of the speech.
+
+## The contradiction
+
+The two pictures do not clash because one of them is false. They clash because both are true at the same time, and the policies and language that produce the first do not reach the second.
+
+This is the contradiction at the centre of the Double Economy. The more successfully Greece is presented as a place for capital, the more visible it becomes that the same success has not reached the people who carried the cost of getting there. The state offers certainty to those who can come and go, and asks those who cannot to cope.
+
+The government's story is credible in Luxembourg and in London. The harder test is whether it can be told at a kitchen table in Athens without sounding like a description of another country. On the evidence of 1 December, it cannot.
+
+## Sources
+
+The Double Economy is the author's own framework.
+
+- Kyriakos Pierrakakis, [speech by the President of the Eurogroup at the European Stability Mechanism](https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/), Luxembourg, Council of the EU, 1 December 2026
+- To Vima, [report from the OT Forum](https://www.tovima.gr/2026/12/01/finance/ot-forum-pierrakakis-i-ellada-ginetai-stadiaka-diethnes-xrimatopistotiko-kentro/), 1 December 2026
+- To Vima, [report of the Bloomberg TV interview](https://www.tovima.gr/2026/12/01/finance/pierrakakis-sto-bloomberg-i-ellada-tha-apoplirosei-proora-daneia-51-dis-entos-tou-2027/), 1 December 2026; the remark on talent via [bankingnews.gr](http://bankingnews.gr/), same day
+- Elena Fyntanidou, [«Ακρίβεια: Πώς θα βγει ο δύσκολος χειμώνας;»](https://www.tovima.gr/print/society/pos-tha-vgei-lfo-dyskolos-xeimonas-lf/), To Vima, 1 December 2026
+- PwC Greece, [Tax Flash on Law 5313/2026](https://www.pwc.com/gr/en/newsletters/tax-index/tax-flash-law-5313-2026.html), June 2026 (the 5% rate)
+- iefimerida, [British millionaires flock to Athenian Riviera](https://www.iefimerida.gr/english/british-millionaires-flock-athenian-riviera-tax-regime-fuels-luxury-property-boom) (the €100,000 non-dom tax; Greece Sotheby's International Realty purchase data)
+- iefimerida, [Millennium confirms Athens office](https://www.iefimerida.gr/english/hedge-fund-giant-millennium-confirms-athens-office-capping-greeces-wall-street-courtship); Protothema, [FT: Greece is “wooing” hedge funds](https://en.protothema.gr/2026/09/09/financial-times-greece-is-wooing-hedge-funds-the-incentive-and-chris-rokos-tax-residency-move/), 9 September 2026
+- Thanasis Koukakis, [Greece courts 30 London funds](https://www.dnews.gr/eidhseis/news-in-english/612401/greece-courts-30-london-funds-with-5-carried-interest-tax-rate), [dnews.gr](http://dnews.gr/), 25 September 2026 (housing and schools in the pitch)
+- Financial Times via To Vima, [The super-rich are moving to Athens](https://www.tovima.com/financial-times/the-super-rich-are-moving-to-athens-what-does-that-mean-for-everyone-else/) (the Riviera's villas)
+- Euronews, [housing cost overburden in Europe](https://euronews.com/2026/10/31/where-in-europe-do-households-spend-more-than-40-of-their-income-on-housing), 31 October 2026 (Eurostat, 2025)
+- Greek Reporter, [Nearly 90% in Greece struggle to make ends meet](https://greekreporter.com/2026/09/18/greece-struggle-make-ends-meet-eurostat/), 18 September 2026 (Eurostat, 2025)
+- To Vima, [Greece targets 950 euro minimum wage for 2027](https://www.tovima.com/society/greece-targets-950-euro-minimum-wage-for-2027/) (real wages 2019–2025)
+- Heating allowance raised by 30% for 2026–2027: Ministry of National Economy and Finance, [announcement of 14 October 2026](https://www.forin.gr/articles/article/92720/upourgeio-oikonomikwn-ekseidikeush-twn-metrwn-gia-to-petrelaio-kai-to-epidoma-thermanshs); [ministerial decision Α.1230/2026](https://www.taxheaven.gr/circulars/55750/a-1230-2026), ΦΕΚ Β' 6569, 30 October 2026
+- Heating oil subsidy until 30 November: [ministerial decision 187400 ΕΞ/2026](https://www.taxheaven.gr/circulars/55928/187400-ex-14-11-2026), ΦΕΚ Β' 6830, 15 November 2026
+- Electricity target: [skai.gr](http://skai.gr/), [Pierrakakis on a 30% cut through investment rather than subsidies](https://www.skai.gr/news/finance/pierrakakis-15-dis-gia-mme-kai-stoxos-meiosis-30-sto-reyma); Protothema, [the plan for a gradual 30% cut by 2029](https://en.protothema.gr/2026/09/08/the-six-pillars-behind-the-gradual-30-cut-in-electricity-prices-by-2029-measures-detailed-live-at-the-environment-ministry/), 8 September 2026
+- Debt reduction compared with the euro area: Alpha Bank analysis via OT, [Greece leads eurozone in fastest debt reduction](https://www.ot.gr/2026/04/30/english-edition/greece-leads-eurozone-in-fastest-debt-reduction), 30 April 2026; Greek Reporter, [Eurostat figures on Greece's debt ratio](https://greekreporter.com/2026/10/22/greece-debt-ratio-eu-largest-annual-drop-2026/), 22 October 2026
+
+## A note on AI use
+
+The article and was drafted through a manually made outline and subsequent dialogue and reiterations with Claude Opus 5.5. The author has read through and manually edited the full piece across numerous rounds of revision, and takes full responsibility for the accuracy and content of the published text, regardless of the tools used to draft it. The sources used for the analysis are disclosed in full.

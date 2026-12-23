@@ -4,7 +4,7 @@ description: "The occupation and its unsettled accounts."
 listing:
   id: series
   contents:
-    - ../external.yml
+    - ../_data/external-list.yml
     - "../posts/*/index.qmd"
   include:
     series: "memory"

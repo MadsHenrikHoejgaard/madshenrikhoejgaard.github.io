@@ -1,0 +1,162 @@
+---
+title: "Greece's War on Its Own Watchdogs: The Criminalisation of Humanitarian Defenders at Europe's Border - The Olsen and Dimitras NGO cases"
+description: "Migration and refugees: Greece's war on its own watchdogs"
+date: 2026-03-19
+categories: [Migration]
+series: [accountability]
+image: opening.jpg
+image-alt: "A man reaches out his hand to an exhausted refugee crawling out of the waves onto a stony beach on Lesbos."
+linkedin: "https://www.linkedin.com/pulse/greeces-war-its-own-watchdogs-criminalisation-europes-h%C3%B8jgaard-khsee/"
+---
+
+![A local man helps a Syrian refugee as he swims exhausted at a beach on the Greek island of Lesbos September 2015. Photo by Yiannis Behrakis/REUTERS](opening.jpg){fig-alt="A man reaches out his hand to an exhausted refugee crawling out of the waves onto a stony beach on Lesbos."}
+
+::: {.also-at}
+First published [on LinkedIn](https://www.linkedin.com/pulse/greeces-war-its-own-watchdogs-criminalisation-europes-h%C3%B8jgaard-khsee/) on 19 March 2026.
+:::
+
+## Greece's war on its own watchdogs
+
+On 16 March 2026, Norwegian police arrested Tommy Olsen, a former nursery teacher turned refugee rights monitor, at his home in Tromsø, executing a European Arrest Warrant issued by Greece. His alleged crime: emailing Greek authorities the names and locations of eight asylum seekers who had arrived on the island of Kos in July 2021, so they could access legal asylum procedures. Together with Panayote Dimitras, the veteran Greek human rights defender who co-founded Greek Helsinki Monitor over three decades ago, Olsen faces charges of forming a criminal organisation and facilitating illegal entry under Greek Law 4251/2014, carrying up to 20 years in prison. These prosecutions are not aberrations. They represent the sharpest edge of a systematic, escalating campaign by the Greek state to criminalise the very people who document its abuses at Europe's most lethal maritime border, a campaign that has already silenced most independent monitoring in the Aegean and now, for the first time, deploys the European Arrest Warrant as a weapon against humanitarian defenders.
+
+### What Olsen and Dimitras actually did
+
+The facts underlying the criminal case are almost farcically thin. In July and August 2021, small groups of asylum seekers arrived near the Greek islands of Kos and Farmakonisi. Tommy Olsen, operating from Norway through his NGO Aegean Boat Report, and Panayote Dimitras, through Greek Helsinki Monitor (GHM), contacted Greek authorities, the Hellenic Police, the Hellenic Coast Guard, the Greek migration ministry, UNHCR Greece, and the Greek Ombudsman, providing the migrants' names, nationalities, and GPS coordinates so they could register asylum claims. This is precisely what international refugee law requires. That people reaching a state's territory be given access to asylum procedures. Greek prosecutors recast this routine act of legal notification as the operational core of a transnational smuggling ring.
+
+The Kos Public Prosecutor's Office opened its investigation in December 2022, pressing felony charges against both men for "forming or joining for profit and by profession a criminal organisation with the purpose of facilitating the entry and stay of third country nationals."
+
+Olsen's name appears only twice in the several-hundred-page case file, once in a text message exchange with refugees on Kos, and once in a coast guard officer's assertion that he cooperated with smugglers. There is no allegation that Olsen or Dimitras received any financial benefit, arranged any boat crossings, or had any contact with actual smuggling networks. The "criminal organisation" in question is, functionally, a Norwegian-registered NGO and a Greek human rights monitor.
+
+The case escalated through a series of steps. A Greek national arrest warrant was issued for Olsen in May 2024. By December 2025, this had been converted into a European Arrest Warrant (EAW). On 11 February 2026, Norwegian police informed Olsen the EAW had been received. Five weeks later, they arrested him. The Nord-Troms and Senja District Court ruled the same day that the conditions for extradition under the EAW framework were met and ordered Olsen held in custody for one week. The Norwegian prosecutor explained the logic: under the EAW system, Norway should not question foreign authorities but respect their own judicial systems. Olsen's defence attorney Brynjulf Risnes announced an appeal, but acknowledged that the European arrest system is quite strict. As of 18 March 2026, Olsen remains detained in Norway while his appeal is pending.
+
+Dimitras's situation is equally disturbing. Since January 2023, the Kos Judicial Council has imposed severe preventive measures: a ban on leaving Greece, fortnightly police reporting obligations, €10,000 bail, and, initially, a ban on carrying out any Greek Helsinki Monitor activities, including communicating with "irregularly entering foreigners." The GHM activity ban was subsequently lifted, but the travel ban and reporting obligations remain in force. In a separate proceeding, the Anti-Money Laundering Authority froze Dimitras's personal bank account in May 2023, based on an investigation into donations to the non-profit managing GHM. The freeze was renewed in February 2024 and reportedly still in effect. For a man in his seventies who has spent his career defending minority rights, Roma rights, and refugee protections, the message sent is unmistakable, that a continuation of this work is entirely at your peril.
+
+### The ERCI acquittal proved the point, but then Greece doubled down
+
+The Olsen-Dimitras prosecution does not exist in isolation. It is the latest iteration of a pattern that the European Parliament has called the largest case of criminalisation of solidarity in Europe. A description applied to the prosecution of 24 humanitarian workers affiliated with the Emergency Response Centre International (ERCI) on the island of Lesbos.
+
+ERCI was a registered Greek NGO that operated from 2016 to 2018 in cooperation with Frontex and Greek border authorities. Its volunteers ran a medical centre in the Moria refugee camp and conducted search-and-rescue operations, helping over 1,000 people reach safety. In August 2018, Greek police arrested ERCI volunteers Sarah Mardini and Seán Binder at Lesbos airport. They and 22 others were charged with people smuggling, espionage, money laundering, fraud, and membership of a criminal organisation. The espionage charge rested on monitoring open marine VHF channels, a standard practice in any search-and-rescue operation. The allegations of money laundering effectively redefined lawful fundraising activities as criminal conduct.. Potential sentences reached 25 years.
+
+The case dragged on for 2,889 days, nearly eight years. Mardini spent time in Athens' high-security Korydallos Prison, including solitary confinement. Binder later reflected on having spent seven years in limbo, hoping to have had a career and savings by now. Procedural failures delayed the trial repeatedly, and the prosecution initially filed in the wrong court. When misdemeanour charges were finally heard in January 2023, the court threw out espionage charges against foreign defendants because prosecution documents had not been translated.
+
+On 15 January 2026, the Three-Member Felony Appeals Court of the Northern Aegean acquitted all 24 defendants of every felony charge. The presiding judge stated their aim was not to commit criminal acts but to provide humanitarian aid, adding that waiting to rescue a human life cannot be considered facilitation of illegal entry. Remarkably, the prosecutor himself recommended acquittal, finding no independent basis establishing the criminal liability of the defendants. The vindication was total, and at the same time totally hollow. ERCI had ceased operations in 2018, its members' lives sat on pause for the better part of a decade. The prosecution was, as ERCI's lawyer observed, an attempt by the authorities to criminalise humanitarian assistance so that all of these aid organisations would leave Lesbos. It worked.
+
+The timing of what followed underscores the strategic nature of Greece's approach. Just three weeks after the ERCI acquittal, on 5 February 2026, the Greek parliament passed Law 5275/2026, which made membership of a registered migration NGO an aggravating factor in smuggling cases, elevating charges from misdemeanour to felony. The law imposes a minimum of 10 years' imprisonment and a €50,000 fine for NGO-affiliated individuals convicted of facilitating entry. It also empowers the Migration Minister to de-register any organisation if even one member is accused, not convicted, of a facilitation offence. Six weeks after the ERCI defendants were cleared, Olsen was arrested. The pattern is not subtle: when the courts refuse to convict, the legislature rewrites the rules.
+
+### A broader pattern of targeting those who document pushbacks
+
+The ERCI case and the Olsen-Dimitras prosecution exists within a wider ecosystem of state action against civil society. Mare Liberum, the Berlin-based maritime monitoring organisation, had its ship searched by the Greek Coast Guard in September 2020 and all crew members detained for eight hours with electronic devices confiscated. Twenty-one individuals from four NGOs, Mare Liberum, FFM, Sea Watch, and Josoor, were placed under criminal investigation on charges including espionage and criminal organisation membership. Mare Liberum dissolved on 1 May 2023, citing sabotage, obstruction, and repression. During its operations, it had documented 321 pushback incidents involving nearly 10,000 people in a single year.
+
+The cases extend beyond organisations to individuals. In 2016, three Spanish firefighters and two Danish citizens were arrested on Lesbos for attempting to locate a boat in distress, charged with facilitating human trafficking and facing 10 years. All were acquitted in 2018. Human rights lawyer Dimitris Choulis on Samos faced surveillance and prosecution; all charges were dismissed. The Dutch Journalist Ingeborg Beugel was charged with facilitating the illegal stay of a third-country national for hosting an Afghan refugee, finally being acquitted in the end of 2025. Three Syrian survivors of a shipwreck that killed 18 people near Paros received combined sentences of 439 years, life imprisonment for each death, for facilitating unauthorised entry. According to the Platform for International Cooperation on Undocumented Migrants (PICUM), 62 individuals were criminalised in Greece alone in 2024 for acts of solidarity toward migrants, the highest figure in Europe.
+
+The common thread running through these cases is the instrumentalisation of Greek Law 4251/2014. The Migration and Social Integration Code criminalises facilitation of irregular entry without requiring proof of financial or material benefit. This puts Greek law in direct tension with the UN Protocol against the Smuggling of Migrants, which explicitly defines smuggling as requiring financial or other material benefit and whose interpretive notes state that the protocol does not cover non-governmental or religious groups who support migrants for humanitarian reasons. Greece's narrow humanitarian exemption covers only assistance to migrants in distress at sea, any aid on land falls outside its scope. The EU Facilitation Directive (2002/90/EC) compounds the problem by making its humanitarian exemption optional, and Greece has opted to apply it in the most restrictive way possible.
+
+### The Olsen case escalates the playbook
+
+What distinguishes the Olsen-Dimitras prosecution from its predecessors is not the legal basis, as the same anti-smuggling provisions have been weaponised for years, but the tactical escalation.
+
+The deployment of a European Arrest Warrant against a humanitarian worker appears to be unprecedented. Multiple international organisations, Front Line Defenders, Amnesty International and others, have described it as such. Previous cases (ERCI, Mare Liberum, the Spanish firefighters) involved individuals who were physically present in Greece. Olsen is a Norwegian citizen who has never been based in Greece. The EAW mechanism, designed for cross-border criminal enforcement against serious offenders, is being used to reach someone operating a monitoring NGO from his home in northern Norway. As Olsen's Greek lawyer noted, if Olsen goes to Brussels he would be arrested and face the same procedure in Belgium. The warrant effectively restricts Olsen's freedom of movement throughout the entire EU and EAW-participating states, a de facto international restraining order against a human rights defender.
+
+The targeting of Dimitras is equally significant, though for different reasons. This is not a case of a young volunteer who stumbled into a legal nightmare. Dimitras is one of Greece's most prominent human rights figures, with over 30 years of documented work. His prosecution functions as a signal. If the state will pursue its most established defender, no one is safe. The decade-long pattern of judicial harassment against him, including at least four separate SLAPP-style criminal complaints brought by public officials he reported for racist speech, reinforces the message. FIDH President Alice Mogwe has called the systematic harassment of human rights defenders, and particularly of defenders of the rights of minorities and migrants in Greece, simply indefensible.
+
+The February 2026 migration law adds a legislative dimension that prior cases lacked. By making NGO membership itself an aggravating factor, Greece has moved from prosecuting individuals for specific alleged acts to creating a framework in which the very existence of a migration-focused NGO increases its members' criminal liability. Five UN experts, led by Special Rapporteur Mary Lawlor, condemned the law as creating de jure discrimination against aid workers and warned that its ambiguity is likely to generate a chilling effect on humanitarian actors. Fifty-six Greek and international civil society organisations issued a joint statement calling the amendments intended to intimidate.
+
+### The shrinking of independent observation in the Aegean
+
+The prosecutions have achieved their practical objective. The UN Office of the High Commissioner for Human Rights confirmed in January 2023 that there are currently no civil search and rescue organisations operating in Greece. Before the ERCI prosecution, thousands of volunteers operated on Lesbos; afterwards, a few dozen remained. Mare Liberum is dissolved. Aegean Boat Report's founder is in Norwegian custody. Greek Helsinki Monitor's director cannot leave Greece. Human Rights Watch reported in January 2026 that search and rescue groups have closed their operations in the Aegean Sea, and that scores of people have drowned, including a seven-year-old girl whose body was recovered on 8 January.
+
+The NGO registration framework introduced in 2020 has reinforced the squeeze through bureaucratic means. Joint Ministerial Decision 3063/2020 requires migration-related NGOs to register with the Ministry of Migration and Asylum, submit extensive documentation including certified auditor reports, and individually register all members and volunteers with detailed personal information. The Migration Minister retains unfettered discretion to deny registration. Only 18 of approximately 40 previously operational NGOs received authorisation to enter migrant facilities. Refugee Support Aegean had its registration rejected. The Greek Ombudsman found that the rejection violated national, EU, and international law, but the decision stood. The Council of Europe's Expert Council on NGO Law found the framework incompatible with European standards. ECRE called it in clear violation of international law. Critically, the framework applies exclusively to migration-related NGOs, not to organisations working with other vulnerable populations, confirming its targeted nature.
+
+The consequences for accountability are measurable. Between January 2020 and July 2024, Aegean Boat Report documented 3,109 pushbacks involving 84,972 people. In January 2025, the European Court of Human Rights unanimously confirmed Greece's systematic practice of pushbacks in the cases of A.R.E. v. Greece and G.R.J. v. Greece, finding violations of Article 3 (prohibition of torture), Article 5 (right to liberty), and Article 13 (right to effective remedy). Frontex's own Fundamental Rights Officer, Jonas Grimheden, twice recommended suspending Frontex operations in Greece, describing coordinated, well-resourced, seemingly systematic collective expulsions. The recommendation was never implemented. The European Anti-Fraud Office OLAF investigation found three senior Frontex managers had deliberately concealed pushback incidents. In one documented case, a Frontex surveillance aircraft flew away from the scene of an alleged pushback to avoid witnessing it. Former Frontex chief Fabrice Leggeri resigned in April 2022 following the OLAF report; Greece subsequently awarded him a state decoration in January 2023, presented by Migration Minister Mitarachi.
+
+As journalist Franziska Grillmeier observed from the islands, everything has been pushed into a state of invisibility. We don't see what's happening. As a journalist there today, she would not be able to document a boat arrival without many questions asked.
+
+### SLAPPs and the instrumentalisation of Greece's legal system
+
+Beyond criminal prosecution, Greece has become one of Europe's most active environments for Strategic Lawsuits Against Public Participation (SLAPP). The Coalition Against SLAPPs in Europe (CASE) identified a particularly alarming number of lawsuits in Greece in its 2023 report. Grigoris Dimitriadis, the Prime Minister's nephew and former general secretary, filed five defamation lawsuits demanding €150,000–€250,000 each against outlets and journalists who reported on the Predator spyware scandal, earning him CASE's SLAPP Politician of the Year award in 2022. Energy companies have sued journalists, municipal councils, and even journalists' unions for critical reporting. Dimitras himself was ordered in January 2026 to pay €5,318 in damages for insult to an extreme-right leader about whom GHM had filed a racism complaint.
+
+The EU Anti-SLAPP Directive (2024/1069), adopted in April 2024, requires member states to enable early dismissal of manifestly unfounded claims in cross-border civil cases, impose costs on abusive claimants, and provide for dissuasive penalties. The transposition deadline is 7 May 2026. Greece's status is listed as "started" by the European Anti-SLAPP Monitor, but the Directive's critical limitation, that it covers only cross-border cases, while over 90% of SLAPPs are domestic, means that it will address only a fraction of Greece's problem. Human Rights Watch has urged Greece to extend protections to domestic and criminal proceedings.
+
+Greece's press freedom ranking compounds the picture. Reporters Without Borders placed Greece 89th globally in its 2025 index, the lowest in the EU for the fourth consecutive year, below Hungary and Qatar. The ranking reflects the unsolved 2021 murder of journalist Giorgos Karaivaz, surveillance of journalists by EYP (the national intelligence service) using Predator spyware, concentrated media ownership, and the pattern of legal harassment against reporters covering migration and corruption. Norway, by contrast, ranks first. The country being asked to extradite a human rights defender has the world's freest press; the country requesting extradition has the EU's least free.
+
+### The political architecture behind the crackdown
+
+The prosecutions do not occur in a political vacuum. Prime Minister Kyriakos Mitsotakis and his Nea Demokratia government, in power since July 2019 and re-elected in June 2023, have systematically hardened migration policy. In July 2025, Mitsotakis announced a "return or prison" policy for rejected asylum seekers. Migration Minister Thanos Plevris declared Greece would enforce Europe's strictest migration policy. A proposed bill would remove NGOs from the official registry if they legally challenge government migration policies. Government rhetoric has been consistently hostile. Former Migration Minister Mitarachi publicly accused Aegean Boat Report of facilitating illegal migratory flows and denounced pushback allegations as misinformation originating in Turkey. The deputy migration minister described NGOs as leeches.
+
+Mitsotakis has framed the EU's policy evolution as a vindication, stating in November 2025 that the EU has witnessed a gradual shift towards positions much closer to those Greece has consistently advocated. He is not entirely wrong. The New Pact on Migration and Asylum, adopted in May 2024 with a June 2026 application date, institutionalises many of the features that Greece has championed. Mandatory border procedures, expanded safe third country concepts, crisis regulations permitting derogations, and a framework for returns. The December 2025 revision expanded grounds for declaring asylum claims inadmissible. A first EU-wide list of safe countries of origin was adopted in February 2026. The concept of return hubs, offshore processing centres in non-EU countries, represents the most significant formalisation of border externalisation to date.
+
+Greece's approach finds parallels, and occasional competition, elsewhere in Europe. Italy's Piantedosi Decree (January 2023) requires NGO rescue ships to sail to distant designated ports after each rescue and bans multiple rescues per mission. Since February 2023, NGO ships have faced 29 detentions totalling 700 days in port. Hungary's "Stop Soros" law criminalised organising activities assisting asylum seekers until the EU Court of Justice struck it down in November 2021, whereupon Hungary replaced it with new vague provisions and a Sovereignty Protection Office to investigate foreign-funded NGOs. Malta charged three West African teenagers, known as the El Hiblu 3, with terrorism for allegedly protesting their return to Libya, a case still ongoing. France though provides a partial counterexample in that after olive farmer Cédric Herrou was repeatedly prosecuted for helping migrants cross from Italy, the Constitutional Council ruled in 2018 that the principle of fraternity protected humanitarian assistance, and all charges were eventually voided.
+
+The common thread is the use of anti-smuggling legislation against people with no connection to smuggling networks. But Greece stands out for the escalatory trajectory from domestic prosecution to European Arrest Warrants, from targeting young volunteers to targeting a decades-long human rights leader, and now from case-by-case prosecution to legislative frameworks that make NGO membership itself an aggravating factor in criminal proceedings.
+
+### The international response has been forceful, but largely ineffective
+
+The international response to the Greek crackdown has been extraordinary in breadth and remarkably limited in consequence. Amnesty International called Olsen's arrest appalling and demanded that Norway reject extradition, warning that he faces up to 18 months of pre-trial detention on baseless criminal charges. The FIDH/OMCT Observatory for the Protection of Human Rights Defenders has issued at least six urgent interventions since 2022 on the Dimitras and Olsen cases. UN Special Rapporteur Mary Lawlor found during her 2022 visit that humanitarian workers in Greece faced misuse of criminal law to a shocking degree and subsequently described Olsen as being targeted in what appears to be an arbitrary investigation criminalising his work.
+
+The European Parliament adopted a resolution in February 2024 raising grave concerns about very serious threats to democracy, the rule of law and fundamental rights in Greece, the first time it had formally castigated Greek democratic standards since the fall of the military junta. The resolution named Dimitras by name and called for lifting restrictions on NGOs and journalists. Council of Europe Commissioner for Human Rights Michael O'Flaherty, following a February 2025 visit, urged Greece to adopt a zero-tolerance approach to pushbacks and stressed the importance of an environment where civil society, media and human rights defenders can carry out their work free and unhindered. The European Court of Human Rights confirmed systematic pushbacks. Frontex's own Fundamental Rights Officer recommended suspending operations in Greece.
+
+None of this has changed the trajectory. The European Commission's Rule of Law reports have been criticised by a coalition of 14 organisations led by Human Rights Watch as presenting an overly positive account that starkly contrasts an alarming reality. No EU infringement proceedings have been launched specifically over the criminalisation of humanitarian workers. As MEP Tineke Strik has observed, the lack of action by the Commission has created this atmosphere of impunity. The global alliance of civil society organisations CIVICUS downgraded Greece's civic space rating from "narrowed" to "obstructed" in March 2023.
+
+The question now is whether Norway, ranked first in the world for press freedom and with a strong tradition of protecting human rights defenders, will serve as a more effective check than the EU institutions have been. Olsen's lawyers are appealing the district court's extradition ruling, with the case expected to move to the Court of Appeal and potentially the Norwegian Supreme Court. The EAW framework creates strong presumptions in favour of executing warrants, but Norwegian courts retain discretion to refuse in cases where the request is manifestly wrong. Amnesty International has argued that accepting extradition is tantamount to accepting that human rights work can be criminalised. The outcome may set a precedent for whether the EAW system, designed for genuine cross-border criminals, can be repurposed against civil society across the continent.
+
+### Final remarks
+
+The prosecution of Tommy Olsen and Panayote Dimitras is not merely another case in a long line of legal harassment. It marks a qualitative shift onto the first use of a European Arrest Warrant against a human rights defender for migration-related work, the first criminal targeting of a prominent Greek rights figure for alerting authorities to asylum seekers' presence, and the passage of legislation that explicitly turns NGO affiliation into a criminal liability multiplier. The ERCI acquittal in January 2026 demonstrated that these cases repeatedly collapse under judicial scrutiny, the presiding judge found the defendants' aim was humanitarian aid, not crime, and the prosecutor himself recommended acquittal. Yet the Greek state responded not with recalibration but with escalation: a new law, a new arrest warrant, a new arrest. The chilling effect is no longer a risk, but an accomplished fact. There are no civil search-and-rescue operations in the Greek Aegean. The primary independent monitor's founder is in custody. The leading Greek rights defender cannot leave the country. The pushbacks documented by these organisations continue, only now with fewer witnesses. What is being prosecuted in Kos is not smuggling. It is observation and bearing witness.
+
+### Abbreviations
+
+**ABR**: Aegean Boat Report
+
+**CASE**: Coalition Against SLAPPs in Europe
+
+**CJEU**: Court of Justice of the European Union
+
+**EAW**: European Arrest Warrant
+
+**ECCHR**: European Center for Constitutional and Human Rights
+
+**ECHR**: European Court of Human Rights
+
+**ECRE**: European Council on Refugees and Exiles
+
+**ERCI**: Emergency Response Centre International
+
+**EU**: European Union
+
+**EYP**: Elliniki Ypiresia Pliroforion (Greek National Intelligence Service)
+
+**FIDH**: Fédération internationale pour les droits humains (International Federation for Human Rights)
+
+**GHM**: Greek Helsinki Monitor
+
+**HRW**: Human Rights Watch
+
+**MEP**: Member of the European Parliament
+
+**NGO**: Non-governmental organisation
+
+**OHCHR**: Office of the UN High Commissioner for Human Rights
+
+**OLAF**: Office européen de lutte antifraude (European Anti-Fraud Office)
+
+**OMCT**: Organisation mondiale contre la torture (World Organisation Against Torture)
+
+**PICUM**: Platform for International Cooperation on Undocumented Migrants
+
+**RSF**: Reporters Without Borders (Reporters sans frontières)
+
+**SAR**: Search and rescue
+
+**SLAPP**: Strategic Lawsuit Against Public Participation
+
+**UN**: United Nations
+
+**UNCAT**: United Nations Committee Against Torture
+
+**UNHCR**: United Nations High Commissioner for Refugees
+
+**VHF**: Very high frequency (radio)
+
+### Sources (link to document)
+
+<https://docs.google.com/document/d/1LIuYyOt0PCRyPZo8j1X54KfKCRW_6BBTiqZ6Pb_saQo/edit?usp=sharing>

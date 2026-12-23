@@ -178,7 +178,7 @@ This part is interpretation. Rent capture is the shortest route by which the rat
 
 [![](picture-4.png){.tall fig-alt="Table of incomes, prices and living conditions in Greece against the EU. GDP per head is 68 where the EU is 100, price level about 84, real median income down 22.3 per cent since 2010 while the EU rose 25.4, difficulty making ends meet 87.1 per cent against 42.5, housing cost overburden 26.4 against 7.7, and six further indicators."}](picture-4.png)
 
-### What the tables means
+### What the tables mean
 
 This part is interpretation. The debt is large but cheap. Most of it is long-dated official lending, so interest costs about 1.9% of GDP. That lowers the value of repaying faster than the rules require and raises the value of what the same cash could buy at home.
 

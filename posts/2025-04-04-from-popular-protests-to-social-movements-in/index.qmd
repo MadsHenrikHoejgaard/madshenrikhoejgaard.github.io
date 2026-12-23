@@ -9,7 +9,7 @@ image-alt: "A vast crowd in front of the Greek Parliament, seen from above."
 linkedin: "https://www.linkedin.com/pulse/from-popular-protests-social-movements-greece-serbia-h%C3%B8jgaard-lihtf/"
 ---
 
-![Athens. February 2025. Photo: Reuers](opening.jpg){fig-alt="A vast crowd in front of the Greek Parliament, seen from above."}
+![Athens. February 2025. Photo: Reuters](opening.jpg){fig-alt="A vast crowd in front of the Greek Parliament, seen from above."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/from-popular-protests-social-movements-greece-serbia-h%C3%B8jgaard-lihtf/) on 4 April 2025.
@@ -31,7 +31,7 @@ Public anger intensified in May 2024 amid allegations of a government-ordered co
 
 Planned demonstrations on October 7, 2024, in Athens and Thessaloniki led the U.S. Embassy and Consulate to close early due to anticipated disruptions, suggesting mobilization remained a significant factor. International attention continued, evidenced on November 4, 2024, when Apostolos Tzitzikostas, Greece's European Commissioner nominee, faced scrutiny during his European Parliament hearing regarding the government's handling of the disaster. This indicated concerns extended beyond national borders, potentially impacting Greece's EU standing.
 
-The release of harrowing audio footage on January 26, 2025, suggesting around 30 victims remained alive for some time after the collision, sparked renewed mass demonstrations domestically and internationally. The likely cause of death for these individuals—asphyxiation or burns following the explosion and fire—further intensified public grief and anger. The last words of a young woman calling emergency services, "I have no oxygen," became a poignant slogan. This renewed outrage saw thousands of students protesting nationwide on February 7, 2025, underscoring continued youth engagement. Protests persisted throughout February 2025.
+The release of harrowing audio footage on January 26, 2025, suggesting around 30 victims remained alive for some time after the collision, sparked renewed mass demonstrations domestically and internationally. The likely cause of death for these individuals, asphyxiation or burns following the explosion and fire, further intensified public grief and anger. The last words of a young woman calling emergency services, "I have no oxygen," became a poignant slogan. This renewed outrage saw thousands of students protesting nationwide on February 7, 2025, underscoring continued youth engagement. Protests persisted throughout February 2025.
 
 The second anniversary of the accident, February 28, 2025, witnessed potentially the largest protests in modern Greek history, accompanied by a general strike. An estimated 430,000 protested in Athens alone, with vast turnouts across Greece. A total of 381 protests were planned globally (262 in Greece, 119 by the diaspora). Slogans like "I have no oxygen" and "Privatizations kill," alongside banners calling the government "murderers," reflected deep public anger and the perception that the tragedy was preventable.
 

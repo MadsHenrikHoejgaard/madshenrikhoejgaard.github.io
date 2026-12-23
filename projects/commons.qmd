@@ -4,7 +4,7 @@ description: "Seed, water and the shared resources communities depend on."
 listing:
   id: series
   contents:
-    - ../external.yml
+    - ../_data/external-list.yml
     - "../posts/*/index.qmd"
   include:
     series: "commons"

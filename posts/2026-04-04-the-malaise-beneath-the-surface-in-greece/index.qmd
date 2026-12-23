@@ -121,7 +121,7 @@ The comparative European picture is telling. The Liberties Rule of Law Shadow Re
 
 ## The political calculus. A fragmented opposition as a firewall
 
-[![](picture-7.png){fig-alt="Bar chart of approximate polling averages in March 2026: New Democracy 28, PASOK 14, SYRIZA 5, KKE 7, Xekiname 3, others 8."}](picture-7.png)
+[![](picture-7.png){fig-alt="Bar chart of approximate polling averages in March 2026: Nea Demokratia 28, PASOK 14, SYRIZA 5, KKE 7, Xekiname 3, others 8."}](picture-7.png)
 
 Despite the weight of accumulated scandals, the Mitsotakis government's survival depends less on its own strength than on the opposition's structural fragmentation. Nea Demokratia has declined from approximately 40% in the June 2023 election to 25-31% in current polling. But even facing this significant erosion, the party retains a commanding lead because the opposition votes is scattered across at least six parties.
 
@@ -147,7 +147,7 @@ Protection of political allies and capture of independent institutions recurs ac
 
 The gap between formal legislative progress and practical implementation is consistently noted by every international monitoring body. Greece adopted new laws on judicial appointments, press transparency, and journalist protection in 2025. None of these has been assessed as effectively implemented. The Rule of Law Report finds "some further progress" on paper while public trust in judicial independence collapses by 17 points. Asset declarations remain unpublished since 2021.
 
-The EPPO confrontation crystallizes the tension between European accountability mechanisms and Greek constitutional protections. Article 86 effectively creates a parallel legal universe for ministers, where only Parliament — controlled by the governing majority — can authorize prosecution. This structural barrier means that the most politically consequential aspects of the OPEKEPE scandal will be adjudicated through a process where the accused party's colleagues control the outcome.
+The EPPO confrontation crystallizes the tension between European accountability mechanisms and Greek constitutional protections. Article 86 effectively creates a parallel legal universe for ministers, where only Parliament, controlled by the governing majority, can authorize prosecution. This structural barrier means that the most politically consequential aspects of the OPEKEPE scandal will be adjudicated through a process where the accused party's colleagues control the outcome.
 
 ---
 
@@ -185,53 +185,53 @@ The critical variable for the months ahead is whether these external accountabil
 
 ## Abbrevations
 
-AADE — Ανεξάρτητη Αρχή Δημοσίων Εσόδων (Independent Authority for Public Revenue). Greece's national tax authority, into which OPEKEPE was absorbed on January 1, 2026.
+AADE: Ανεξάρτητη Αρχή Δημοσίων Εσόδων (Independent Authority for Public Revenue). Greece's national tax authority, into which OPEKEPE was absorbed on January 1, 2026.
 
-ADAE — Αρχή Διασφάλισης του Απορρήτου των Επικοινωνιών (Hellenic Authority for Communication Security and Privacy). The independent authority whose board members were replaced on the eve of a decision to sanction EYP.
+ADAE: Αρχή Διασφάλισης του Απορρήτου των Επικοινωνιών (Hellenic Authority for Communication Security and Privacy). The independent authority whose board members were replaced on the eve of a decision to sanction EYP.
 
-CAP — Common Agricultural Policy. The EU's agricultural subsidy framework under which OPEKEPE distributed funds.
+CAP: Common Agricultural Policy. The EU's agricultural subsidy framework under which OPEKEPE distributed funds.
 
-CPI — Corruption Perceptions Index. Transparency International's annual ranking; Greece scored 50/100 in 2025.
+CPI: Corruption Perceptions Index. Transparency International's annual ranking; Greece scored 50/100 in 2025.
 
-CSO — Civil Society Organization. Used in reference to the six Greek CSOs that criticized the EU Rule of Law Report.
+CSO: Civil Society Organization. Used in reference to the six Greek CSOs that criticized the EU Rule of Law Report.
 
-EODASAAM — The Greek railway accident investigation agency, responsible for the contested official report on the Tempi crash.
+EODASAAM: The Greek railway accident investigation agency, responsible for the contested official report on the Tempi crash.
 
-EPPO — European Public Prosecutor's Office. The EU-level prosecution body driving the OPEKEPE criminal investigation and submitting case files to the Greek Parliament.
+EPPO: European Public Prosecutor's Office. The EU-level prosecution body driving the OPEKEPE criminal investigation and submitting case files to the Greek Parliament.
 
-ERGOSE — The Greek state railway infrastructure and construction company. Several of its officials are among the 36 Tempi trial defendants.
+ERGOSE: The Greek state railway infrastructure and construction company. Several of its officials are among the 36 Tempi trial defendants.
 
-EYP — Εθνική Υπηρεσία Πληροφοριών (National Intelligence Service). Greece's principal intelligence agency, implicated in the Predatorgate surveillance scandal.
+EYP: Εθνική Υπηρεσία Πληροφοριών (National Intelligence Service). Greece's principal intelligence agency, implicated in the Predatorgate surveillance scandal.
 
-FCPA — Foreign Corrupt Practices Act. The US federal law under which Novartis paid \$345 million in settlements for bribing Greek state hospital employees.
+FCPA: Foreign Corrupt Practices Act. The US federal law under which Novartis paid \$345 million in settlements for bribing Greek state hospital employees.
 
-FTSE — Financial Times Stock Exchange. Referenced in the context of FTSE Russell's reclassification of Greece to developed market status.
+FTSE: Financial Times Stock Exchange. Referenced in the context of FTSE Russell's reclassification of Greece to developed market status.
 
-GRECO — Group of States against Corruption. The Council of Europe's anti-corruption monitoring body, which found several Greek reform recommendations unimplemented.
+GRECO: Group of States against Corruption. The Council of Europe's anti-corruption monitoring body, which found several Greek reform recommendations unimplemented.
 
-GSEE — Γενική Συνομοσπονδία Εργατών Ελλάδας (General Confederation of Greek Workers). Greece's main private-sector trade union federation, subject to a €73 million fraud investigation.
+GSEE: Γενική Συνομοσπονδία Εργατών Ελλάδας (General Confederation of Greek Workers). Greece's main private-sector trade union federation, subject to a €73 million fraud investigation.
 
-HRW — Human Rights Watch. Referenced for its reports on rule-of-law failings, media freedom, and the Predatorgate convictions.
+HRW: Human Rights Watch. Referenced for its reports on rule-of-law failings, media freedom, and the Predatorgate convictions.
 
-KKE — Κομμουνιστικό Κόμμα Ελλάδας (Communist Party of Greece). Appears in the polling data on slide 13.
+KKE: Κομμουνιστικό Κόμμα Ελλάδας (Communist Party of Greece). Appears in the polling data on slide 13.
 
-ND — Nea Demokratia (Νέα Δημοκρατία). The governing center-right party led by PM Mitsotakis.
+ND: Nea Demokratia (Νέα Δημοκρατία). The governing center-right party led by PM Mitsotakis.
 
-NSRF — National Strategic Reference Framework. The EU structural funds programming framework referenced in connection with the vocational training subsidy fraud case.
+NSRF: National Strategic Reference Framework. The EU structural funds programming framework referenced in connection with the vocational training subsidy fraud case.
 
-OPEKEPE — Οργανισμός Πληρωμών και Ελέγχου Κοινοτικών Ενισχύσεων Προσανατολισμού και Εγγυήσεων (Payment and Control Agency for Guidance and Guarantee Community Aid). The Greek state agency for distributing EU agricultural subsidies, dissolved January 1, 2026.
+OPEKEPE: Οργανισμός Πληρωμών και Ελέγχου Κοινοτικών Ενισχύσεων Προσανατολισμού και Εγγυήσεων (Payment and Control Agency for Guidance and Guarantee Community Aid). The Greek state agency for distributing EU agricultural subsidies, dissolved January 1, 2026.
 
-OSE — Οργανισμός Σιδηροδρόμων Ελλάδος (Hellenic Railways Organization). The state railway infrastructure manager; several officials are defendants in the Tempi trial.
+OSE: Οργανισμός Σιδηροδρόμων Ελλάδος (Hellenic Railways Organization). The state railway infrastructure manager; several officials are defendants in the Tempi trial.
 
-PASOK — Πανελλήνιο Σοσιαλιστικό Κίνημα (Panhellenic Socialist Movement). The main center-left opposition party, led by Nikos Androulakis.
+PASOK: Πανελλήνιο Σοσιαλιστικό Κίνημα (Panhellenic Socialist Movement). The main center-left opposition party, led by Nikos Androulakis.
 
-PEGA — The European Parliament's Committee of Inquiry to Investigate the Use of Pegasus and Equivalent Surveillance Spyware. Its 2023 recommendations on spyware regulation remain largely unimplemented.
+PEGA: The European Parliament's Committee of Inquiry to Investigate the Use of Pegasus and Equivalent Surveillance Spyware. Its 2023 recommendations on spyware regulation remain largely unimplemented.
 
-RSF — Reporters Sans Frontières (Reporters Without Borders). Publisher of the annual World Press Freedom Index in which Greece ranks 89th.
+RSF: Reporters Sans Frontières (Reporters Without Borders). Publisher of the annual World Press Freedom Index in which Greece ranks 89th.
 
-SYRIZA — Συνασπισμός Ριζοσπαστικής Αριστεράς (Coalition of the Radical Left). The left-wing opposition party, now led by Sokratis Famellos.
+SYRIZA: Συνασπισμός Ριζοσπαστικής Αριστεράς (Coalition of the Radical Left). The left-wing opposition party, now led by Sokratis Famellos.
 
-UPR — Universal Periodic Review. The United Nations human rights review mechanism scheduled for Greece in 2026.
+UPR: Universal Periodic Review. The United Nations human rights review mechanism scheduled for Greece in 2026.
 
 ## Sources
 

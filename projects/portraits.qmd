@@ -4,7 +4,7 @@ description: "Artists, writers and activists."
 listing:
   id: series
   contents:
-    - ../external.yml
+    - ../_data/external-list.yml
     - "../posts/*/index.qmd"
   include:
     series: "portraits"

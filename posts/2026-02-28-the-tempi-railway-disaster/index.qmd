@@ -28,7 +28,7 @@ The immediate cause was a routing error by the Larissa stationmaster, Vassilis S
 
 What followed the collision compounded the horror. Contact with traction current pylons produced two massive electric arcs, igniting liquid fuel and creating an 80-metre-diameter fireball that lasted approximately six seconds. Temperatures in the canteen carriage reached 1,300°C. Many of the dead were university students returning to Thessaloniki after Carnival celebrations. Thirty-two of the fifty-seven victims could only be identified through DNA testing. The body of one victim, 23-year-old Erietta, was never recovered.
 
-Within hours, the disaster became a defining political event. The government declared three days of national mourning. Transport Minister Kostas Karamanlis resigned, calling his departure "a minimum sign of respect," though he would stand for re-election with New Democracy just months later and win his seat back. Prime Minister Kyriakos Mitsotakis initially characterised the disaster as "tragic human error", a framing that would fuel public fury for years to come. Protests erupted across Greece within twenty-four hours, growing into what many analysts consider the largest sustained protest movement in the country's modern history, with cumulative participation estimated at over 2.5 million people across 2023–2025.
+Within hours, the disaster became a defining political event. The government declared three days of national mourning. Transport Minister Kostas Karamanlis resigned, calling his departure "a minimum sign of respect," though he would stand for re-election with Nea Demokratia just months later and win his seat back. Prime Minister Kyriakos Mitsotakis initially characterised the disaster as "tragic human error", a framing that would fuel public fury for years to come. Protests erupted across Greece within twenty-four hours, growing into what many analysts consider the largest sustained protest movement in the country's modern history, with cumulative participation estimated at over 2.5 million people across 2023–2025.
 
 ![](picture-2.jpg){fig-alt="A crowd with a banner about having no oxygen, in front of the Parliament."}
 
@@ -42,7 +42,7 @@ The judicial investigation that followed the disaster has been shaped by institu
 
 **May 2023**: Relatives of the victims filed criminal lawsuits against Prime Minister Mitsotakis and other government officials, initiating a parallel track of legal action that has continued through to 2026.
 
-**November 2023**: The black box of the passenger train was finally recovered from the wreckage — nine months after the crash. The government's parliamentary majority blocked the formation of an investigative committee and archived the case file, frustrating both domestic and European investigators.
+**November 2023**: The black box of the passenger train was finally recovered from the wreckage, nine months after the crash. The government's parliamentary majority blocked the formation of an investigative committee and archived the case file, frustrating both domestic and European investigators.
 
 **December 2023**: The European Public Prosecutor's Office (EPPO) charged twenty-three suspects, including eighteen public officials, for crimes related to the execution of railway modernisation contracts, specifically Contract 717, the €41 million EU-funded signalling project whose incompletion directly contributed to the conditions that made the crash possible.
 
@@ -98,11 +98,11 @@ Former Transport Minister Kostas Karamanlis, who resigned and was re-elected, wa
 
 ### The GSM-R failure and the misdemeanor gap
 
-The GSM-R (Global System for Mobile Communications – Railway) failure is among the most structurally significant — and under-charged — elements of the case. GSM-R provides encrypted, direct communication between train drivers and control systems, and in modern implementations enables automatic train stopping. At the time of the crash, the GSM-R network on the Athens-Thessaloniki corridor was non-functional. The CEO and head of safety of Hellenic Train face only misdemeanor charges for the systemic GSM-R failure, despite its direct relevance to the crash. Victims' families and their lawyers have requested that these charges be upgraded to felonies, consistent with how most other defendants in the case are charged. This request was rejected. The decision to treat a systemically non-functional safety communication network as a misdemeanor-level failure is a primary source of the "institutional impunity" narrative championed by the Association of Tempi Victims 2023. The charge gap underscores a pattern in which operational failures of private operators (Hellenic Train/Ferrovie dello Stato) are treated more leniently than failures of state entities.
+The GSM-R (Global System for Mobile Communications – Railway) failure is among the most structurally significant, and under-charged, elements of the case. GSM-R provides encrypted, direct communication between train drivers and control systems, and in modern implementations enables automatic train stopping. At the time of the crash, the GSM-R network on the Athens-Thessaloniki corridor was non-functional. The CEO and head of safety of Hellenic Train face only misdemeanor charges for the systemic GSM-R failure, despite its direct relevance to the crash. Victims' families and their lawyers have requested that these charges be upgraded to felonies, consistent with how most other defendants in the case are charged. This request was rejected. The decision to treat a systemically non-functional safety communication network as a misdemeanor-level failure is a primary source of the "institutional impunity" narrative championed by the Association of Tempi Victims 2023. The charge gap underscores a pattern in which operational failures of private operators (Hellenic Train/Ferrovie dello Stato) are treated more leniently than failures of state entities.
 
 ### The constitutional shield
 
-The deeper structural issue is Article 86 of the Greek Constitution, which reserves the investigation and prosecution of serving or former ministers exclusively to the Hellenic Parliament. In practice, this means the governing parliamentary majority can block investigations of its own members, which is precisely what happened when the EPPO forwarded files alleging criminal offences by former ministers to Parliament, and the New Democracy majority archived the case in November 2023.
+The deeper structural issue is Article 86 of the Greek Constitution, which reserves the investigation and prosecution of serving or former ministers exclusively to the Hellenic Parliament. In practice, this means the governing parliamentary majority can block investigations of its own members, which is precisely what happened when the EPPO forwarded files alleging criminal offences by former ministers to Parliament, and the Nea Demokratia majority archived the case in November 2023.
 
 EU Chief Prosecutor Laura Kövesi publicly criticised this outcome, stating it "contravenes the regulation of the European Public Prosecutor's Office." Constitutional scholar Evangelos Venizelos accused the government of using Article 86 as a "shield." Law professor Spyridon Vlachopoulos stated plainly: "Parliament is a political institution... These are things that should be decided by judges, not politicians."
 
@@ -114,7 +114,7 @@ Kostas Tasoulas, Speaker of Parliament from 2019 to 2025, is accused by the vict
 
 ### Two defeated no-confidence motions
 
-The government survived two no-confidence votes: 159–141 on 28 March 2024 (following the audio-editing allegations) and 157–136 on 7 March 2025 (following the second-anniversary protests). Both outcomes were predetermined by New Democracy's parliamentary majority. Former PM Antonis Samaras, who was expelled from New Democracy in November 2024, abstained from the March 2025 vote but delivered a sharp speech criticising the government's handling of the case.
+The government survived two no-confidence votes: 159–141 on 28 March 2024 (following the audio-editing allegations) and 157–136 on 7 March 2025 (following the second-anniversary protests). Both outcomes were predetermined by Nea Demokratia's parliamentary majority. Former PM Antonis Samaras, who was expelled from Nea Demokratia in November 2024, abstained from the March 2025 vote but delivered a sharp speech criticising the government's handling of the case.
 
 ## 5. The human dimension: families who refused to be silenced
 
@@ -136,7 +136,7 @@ The investigative record and public advocacy have focused overwhelmingly on Gree
 
 ### Antonis Samaras and personal loss
 
-Former PM Antonis Samaras, expelled from New Democracy in November 2024 for criticising the government on unrelated matters, publicly backed the families' exhumation demands. His own daughter, Lena Samaras, died on 7 August 2025 at age 34 from cardiac arrest following epileptic seizures. Her death is unrelated to the train crash but deeply personal. During the Routsis hunger strike, Samaras called the granting of exhumation permission "a fundamental human right."
+Former PM Antonis Samaras, expelled from Nea Demokratia in November 2024 for criticising the government on unrelated matters, publicly backed the families' exhumation demands. His own daughter, Lena Samaras, died on 7 August 2025 at age 34 from cardiac arrest following epileptic seizures. Her death is unrelated to the train crash but deeply personal. During the Routsis hunger strike, Samaras called the granting of exhumation permission "a fundamental human right."
 
 ![](picture-7.jpg){.tall fig-alt="A person holding a sign in Greek: Marthi, I love you."}
 

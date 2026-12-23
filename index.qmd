@@ -9,7 +9,7 @@ listing:
   id: latest
   contents:
     - posts
-    - external.yml
+    - _data/external-list.yml
   template: _listing/ledger.ejs
   sort: "date desc"
   max-items: 5

@@ -9,7 +9,7 @@ image-alt: "Drawing of a street in two halves under a large euro coin. On the le
 linkedin: "https://www.linkedin.com/pulse/greeces-remarkable-recovery-discrepancy-between-lived-h%C3%B8jgaard-ximqf/"
 ---
 
-![(Grafitti: “Δεν ζούμε, επιβιώνουμε” – “We don’t live, we survive”)](opening.jpg){fig-alt="Drawing of a street in two halves under a large euro coin. On the left people sit at a sunny cafe, on the right an old woman walks past a run-down building with graffiti."}
+![(Graffiti: “Δεν ζούμε, επιβιώνουμε” – “We don’t live, we survive”)](opening.jpg){fig-alt="Drawing of a street in two halves under a large euro coin. On the left people sit at a sunny cafe, on the right an old woman walks past a run-down building with graffiti."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/greeces-remarkable-recovery-discrepancy-between-lived-h%C3%B8jgaard-ximqf/) on 1 July 2025.
@@ -101,7 +101,7 @@ These figures and the structural distortion was illustrated to the point in a re
 
 Minister Hatzidakis lauds record FDI (investment), but both OECD and Bank of Greece reports urge caution:
 
-- **Private investment** as a share of GDP: 13.5% for total investments and 7.7% for private business investment — lowest in the EU
+- **Private investment** as a share of GDP: 13.5% for total investments and 7.7% for private business investment, lowest in the EU
 
 - RRF absorption (**EU Recovery Funds**): plagued by delays and limited absorption capacity, and they will eventually come to an end
 
@@ -123,7 +123,7 @@ While unemployment is down to 10.4% in Q1 2025, structural weaknesses remain:
 
 - Youth unemployment: 26.7% in 2024, second-highest in the EU (OECD)
 
-- 53% of new jobs created since 2022 are in tourism, retail, and hospitality — low-wage, seasonal sectors (To Vima, 2025)
+- 53% of new jobs created since 2022 are in tourism, retail, and hospitality, low-wage, seasonal sectors (To Vima, 2025)
 
 - Labor productivity per hour worked is still 40% below the EU average (OECD)
 
@@ -167,7 +167,7 @@ The June 2025 *Note on the Greek Economy* adds measured skepticism to the succes
 
 - Persistent **Competition Barriers**: No progress on professional service entry barriers, and the retail sector's regulatory framework needs improvement. Further action is needed on competition impact assessment, non-tariff trade barriers, and SOE governance.
 
-The image is not a recovery built on inclusion—it is a technical stabilization built on minimal redistribution. And one that again is pointing to the increasing pressure in living costs for many families, some of whom are drawing on savings to get by. Another hidden obstacle to bringing the real economy alive and working is the long delays in the judicial system, effectively freezing funds and limiting activity.
+The image is not a recovery built on inclusion. It is a technical stabilization built on minimal redistribution. And one that again is pointing to the increasing pressure in living costs for many families, some of whom are drawing on savings to get by. Another hidden obstacle to bringing the real economy alive and working is the long delays in the judicial system, effectively freezing funds and limiting activity.
 
 ------------------------------------------------------------------------
 

@@ -4,7 +4,7 @@ description: "An allegory of the Greek economy."
 listing:
   id: series
   contents:
-    - ../external.yml
+    - ../_data/external-list.yml
     - "../posts/*/index.qmd"
   include:
     series: "cafe-neon"

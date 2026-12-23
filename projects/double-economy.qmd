@@ -5,7 +5,7 @@ fig-format: svg
 listing:
   id: series
   contents:
-    - ../external.yml
+    - ../_data/external-list.yml
     - "../posts/*/index.qmd"
   include:
     series: "double-economy"

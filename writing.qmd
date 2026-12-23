@@ -4,7 +4,7 @@ listing:
   id: archive
   contents:
     - posts
-    - external.yml
+    - _data/external-list.yml
   template: _listing/ledger.ejs
   template-params:
     show-categories: true
