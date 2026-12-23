@@ -110,7 +110,7 @@ A commons, in Elinor Ostrom's sense, is a resource managed by the people who use
 
 Angelos Varvarousis looks at a different kind. His liminal commons are short-lived ventures born in crisis, such as occupied squares, social clinics, solidarity food structures and self-organised refugee camps. He reads them as modern rites of passage, through which people who have lost their former place in society pass and come out changed.⁴³ Liminality, from the Latin word for threshold, is the anthropologists' term for that in-between phase.
 
-An earlier article that I wrote, [Living Well With Little. Ikaria, Degrowth and Two Perspectives on the Commons](https://www.linkedin.com/pulse/living-well-little-ikaria-degrowth-two-perspectives-commons-h%C3%B8jgaard-wb3se/), set the two readings side by side.⁴⁴ Ostrom explains commons that last, through rules, boundaries and monitoring built up over generations. Varvarousis explains commons that transform. On Ikaria the two meet in the panigyri, the village festival. Each festival night works as a liminal event that suspends ordinary hierarchy and redistributes what it raises, while the institution itself has lasted for generations.
+An earlier article that I wrote, [Living Well With Little. Ikaria, Degrowth and Two Perspectives on the Commons](../2026-11-11-living-well-with-little-ikaria-degrowth-and/index.qmd), set the two readings side by side.⁴⁴ Ostrom explains commons that last, through rules, boundaries and monitoring built up over generations. Varvarousis explains commons that transform. On Ikaria the two meet in the panigyri, the village festival. Each festival night works as a liminal event that suspends ordinary hierarchy and redistributes what it raises, while the institution itself has lasted for generations.
 
 That answered a question Varvarousis leaves open at the end of his book, whether liminality can be chosen and repeated rather than only suffered in crisis.⁴⁵ Peliti offers a second and somewhat harder test of that answer. The panigyri belongs to bounded villages with a shared territory. Peliti has no territory beyond its land in Mesochori, no membership list, and a resource that leaves the organisation the moment it is shared.
 
@@ -314,7 +314,7 @@ GEOTEE (2022) [*Notice of 14 October 2022 on coupled support for cereals and the
 
 Halewood, M. (2013) 'What kind of goods are plant genetic resources for food and agriculture? Towards the identification and development of a new global commons', *International Journal of the Commons*, 7(2), pp. 278–312. [doi:10.18352/ijc.412](https://doi.org/10.18352/ijc.412).
 
-Højgaard, M.H. (2026) '[Living Well With Little. Ikaria, Degrowth and Two Perspectives on the Commons](https://www.linkedin.com/pulse/living-well-little-ikaria-degrowth-two-perspectives-commons-h%C3%B8jgaard-wb3se/)', LinkedIn.
+Højgaard, M.H. (2026) '[Living Well With Little. Ikaria, Degrowth and Two Perspectives on the Commons](../2026-11-11-living-well-with-little-ikaria-degrowth-and/index.qmd)', LinkedIn.
 
 IFOAM (n.d.) [*Aegilops: Network for Biodiversity and Ecology in Agriculture*](https://directory.ifoam.bio/affiliates/5318-aegilops-network-for-biodiversity-and-ecology-in-agriculture), IFOAM Organics International directory.
 

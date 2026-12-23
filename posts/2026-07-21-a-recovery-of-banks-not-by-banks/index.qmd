@@ -87,20 +87,12 @@ The reporting that assembled several of these facts in one week came largely fro
 
 *Also my own articles:*
 
-***The Receipt:***
+***[The Receipt](../2026-07-17-the-receipt/index.qmd)***
 
-[*https://www.linkedin.com/pulse/receipt-mads-henrik-højgaard-sglme*](https://www.linkedin.com/pulse/receipt-mads-henrik-højgaard-sglme)
+***[Café Neon Revisited](../2026-07-07-cafe-neon-revisited/index.qmd)***
 
-***Café Neon Revisited:***
+***[The Anatomy of a Selective Success Story](../2026-06-11-the-anatomy-of-a-selective-success-story/index.qmd)***
 
-[https://www.linkedin.com/pulse/caf%C3%A9-neon-revisited-so-short-story-hypothesis-greek-h%C3%B8jgaard-ls9we](https://www.linkedin.com/pulse/caf%C3%A9-neon-revisited-so-short-story-hypothesis-greek-h%C3%B8jgaard-ls9we)
-
-***The Anatomy of a Selective Success Story:***
-
-[https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f](https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f)
-
-***Greece's Dual Economy and Dual Investment. Who Is the Recovery Really For?:***
-
-[https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e](https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e)
+***[Greece's Dual Economy and Dual Investment. Who Is the Recovery Really For?](../2026-04-16-greeces-dual-economy-and-dual-investment-who/index.qmd)***
 
 ![(Source: Time magazine)](picture-2.jpg){fig-alt="The marble front of the Bank of Greece in Athens, with three people walking past."}

@@ -38,7 +38,7 @@ print(sitedata.series_overview_html())
 <p class="series-meta">7 December 2026</p>
 <p class="series-summary">Twenty-one cases, seven years, and one recurring question: who decides whether anyone answers for them, Parliament or prosecutors?</p>
 <p class="series-more"><a href="explorers/mitsotakis-accountability.html">Open the explorer</a></p>
-<p class="series-more"><a href="https://www.linkedin.com/pulse/from-memoranda-years-scandal-affairs-have-shaped-era-h%C3%B8jgaard-jvynf/">Read the article: From the Memoranda Years to the Scandal Years</a></p>
+<p class="series-more"><a href="posts/2026-12-08-from-the-memoranda-years-to-the-scandal/index.html">Read the article: From the Memoranda Years to the Scandal Years</a></p>
 </section>
 
 ## Presentations {#talks}

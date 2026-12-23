@@ -105,7 +105,7 @@ The answer lies in what the Gini measures. It summarises the spread of one year'
 
 So "inequality fell" and "the top took the capital income" are both true. The Gini answers how evenly one year's cash income is spread. It does not answer who owns the assets that generate income, or whose income grows when the economy does. And because the survey under-records some capital and business income, the real concentration is probably higher than these figures show.
 
-My June 2026 article [The Anatomy of a Selective Success Story](https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f/) approached the same problem from outside the income statistics, through tourism and housing. The ENA figures make the point from inside them, with the official survey and the official measure side by side.
+My June 2026 article [The Anatomy of a Selective Success Story](../2026-06-11-the-anatomy-of-a-selective-success-story/index.qmd) approached the same problem from outside the income statistics, through tourism and housing. The ENA figures make the point from inside them, with the official survey and the official measure side by side.
 
 ## Who carries the surplus
 
@@ -237,7 +237,7 @@ Figures marked as my calculation are derived from the sources below. Figures rea
 
 ### Related
 
-- [Højgaard, Mads Henrik (June 2026), The Anatomy of a Selective Success Story](https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f/)
+- [Højgaard, Mads Henrik (June 2026), The Anatomy of a Selective Success Story](../2026-06-11-the-anatomy-of-a-selective-success-story/index.qmd)
 
 ## A note on AI use
 

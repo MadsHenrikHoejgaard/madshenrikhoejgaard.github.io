@@ -50,8 +50,8 @@ The series follows the channels that should carry the success from one level to 
         <span class="de-link" aria-hidden="true"></span>
         <p class="de-node de-bottom" data-level="Lived reality">Rents</p>
         <ul class="de-pieces">
-          <li><a href="https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f/">The Anatomy of a Selective Success Story</a></li>
-          <li><a href="https://www.linkedin.com/pulse/greeces-dual-economy-investment-who-recovery-really-h%C3%B8jgaard-b7i7e/">Greece's Dual Economy and Dual Investment</a></li>
+          <li><a href="../posts/2026-06-11-the-anatomy-of-a-selective-success-story/index.html">The Anatomy of a Selective Success Story</a></li>
+          <li><a href="../posts/2026-04-16-greeces-dual-economy-and-dual-investment-who/index.html">Greece's Dual Economy and Dual Investment</a></li>
         </ul>
       </li>
       <li class="de-channel">
@@ -60,9 +60,9 @@ The series follows the channels that should carry the success from one level to 
         <span class="de-link" aria-hidden="true"></span>
         <p class="de-node de-bottom" data-level="Lived reality">The receipt</p>
         <ul class="de-pieces">
-          <li><a href="https://www.linkedin.com/pulse/one-surplus-two-greeces-mads-henrik-h%C3%B8jgaard-pnwoe/">One Surplus, Two Greeces</a></li>
-          <li><a href="https://www.linkedin.com/pulse/receipt-mads-henrik-h%C3%B8jgaard-sglme/">The Receipt</a></li>
-          <li><a href="https://www.linkedin.com/pulse/greeces-tax-triumph-its-missing-chapter-what-imf-cannot-h%C3%B8jgaard-4dlbe/">Greece's Tax Triumph and Its Missing Chapter</a></li>
+          <li><a href="../posts/2026-11-16-one-surplus-two-greeces/index.html">One Surplus, Two Greeces</a></li>
+          <li><a href="../posts/2026-07-17-the-receipt/index.html">The Receipt</a></li>
+          <li><a href="../posts/2026-05-15-greeces-tax-triumph-and-its-missing-chapter/index.html">Greece's Tax Triumph and Its Missing Chapter</a></li>
         </ul>
       </li>
       <li class="de-channel">
@@ -71,7 +71,7 @@ The series follows the channels that should carry the success from one level to 
         <span class="de-link" aria-hidden="true"></span>
         <p class="de-node de-bottom" data-level="Lived reality">Who pays for it</p>
         <ul class="de-pieces">
-          <li><a href="https://www.linkedin.com/pulse/recovery-banks-mads-henrik-h%C3%B8jgaard-jbkje/">A Recovery of Banks, Not by Banks</a></li>
+          <li><a href="../posts/2026-07-21-a-recovery-of-banks-not-by-banks/index.html">A Recovery of Banks, Not by Banks</a></li>
         </ul>
       </li>
       <li class="de-channel">
@@ -80,7 +80,7 @@ The series follows the channels that should carry the success from one level to 
         <span class="de-link" aria-hidden="true"></span>
         <p class="de-node de-bottom" data-level="Lived reality">Water and rooms</p>
         <ul class="de-pieces">
-          <li><a href="https://www.linkedin.com/pulse/one-harbour-two-economies-july-audit-from-symi-mads-henrik-h%C3%B8jgaard-ce6ee/">One Harbour, Two Economies</a></li>
+          <li><a href="../posts/2026-07-19-one-harbour-two-economies/index.html">One Harbour, Two Economies</a></li>
         </ul>
       </li>
     </ol>

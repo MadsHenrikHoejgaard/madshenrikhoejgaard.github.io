@@ -24,11 +24,11 @@ The fiction format is a way of illustrating the layer beneath and beyond the eve
 
 This issue is something that I have been working with for a long time. And written about here in LinkedIn before:
 
-<https://www.linkedin.com/pulse/anatomy-selective-success-story-mads-henrik-h%C3%B8jgaard-iik9f>
+[The Anatomy of a Selective Success Story](../2026-06-11-the-anatomy-of-a-selective-success-story/index.qmd)
 
 What I aim for with this article is twofold. Firstly, to dig deeper into the hypothesis that I have developed over some time, a basic idea of how the structures of the Greek economy is evolving and working under the surface. To utilise some of the new tools enabling a more thorough multilevel analysis and testing based on a substantial amount of data. My platform of choice for this work has been Anthropic's newest model Fable together with Google's NotebookLM. Secondly, I have had in mind for some time to make an update of the Café Neon concept that I introduced in the past as an image and visualisation of the lived experience of the economy in Greece today:
 
-[**https://www.linkedin.com/pulse/caf%C3%A9-neon-allegory-greek-economy-mads-henrik-h%C3%B8jgaard-a2ilf/**](https://www.linkedin.com/pulse/caf%C3%A9-neon-allegory-greek-economy-mads-henrik-h%C3%B8jgaard-a2ilf/)
+[Café Neon: An Allegory of the Greek Economy](../2025-10-23-cafe-neon/index.qmd)
 
 The story about Kyria Kaiti, Thanasis and the inhabitants of the building on Evias street is by my choice long enough to bring Café Neon back to life and to link the characteristic elements of the economy to the individual characters and the daily rhythm of the Café.
 
