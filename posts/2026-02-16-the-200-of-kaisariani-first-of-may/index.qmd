@@ -10,7 +10,7 @@ image-alt: "A group of men in shirts and jackets walking past a wall."
 linkedin: "https://www.linkedin.com/pulse/200-kaisariani-first-may-1944-mads-henrik-h%C3%B8jgaard-qcmbf/"
 ---
 
-![](opening.jpg){width=657 fig-alt="A group of men in shirts and jackets walking past a wall."}
+![Prisoners on their way to execution at Kaisariani, 1 May 1944. Photo: Hermann Heuer. Heuer Collection, Greek Ministry of Culture.](opening.jpg){width=657 fig-alt="A group of men in shirts and jackets walking past a wall."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/200-kaisariani-first-may-1944-mads-henrik-h%C3%B8jgaard-qcmbf/) on 16 February 2026.
@@ -38,7 +38,7 @@ The reprisal orders came from Major General Karl von Le Suire, the same officer 
 
 ### Napoleon Soukatzidis and the ones who would not be saved
 
-![Napoleon Soukatzidis](picture-2.jpg){.tall width=275 fig-alt="Portrait of Napoleon Soukatzidis in uniform."}
+![Napoleon Soukatzidis during his army service. Photographer unknown.](picture-2.jpg){.tall width=275 fig-alt="Portrait of Napoleon Soukatzidis in uniform."}
 
 The 200 were not anonymous. They were men with names, families, and histories, teachers, engineers, bakers, accountants, agronomists, trade union leaders, who had spent most of their adult lives behind bars for their political beliefs. On the evening of April 30, when word of the impending execution spread through Haidari, SS Captain Fischer called the workshop foremen, all former Akronafplia inmates, and asked which prisoners could replace them, claiming they would be "moved to a different camp." The Akronafplia men understood immediately. They held an impromptu farewell party in Cell Block 3, singing and dancing to two guitars and a violin, Pontic and Cretan music, revolutionary songs, a defiance that reportedly bewildered their captors.
 
@@ -52,7 +52,7 @@ In his final hours, Soukatzidis wrote three farewell notes. To his father Fotis:
 
 ### Ten trucks, twenty at a time, and notes thrown to the wind
 
-![May 1, 1944. Trucks with German soldiers in Haidari, Athens](picture-3.jpg){fig-alt="A line of German lorries and soldiers on a country road."}
+![German lorries at Haidari, 1 May 1944. Photo: Hermann Heuer. Heuer Collection, Greek Ministry of Culture.](picture-3.jpg){fig-alt="A line of German lorries and soldiers on a country road."}
 
 The execution followed a nightmarish choreography. The 200 were loaded onto ten German military trucks at Haidari and driven across Athens to the Kaisariani Shooting Range, a rifle range in a ravine at the foot of Mount Hymettus. Along the route, prisoners wrote last messages on scraps of paper and threw them from the moving vehicles. Athenian passersby picked up these notes and became, in one historian's phrase, "unofficial postmen" for the dead, tracking down mothers, fathers, siblings, and lovers to deliver a few final words. One prisoner, Dimitris Christakopoulos, inscribed a photograph of his wife and daughter: "Dimitris Christakopoulos, 1 May '44, they are taking us for execution." His son Dionysis later recalled opening the package of returned clothes and finding it.
 
@@ -62,7 +62,7 @@ The bodies were transported to the Third Athens Cemetery and buried in 200 indiv
 
 ### Photographs from the dead: a Belgian eBay listing shocks Greece
 
-![](picture-4.jpg){fig-alt="A group of men seen from behind and from the side in a field."}
+![Prisoners before the execution at Kaisariani, 1 May 1944. Photo: Hermann Heuer. Heuer Collection, Greek Ministry of Culture.](picture-4.jpg){fig-alt="A group of men seen from behind and from the side in a field."}
 
 For eighty-two years, the execution of the 200 existed in Greek memory through names on a list, letters thrown from trucks, oral testimony, and poetry, but never through images. That changed on February 15, 2026, when approximately **eight photographs appeared for sale on eBay**, listed by a Belgian antiquarian under the code "ATHENS Kaisariani Greece 1944." The images were first brought to wide public attention by the Facebook page "Greece at WWII Archives" and by historian Iasonas Chandrinos, who shared them on social media.
 

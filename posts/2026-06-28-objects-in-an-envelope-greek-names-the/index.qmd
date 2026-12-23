@@ -5,11 +5,11 @@ date: 2026-06-28
 categories: [History]
 series: [memory]
 image: opening.jpg
-image-alt: "Collage of a German death certificate with a pocket watch, a wristwatch and a charm."
+image-alt: "Collage of the German death certificate of Georg Chanas with a pocket watch, a wristwatch and a charm."
 linkedin: "https://www.linkedin.com/pulse/objects-envelope-greek-names-stolenmemory-project-h%C3%B8jgaard-470se/"
 ---
 
-![Death Certificate for Georgios Hanas together with some of his belongings](opening.jpg){fig-alt="Collage of a German death certificate with a pocket watch, a wristwatch and a charm."}
+![The death certificate of Georgios Hanas, with the watches of Theofilos Simonidis and Evangelos Kerasiotis. Collage: Proto Thema, 22 June 2026.](opening.jpg){fig-alt="Collage of the German death certificate of Georg Chanas with a pocket watch, a wristwatch and a charm."}
 
 ::: {.also-at}
 First published [on LinkedIn](https://www.linkedin.com/pulse/objects-envelope-greek-names-stolenmemory-project-h%C3%B8jgaard-470se/) on 28 June 2026.
@@ -21,7 +21,7 @@ Among the holdings of the Arolsen Archives, tucked behind the vast paper record 
 
 Almost half of those envelopes have now been returned to families. Around 2,000 still wait. In nine of those envelopes, the names on the labels were Greek.
 
-![](picture-1.jpg){fig-alt="A ring on a brown envelope with a typed name label."}
+![The ring of Georgios Hanas. Photo: Arolsen Archives.](picture-1.jpg){fig-alt="A ring on a brown envelope with a typed name label."}
 
 Greece lost nearly 70,000 people to the Nazi occupation between 1941 and 1944. That figure represents 86 percent of the country's pre-war Jewish population, one of the highest proportional losses in occupied Europe. But the Greek victims at the Arolsen Archives are not only Jewish. Approximately 10,000 non-Jewish Greeks were deported to the German Reich during the occupation, swept up in mass roundups, arrested as political prisoners or resistance fighters, or simply taken as forced labour. The nine Greeks whose belongings waited in Bad Arolsen came from this wider category of victims. Their stories are not, in the familiar sense, Holocaust stories. They are the stories of the occupation's other casualties, people whose suffering has never found an easy place in Greece's collective memory of the war years.
 
@@ -31,7 +31,7 @@ That memory has its own complications. For decades, the dominant narrative of th
 
 Loukas Lymperopoulos spent years researching the fate of Greek concentration camp prisoners in German archives, publishing his findings in local Greek newspapers. In 2024, through a chain of contacts that included Vaso Panagou, whose grandfather had died in Neuengamme, he located Angeliki Nikou Kontogeorgiou. She was living in Berlin. She was the granddaughter of Vasilios Kontogeorgiou, a resistance fighter and public prosecutor from Volos who had survived both Neuengamme and Ravensbrück, returned to Greece, become a bank director, and died in 1997 in Larisa, aged 79. In his archive envelope sat a pocket watch. Angeliki had no idea it existed.
 
-![Vasilios Kontogeorgiou’s pocket watch](picture-2.jpg){fig-alt="A pocket watch on an envelope with a typed name label."}
+![Vasilios Kontogeorgiou’s pocket watch. Photo: Arolsen Archives.](picture-2.jpg){fig-alt="A pocket watch on an envelope with a typed name label."}
 
 On June 20, 2024, at a ceremony at the Greek Embassy in Berlin, the watch was handed to her. It was the first time a personal effect belonging to a Greek national had ever been returned through the Arolsen Archives. Angeliki later said she found it "very special and quite unbelievable" that she was receiving her grandfather's watch after eighty years. The timing had its own resonance in that the day before the ceremony, Greece had assumed the rotating presidency of the Arolsen Archives' international governing commission, which brings together representatives of eleven countries, including Germany, France, Israel, Poland, and the United States.
 
@@ -57,7 +57,7 @@ The cases from the 2024–25 year were returned in the months that followed, eac
 
 Theofilos Simonidis had been a law student at the University of Thessaloniki before his arrest. He was held at Neuengamme from May 1944. In the final days of the war, as Allied forces closed in, the SS loaded thousands of camp prisoners onto ships in Lübeck Bay with the aim of removing them from the advancing front. On May 3, 1945, five days before Germany's surrender, British aircraft bombed the ships. The pilots did not know what the ships were carrying. More than 6,000 prisoners died. Simonidis was among them. His pocket watch and a small horseshoe lucky charm had been sitting in an envelope at Bad Arolsen since 1963. Students from the Evening Vocational High School of Evosmos in Thessaloniki found the son of his cousin, the only living relative they could trace. The objects were returned at a ceremony in Thessaloniki.
 
-![](picture-4.jpg){fig-alt="A pocket watch and a horseshoe charm on a chain beside an envelope."}
+![The pocket watch and lucky charm of Theofilos Simonidis. Photo: Arolsen Archives.](picture-4.jpg){fig-alt="A pocket watch and a horseshoe charm on a chain beside an envelope."}
 
 Georgios Hanas left behind a ring with an engraved date, possibly marking a wartime engagement made quietly during the occupation. No one in his family knew the ring existed. Students from the same Evosmos school located his niece, Renia Kontogeorgis. After receiving the ring, she and her daughter booked a flight to Hamburg, visited the Neuengamme Memorial, and then went to the cemetery at Hamburg-Ohlsdorf, where Hanas is buried. "I felt blessed," she said, "to be able to take the last steps that would take me to him at last, steps no one in our family had ever taken before." She returned the ring to Greece.
 
@@ -65,37 +65,37 @@ Georgios Hanas left behind a ring with an engraved date, possibly marking a wart
 
 Christos Taktikos also left a ring. His son, by the time students found him, was 84 years old. The search for him had been one of the more difficult. The student group from the Gymnasium of Neochori in Arta ran appeals in the press, combed social media, searched civil registers and archives across multiple institutions, and eventually secured help from the police. One student described the experience simply, "When we finally found him, we were deeply moved. He had become part of our daily lives." The ring was returned in February 2026.
 
-![Antonis Taktikos (center) with the students, at the ceremony where his father’s personal effects were returned.](picture-6.jpg){fig-alt="A group of people standing together at a ceremony in a hall."}
+![Antonis Taktikos (center) with the students at the ceremony in Thessaloniki, 2 February 2026.](picture-6.jpg){fig-alt="A group of people standing together at a ceremony in a hall."}
 
 Four cases remained for the ceremony of June 25, 2026, held in the Giannos Kranidiotis amphitheater of the Greek Ministry of Foreign Affairs in Athens. Each story arrived at the ceremony already carrying decades of silence.
 
-![Evangelos Kerasiotis](picture-7.jpg){.tall width=633 fig-alt="Portrait of a young man with a moustache in a suit and dotted tie."}
+![Evangelos Kerasiotis. Photo: Greek Ministry of Foreign Affairs.](picture-7.jpg){.tall width=633 fig-alt="Portrait of a young man with a moustache in a suit and dotted tie."}
 
 Evangelos Kerasiotis was born in Kavala on March 25, 1925. He was nineteen years old when he was arrested during a mass SS roundup in Nikaia and transferred to the Haidari camp on the outskirts of Athens. On June 4, 1944, he was put on a transport to Neuengamme, where he became prisoner number 32301. A wristwatch was taken from him at the gate. He was later transferred to the Salzgitter-Drütte labour camp, and eventually reached Bergen-Belsen, where British forces recorded his presence after liberation. He came home to Greece in August 1945. He joined the police force. He died in February 1949, aged 24, from a rare heart condition caused by the physical toll of his imprisonment. The camps did not kill him quickly. They killed him slowly, over four years of ordinary life.
 
-![](picture-8.jpg){fig-alt="A wristwatch with a leather strap on an envelope."}
+![The wristwatch of Evangelos Kerasiotis. Photo: Arolsen Archives.](picture-8.jpg){fig-alt="A wristwatch with a leather strap on an envelope."}
 
 The students who investigated his case, supervised by historian and lawyer Angelos Chotzidis, dug through municipal, military, and archival records before locating surviving relatives in Thessaloniki. Among the documents they uncovered was a condolence letter sent to his parents, informing them that Evangelos's brother had arrived too late to attend the funeral. At the ceremony, the watch was received by Kaiti Kerasiotis, the wife of that brother, in tears.
 
-![Georgios Sagmatopoulos. On the left, his cousin Rodi; on the right, his sister Panagiota Galani-Sagmatopoulou.](picture-9.jpg){.tall fig-alt="Old photograph of a seated young man with two women standing behind him."}
+![Georgios Sagmatopoulos. On the left, his cousin Rodi; on the right, his sister Panagiota Galani-Sagmatopoulou. Published by To Vima, June 2026.](picture-9.jpg){.tall fig-alt="Old photograph of a seated young man with two women standing behind him."}
 
 Georgios Sagmatopoulos was 24 when he arrived at Neuengamme on June 6, 1944, two days after Kerasiotis. He was the son of Pontic Greek refugees who had come to Greece following the 1923 population exchange, a family that had already lived through one of the century's great forced displacements before the German occupation reached them. He had been arrested during a roundup in Nikaia. From Neuengamme he was sent to the Bremen-Farge satellite camp. His trail ends there. Official records eventually confirmed he died in April 1945. His family did not receive that confirmation until 1962. For seventeen years, they did not know. Students from the 7th Gymnasium of Nea Ionia, led by music teacher Konstantinos Karaberopoulos, reconstructed his story and found his niece, Panagiota Galani. Her grandmother had kept a large photograph of him on the wall of her house, and wept every time she spoke about him. Galani said she planned to go directly from the ministry to her grandmother's grave. She carried the watch in her hands as she left.
 
-![](picture-10.jpg){fig-alt="A green-faced wristwatch beside an envelope."}
+![The wristwatch of Georgios Sagmatopoulos. Photo: Arolsen Archives.](picture-10.jpg){fig-alt="A green-faced wristwatch beside an envelope."}
 
 Nikolaos Fassouliotis was not Greek but Cypriot, a man living in Greece at the time of his deportation in 1944. He survived. He returned to Cyprus, rebuilt a life, had six children, and died in 2000. Among his personal effects at the Arolsen Archives was a bracelet engraved with the names of two children from a first marriage, a detail that opens quietly onto a whole other life left behind. Students in Athens made dozens of phone calls and sent emails across the island before locating one of his daughters. Konstantina received the bracelet with a trembling voice. "I hope one day to find traces of my father's family," she said.
 
-![](picture-11.jpg){fig-alt="A bracelet and a brooch on an envelope."}
+![The bracelet and brooch of Nikolaos Fassouliotis. Photo: Arolsen Archives.](picture-11.jpg){fig-alt="A bracelet and a brooch on an envelope."}
 
 Dimitris Vafeiadis died at Neuengamme in 1945. His relatives received his belongings at the ceremony, and photographs from that moment show them kissing the objects before setting them down.
 
-![](picture-12.jpg){fig-alt="A pocket watch, a purse, coins and a ring beside an envelope."}
+![The belongings of Dimitris Vafeiadis. Photo: Arolsen Archives.](picture-12.jpg){fig-alt="A pocket watch, a purse, coins and a ring beside an envelope."}
 
 The director of the Arolsen Archives, Moritz Wein, flew in from Germany for the ceremony. He handed each set of objects to each family personally. "These men were stripped of their belongings on arrival at the camps," he said. "Today, by returning these objects to their families, we are restoring part of their identity."
 
 The ceremony also marked something with a broader significance. Greece is the first country to have returned, or set in motion the return of, every personal effect stored at the Arolsen Archives on behalf of its citizens. Every name on every Greek envelope now has a family attached to it. The work is complete.
 
-![Granddaughter Angeliki Nikou Kontogeorgiou and the Greek representative on the International Commission Georgios Polydorakis](picture-13.jpg){fig-alt="A woman and a man in front of exhibition panels on the wall."}
+![Granddaughter Angeliki Nikou Kontogeorgiou and the Greek representative on the International Commission Georgios Polydorakis. Greek Embassy, Berlin, June 2024.](picture-13.jpg){fig-alt="A woman and a man in front of exhibition panels on the wall."}
 
 ------------------------------------------------------------------------
 
