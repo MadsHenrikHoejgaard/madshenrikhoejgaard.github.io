@@ -84,6 +84,10 @@ Paste a BibTeX entry into `references.bib` (Zotero can export BibTeX, and most j
 
 Put a data file such as `data.csv` in the post's folder and copy the chart code from the sample post. The code is hidden from readers. Always name the dataset and release in the caption.
 
+## Notes
+
+The Notes page, "From the Counter", is the file `notes.qmd`. It holds one set at a time, the newest first: a picture, a word and a number. To add a set, follow the instructions at the top of that file and put the photo in `images/notes/`. Photos there are my own unless the note says otherwise, so they need no caption. Notes are not counted among the articles.
+
 ## Series and the Projects page
 
 The Projects page groups the writing into series and builds itself. A piece joins a series through the `series:` line of its entry in `external.yml` (or in the header of a post). The series ids are `double-economy`, `cafe-neon`, `accountability`, `memory`, `islands`, `commons` and `portraits`. A piece can belong to more than one: `series: [memory, islands]`.

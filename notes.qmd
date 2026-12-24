@@ -1,0 +1,43 @@
+---
+title: "From the Counter"
+page-layout: full
+image: images/notes/bank-of-greece.jpg
+description: "A word, a picture and a number, a few times a year."
+---
+
+<!--
+  NOTES. One set at a time, the newest first.
+  Each set has a picture, a word and a number. To add a set, copy
+  everything from <p class="nt-set"> down to the line END OF SET,
+  paste it above the newest set, and change the words. Put the photo
+  in images/notes/. The look is in styles.css, under Notes.
+-->
+
+```{=html}
+<div class="nt">
+<p class="nt-lead">Short notes, the kind of thing that is said across a counter in a café. Each set has three, and they are not explained to each other.</p>
+<p class="nt-set">First set, December 2026</p>
+<article class="nt-photo"><div class="nt-pic"><img src="images/notes/bank-of-greece.jpg" alt="The marble entrance of the Bank of Greece in Athens at night, lit between its columns. Four people walk past and two sit on the steps. A dark palm stands in front."></div>
+<div><h2>The table</h2>
+<p>The marble is lit like a stage. Four people walk past, two sit on the steps with their heads bent. Nobody is waiting for the doors to open.</p>
+<p>Over the entrance of the Bank of Greece stands <em lang="el">Τράπεζα</em>, bank. The word is older than any bank. In ancient Greek it was a table, the one you ate from, and also the counter where the money-changer sat.</p>
+<p>I see this building as the pivot of the Double Economy. The recovery is told from inside. The evening walks past outside.</p>
+<p class="src">On the word: Liddell, Scott and Jones.</p></div></article>
+<div class="nt-grid">
+<article><div class="nt-fig nt-word" lang="el"><b>συνεργία</b><span lang="en">with + work</span></div>
+<h2>Working together</h2>
+<p>The old dictionaries give the word two meanings. The first is cooperation. The second, in the bad sense, is collusion.</p>
+<p>Modern Greek keeps the family close. A <em>synergátis</em> is a colleague. A <em>synergeío</em> is the garage that mends your car. A <em>synergós</em> is an accomplice.</p>
+<p>Seed is given away in Mesochori because people work together. A scandal, too, needs people who work together. The word will not tell you which. You have to ask what the work is, and who it is for.</p>
+<p class="src">Middle Liddell and Cambridge Greek Lexicon; Wiktionary for the modern forms.</p></article>
+<article><div class="nt-fig nt-num"><b>1,991,000</b><svg viewBox="0 0 420 142" role="img" aria-label="Five café chairs in a row. Four are filled in, the fifth is only an outline."><path d="M14 74 V30 Q14 14 40 14 Q66 14 66 30 V74 Z" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><line x1="28" y1="28" x2="28" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="40" y1="28" x2="40" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="52" y1="28" x2="52" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><rect x="9" y="78" width="62" height="10" rx="4" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><path d="M17 91 L11 134 M63 91 L69 134" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5" stroke-linecap="round"/><path d="M98 74 V30 Q98 14 124 14 Q150 14 150 30 V74 Z" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><line x1="112" y1="28" x2="112" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="124" y1="28" x2="124" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="136" y1="28" x2="136" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><rect x="93" y="78" width="62" height="10" rx="4" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><path d="M101 91 L95 134 M147 91 L153 134" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5" stroke-linecap="round"/><path d="M182 74 V30 Q182 14 208 14 Q234 14 234 30 V74 Z" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><line x1="196" y1="28" x2="196" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="208" y1="28" x2="208" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="220" y1="28" x2="220" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><rect x="177" y="78" width="62" height="10" rx="4" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><path d="M185 91 L179 134 M231 91 L237 134" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5" stroke-linecap="round"/><path d="M266 74 V30 Q266 14 292 14 Q318 14 318 30 V74 Z" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><line x1="280" y1="28" x2="280" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="292" y1="28" x2="292" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><line x1="304" y1="28" x2="304" y2="66" stroke="var(--mh-bg)" stroke-width="3"/><rect x="261" y="78" width="62" height="10" rx="4" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5"/><path d="M269 91 L263 134 M315 91 L321 134" fill="var(--mh-accent)" stroke="var(--mh-accent)" stroke-width="2.5" stroke-linecap="round"/><path d="M350 74 V30 Q350 14 376 14 Q402 14 402 30 V74 Z" fill="none" stroke="var(--mh-gold)" stroke-width="2.5" stroke-dasharray="5 5"/><rect x="345" y="78" width="62" height="10" rx="4" fill="none" stroke="var(--mh-gold)" stroke-width="2.5" stroke-dasharray="5 5"/><path d="M353 91 L347 134 M399 91 L405 134" fill="none" stroke="var(--mh-gold)" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/></svg></div>
+<h2>One chair in five</h2>
+<p>That many people in Greece were at risk of poverty in 2025, 19.6 per cent. The line is 7,020 euros a year for a person living alone, or 585 a month.</p>
+<p>The share is the same as the year before. But the line follows the middle income, and when the middle falls, the line falls with it. Measured against the threshold of 2008, the share is 28.1 per cent.</p>
+<p>The survey reaches households. People without a home are underrepresented in it, so there may be another chair that nobody has counted.</p>
+<p class="src">ELSTAT, EU-SILC 2025 (incomes of 2024), 19 March 2026. Monthly figure is my division.</p></article>
+</div>
+<!-- END OF SET -->
+<p class="src nt-foot">All photos on this page are my own unless otherwise stated.</p>
+</div>
+```

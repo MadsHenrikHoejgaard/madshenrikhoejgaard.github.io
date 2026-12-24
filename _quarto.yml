@@ -32,6 +32,8 @@ website:
     right:
       - text: Writing
         href: writing.qmd
+      - text: Notes
+        href: notes.qmd
       - text: Projects
         href: projects.qmd
       - text: About

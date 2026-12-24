@@ -713,3 +713,23 @@ main p, main li, main td { overflow-wrap: anywhere; }
 
 /* Upright pictures do not fill the whole column on a computer. */
 main img.tall { max-width: min(100%, 34rem); height: auto; }
+
+/* ---------- Notes ---------- */
+
+.nt{margin-top:1.6rem}
+.nt-lead{max-width:46ch;margin:0 0 2.2rem}
+.nt-set{font-size:.86rem;color:var(--mh-muted);border-top:2px solid var(--mh-accent);padding-top:.8rem;margin-bottom:1.6rem}
+.nt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;align-items:start}
+.nt-fig{height:17rem;display:flex;align-items:center;justify-content:center;margin:0 0 1.1rem;overflow:hidden}
+.nt-word{background:var(--mh-board);color:var(--mh-chalk);flex-direction:column;font-family:"GFS Didot",serif}
+.nt-word b{font-weight:400;font-size:2.9rem;line-height:1.1}
+.nt-word span{font-size:1.05rem;margin-top:.9rem;opacity:.85}
+.nt-num{flex-direction:column;border:1px solid var(--mh-rule)}
+.nt-num b{font-family:"GFS Didot",serif;font-weight:400;font-size:2.9rem;line-height:1.1;color:var(--mh-ink)}
+.nt-num svg{width:84%;margin-top:1.8rem}
+.nt-photo{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:0 2.4rem;align-items:end;margin-bottom:3rem}.nt-pic img{display:block;width:100%;height:auto}.nt-num svg{max-width:22rem}
+.nt h2{font-size:1.45rem;margin:0 0 .6rem;border:0;padding:0}
+.nt p{font-size:.96rem;line-height:1.6;margin:0 0 .8rem}
+.nt .src{font-size:.8rem;color:var(--mh-muted);line-height:1.45}
+@media(max-width:800px){.nt-grid,.nt-photo{grid-template-columns:1fr;gap:2.2rem}.nt-photo{gap:1.1rem}}
+.nt .nt-foot{margin-top:2.4rem}
