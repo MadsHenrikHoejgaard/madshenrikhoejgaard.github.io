@@ -95,4 +95,4 @@ The reporting that assembled several of these facts in one week came largely fro
 
 ***[Greece's Dual Economy and Dual Investment. Who Is the Recovery Really For?](../2026-04-16-greeces-dual-economy-and-dual-investment-who/index.qmd)***
 
-![(Source: Time magazine)](picture-2.jpg){fig-alt="The marble front of the Bank of Greece in Athens, with three people walking past."}
+![Photo: Mads Henrik Højgaard](bank-of-greece.jpg){fig-alt="The lit marble entrance of the Bank of Greece in Athens at night, with people walking past and a dark palm in front."}
