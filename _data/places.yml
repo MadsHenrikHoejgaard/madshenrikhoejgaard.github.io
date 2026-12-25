@@ -78,3 +78,21 @@
   lat: 41.267
   lon: 24.500
   label: right
+
+- id: chios
+  name: "Chios"
+  lat: 38.370
+  lon: 26.135
+  label: right
+
+- id: psara
+  name: "Psara"
+  lat: 38.540
+  lon: 25.563
+  label: left
+
+- id: syros
+  name: "Syros"
+  lat: 37.444
+  lon: 24.943
+  label: left
